@@ -180,10 +180,10 @@
         "h3": "Contexte unifié"
       },
       "agents": {
-        "title": "Intégration ClickUp & Agents IA",
-        "description": "Nous connectons ClickUp au reste de votre stack et construisons des agents IA autonomes qui mettent à jour les tâches, rédigent des comptes-rendus et font avancer le travail sans intervention manuelle.",
+        "title": "Intégration CRM & Agents IA",
+        "description": "Nous connectons votre CRM et vos outils de projet au reste de votre stack et construisons des agents IA autonomes qui mettent à jour les enregistrements, rédigent des comptes-rendus et font avancer le travail sans intervention manuelle.",
         "kicker": "Opérer",
-        "h1": "Architecture de l'espace ClickUp",
+        "h1": "Architecture CRM et espace de travail",
         "h2": "Agents de tâches autonomes",
         "h3": "Orchestration multi-outils"
       },
@@ -526,10 +526,10 @@
         },
         "agents": {
           "index": "03",
-          "label": "ClickUp & Agents IA",
+          "label": "CRM & Agents IA",
           "eyebrow": "Opérer → Automatiser",
-          "tagline": "Faites de ClickUp le centre de commande d'un travail piloté par l'IA. Nous connectons votre espace et déployons des agents qui mettent à jour les tâches, rédigent des comptes-rendus et font avancer le travail.",
-          "p1": "Architecture de l'espace ClickUp",
+          "tagline": "Faites de votre CRM et de vos outils d'espace de travail le centre de commande d'un travail piloté par l'IA. Nous connectons votre stack et déployons des agents qui mettent à jour les enregistrements, rédigent des comptes-rendus et font avancer le travail.",
+          "p1": "Architecture CRM et espace de travail",
           "p2": "Agents de tâches autonomes et comptes-rendus",
           "p3": "Orchestration multi-outils avec garde-fous"
         }
@@ -660,16 +660,16 @@
     },
     "agents": {
       "eyebrow": "Service 03 / Agents",
-      "title": "Intégration ClickUp & Agents IA",
-      "lead1": "La plupart des équipes vivent dans ClickUp, mais le vrai travail se passe sur Slack, dans les e-mails, les CRMs et les tableurs. Nous construisons des agents qui comblent ce fossé.",
-      "lead2": "De l'architecture de l'espace aux agents de tâches autonomes, nous faisons de ClickUp le centre de commande des opérations pilotées par l'IA, sans forcer votre équipe à apprendre un nouvel outil.",
+      "title": "Intégration CRM & Agents IA",
+      "lead1": "La plupart des équipes vivent dans des CRMs et outils de projet, mais le vrai travail se passe sur Slack, dans les e-mails, les tableurs et d'autres systèmes. Nous construisons des agents qui comblent ce fossé.",
+      "lead2": "De l'architecture de l'espace aux agents de tâches autonomes, nous faisons de votre CRM le centre de commande des opérations pilotées par l'IA, sans forcer votre équipe à apprendre un nouvel outil.",
       "capabilities": {
         "label": "Capacités",
         "title": "Opérez dans les outils que votre équipe utilise déjà.",
         "items": {
           "clickup": {
-            "title": "Architecture ClickUp",
-            "desc": "Espaces, listes, statuts et automatisations conçus autour de la façon dont votre équipe travaille réellement, pas un modèle par défaut."
+            "title": "Architecture CRM & Espace de travail",
+            "desc": "Espaces, listes, statuts et automatisations conçus autour de la façon dont votre équipe travaille réellement, que ce soit dans ClickUp, un CRM, ou les deux."
           },
           "agents": {
             "title": "Agents de tâches autonomes",
@@ -677,11 +677,11 @@
           },
           "workflows": {
             "title": "Automatisation des workflows",
-            "desc": "Passations, approbations et processus récurrents qui tournent dans ClickUp avec les bons contrôles humains."
+            "desc": "Passations, approbations et processus récurrents qui tournent dans vos outils d'espace de travail avec les bons contrôles humains."
           },
           "integrations": {
             "title": "Orchestration multi-outils",
-            "desc": "Connectez ClickUp au CRM, à l'e-mail, à Slack, aux bases de données et aux systèmes personnalisés pour garder le contexte au même endroit."
+            "desc": "Connectez votre espace de travail et votre CRM à l'e-mail, Slack, aux bases de données et aux systèmes personnalisés pour garder le contexte au même endroit."
           },
           "reports": {
             "title": "Intelligence de statut",
@@ -693,7 +693,7 @@
           },
           "data": {
             "title": "Accès aux données en direct",
-            "desc": "Les agents lisent dans les systèmes connectés et mettent ClickUp à jour sans exports manuels ni tableurs obsolètes."
+            "desc": "Les agents lisent dans les systèmes connectés et mettent à jour votre espace de travail ou votre CRM sans exports manuels ni tableurs obsolètes."
           },
           "andmore": {
             "title": "Comportements d'agent sur mesure",
