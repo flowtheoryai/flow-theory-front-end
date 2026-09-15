@@ -6,7 +6,7 @@
 
 @layer base {
   :root {
-    /* === LIGHT — matches logo: clean white/cream + sky-cyan accent === */
+    /* === LIGHT - matches logo: clean white/cream + sky-cyan accent === */
     --background: 0 0% 99%;               /* near-white paper */
     --foreground: 0 0% 8%;                /* near-black ink (logo black) */
 
@@ -67,7 +67,7 @@
   }
 
   .dark {
-    /* === DARK — matches logo: pure black + sky-cyan accent === */
+    /* === DARK - matches logo: pure black + sky-cyan accent === */
     --background: 0 0% 6%;                /* logo black */
     --foreground: 0 0% 98%;               /* logo white */
 
@@ -183,7 +183,7 @@
     color: hsl(var(--primary));
   }
 
-  /* Section backgrounds — solid paper tones */
+  /* Section backgrounds - solid paper tones */
   .section-1 { background-color: hsl(var(--section-1)); }
   .section-2 { background-color: hsl(var(--section-2)); }
   .section-3 { background-color: hsl(var(--section-3)); }
@@ -254,7 +254,7 @@
     background: hsl(var(--foreground) / 0.18);
   }
 
-  /* Accent bar — thin oxblood */
+  /* Accent bar - thin oxblood */
   .accent-bar {
     width: 64px;
     height: 1px;
@@ -349,7 +349,7 @@
   }
 }
 
-/* Prose styles — editorial */
+/* Prose styles - editorial */
 .prose {
   font-family: 'Inter', sans-serif;
   font-weight: 400;

@@ -14,7 +14,7 @@ const base = (props: IconProps) => ({
   ...props,
 });
 
-/** AI Audits — concentric circles + crosshair, like a sighting reticle */
+/** AI Audits - concentric circles + crosshair, like a sighting reticle */
 export const AuditIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <circle cx="12" cy="12" r="9" />
@@ -24,7 +24,7 @@ export const AuditIcon = (props: IconProps) => (
   </svg>
 );
 
-/** Custom Workflows — three nodes connected by orthogonal flow paths */
+/** Custom Workflows - three nodes connected by orthogonal flow paths */
 export const WorkflowIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <rect x="2" y="3" width="5" height="5" />
@@ -34,7 +34,7 @@ export const WorkflowIcon = (props: IconProps) => (
   </svg>
 );
 
-/** AI Integrations — two interlocking squares (rotated overlap) */
+/** AI Integrations - two interlocking squares (rotated overlap) */
 export const IntegrationIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <rect x="3" y="3" width="11" height="11" />
@@ -43,7 +43,7 @@ export const IntegrationIcon = (props: IconProps) => (
   </svg>
 );
 
-/** Development — angle brackets bracketed by a hairline frame */
+/** Development - angle brackets bracketed by a hairline frame */
 export const DevelopmentIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <rect x="2.5" y="4.5" width="19" height="15" />
@@ -51,7 +51,7 @@ export const DevelopmentIcon = (props: IconProps) => (
   </svg>
 );
 
-/** Training — triangle inside a circle, geometric compass */
+/** Training - triangle inside a circle, geometric compass */
 export const TrainingIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <circle cx="12" cy="12" r="9" />
@@ -60,7 +60,7 @@ export const TrainingIcon = (props: IconProps) => (
   </svg>
 );
 
-/** Education — stacked horizontal lines pierced by a vertical axis (open book / signal) */
+/** Education - stacked horizontal lines pierced by a vertical axis (open book / signal) */
 export const EducationIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <path d="M3 6h8M13 6h8M3 12h8M13 12h8M3 18h8M13 18h8" />
@@ -69,7 +69,7 @@ export const EducationIcon = (props: IconProps) => (
   </svg>
 );
 
-/** Custom SaaS — stacked platform layers in isometric view */
+/** Custom SaaS - stacked platform layers in isometric view */
 export const SaaSIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z" />
@@ -78,7 +78,7 @@ export const SaaSIcon = (props: IconProps) => (
   </svg>
 );
 
-/** ClickUp + AI Agents — task list merged with a connected agent node */
+/** ClickUp + AI Agents - task list merged with a connected agent node */
 export const AgentIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <rect x="3" y="5" width="10" height="10" />

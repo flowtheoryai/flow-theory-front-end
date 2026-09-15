@@ -208,7 +208,7 @@ export const Services = () => {
     <section id="services" className="py-24 sm:py-32 relative overflow-hidden section-5">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-screen-2xl mx-auto">
-          {/* Editorial header — matches site pattern */}
+          {/* Editorial header - matches site pattern */}
           <div ref={headerRef} className="mb-12 max-w-4xl">
             <span
               className="text-mono text-primary/70 block mb-6"
@@ -223,10 +223,10 @@ export const Services = () => {
             <div className="accent-bar mt-6" style={staggerStyle(2, headerVisible)} />
           </div>
 
-          {/* Sticky split — list on left, live highlight panel on right */}
+          {/* Sticky split - list on left, live highlight panel on right */}
           <ServicesBelt gridRef={gridRef} gridVisible={gridVisible} />
 
-          {/* Custom SaaS — featured block */}
+          {/* Custom SaaS - featured block */}
           <div
             ref={saasRef}
             className="group relative mt-16 sm:mt-20 border border-border/60 overflow-hidden bg-background"
@@ -261,7 +261,7 @@ export const Services = () => {
           </div>
 
 
-          {/* Tools strip — reframed */}
+          {/* Tools strip - reframed */}
           <div className="mt-20 md:mt-24 text-center">
             <p className="text-mono text-foreground/50 mb-10">
               {t("services.toolsCaption")}

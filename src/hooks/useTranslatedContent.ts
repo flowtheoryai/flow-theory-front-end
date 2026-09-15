@@ -35,7 +35,7 @@ function writeLocal(lang: string, key: string, text: string, value: string) {
   try {
     localStorage.setItem(`fta-tr::${cacheKey(lang, key, text)}`, value);
   } catch {
-    /* quota — ignore */
+    /* quota - ignore */
   }
 }
 
