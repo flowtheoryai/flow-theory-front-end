@@ -1,5 +1,5 @@
 /**
- * Editorial ambient layer — token-driven so it adapts to light/dark theme.
+ * Editorial ambient layer - token-driven so it adapts to light/dark theme.
  */
 export const AmbientBackground = () => {
   return (
