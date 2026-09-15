@@ -19,8 +19,8 @@ const AIAgentsPage = () => {
   return (
     <SiteLayout>
       <SEO
-        title="ClickUp Integration & AI Agents"
-        description="We connect ClickUp to your stack and deploy autonomous AI agents that update tasks, draft status updates, and move work forward inside the tools your team already uses."
+        title="CRM Integration & AI Agents"
+        description="We connect your CRM and workspace tools to your stack and deploy autonomous AI agents that update records, draft status updates, and move work forward inside the tools your team already uses."
         canonicalUrl="https://www.flowtheoryai.com/services/ai-agents"
       />
 

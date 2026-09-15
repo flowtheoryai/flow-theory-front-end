@@ -20,8 +20,8 @@ const ServicesPage = () => {
   return (
     <SiteLayout>
       <SEO
-        title="Services: AI Transformation, AI Engineering, and ClickUp & AI Agents"
-        description="We help ambitious companies figure out where AI creates real leverage, then build and embed the systems that make it operational. Explore our AI Transformation, AI Engineering, and ClickUp & AI Agents service lines."
+        title="Services: AI Transformation, AI Engineering, and CRM Integration & AI Agents"
+        description="We help ambitious companies figure out where AI creates real leverage, then build and embed the systems that make it operational. Explore our AI Transformation, AI Engineering, and CRM Integration & AI Agents service lines."
         canonicalUrl="https://www.flowtheoryai.com/services"
       />
 

@@ -78,7 +78,7 @@ export const SaaSIcon = (props: IconProps) => (
   </svg>
 );
 
-/** ClickUp + AI Agents - task list merged with a connected agent node */
+/** CRM + AI Agents - task list merged with a connected agent node */
 export const AgentIcon = (props: IconProps) => (
   <svg {...base(props)}>
     <rect x="3" y="5" width="10" height="10" />
