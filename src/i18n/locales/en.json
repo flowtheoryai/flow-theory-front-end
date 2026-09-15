@@ -180,10 +180,10 @@
         "h3": "Unified context"
       },
       "agents": {
-        "title": "ClickUp Integration & AI Agents",
-        "description": "We connect ClickUp to the rest of your stack and build autonomous AI agents that update tasks, draft status updates, and move work forward without manual prompting.",
+        "title": "CRM Integration & AI Agents",
+        "description": "We connect your CRM and workspace tools to the rest of your stack and build autonomous AI agents that update records, draft status updates, and move work forward without manual prompting.",
         "kicker": "Operate",
-        "h1": "ClickUp workspace architecture",
+        "h1": "CRM and workspace architecture",
         "h2": "Autonomous task agents",
         "h3": "Cross-tool orchestration"
       },
@@ -526,10 +526,10 @@
         },
         "agents": {
           "index": "03",
-          "label": "ClickUp & AI Agents",
+          "label": "CRM & AI Agents",
           "eyebrow": "Operate → Automate",
-          "tagline": "Make ClickUp the command center for AI-driven work. We connect your workspace and deploy agents that update tasks, draft updates, and move work forward.",
-          "p1": "ClickUp workspace architecture",
+          "tagline": "Make your CRM and workspace tools the command center for AI-driven work. We connect your stack and deploy agents that update records, draft updates, and move work forward.",
+          "p1": "CRM and workspace architecture",
           "p2": "Autonomous task agents & status updates",
           "p3": "Cross-tool orchestration with guardrails"
         }
@@ -660,16 +660,16 @@
     },
     "agents": {
       "eyebrow": "Service 03 / Agents",
-      "title": "ClickUp Integration & AI Agents",
-      "lead1": "Most teams live inside ClickUp, but the real work happens across Slack, email, CRMs, and spreadsheets. We build agents that bridge that gap.",
-      "lead2": "From workspace architecture to autonomous task agents, we make ClickUp the command center for AI-driven operations, without forcing your team to learn another tool.",
+      "title": "CRM Integration & AI Agents",
+      "lead1": "Most teams live inside CRMs and project tools, but the real work happens across Slack, email, spreadsheets, and other systems. We build agents that bridge that gap.",
+      "lead2": "From workspace architecture to autonomous task agents, we make your CRM the command center for AI-driven operations, without forcing your team to learn another tool.",
       "capabilities": {
         "label": "Capabilities",
         "title": "Operate inside the tools your team already uses.",
         "items": {
           "clickup": {
-            "title": "ClickUp Architecture",
-            "desc": "Spaces, lists, statuses, and automations designed around how your team actually works, not a default template."
+            "title": "CRM & Workspace Architecture",
+            "desc": "Spaces, lists, statuses, and automations designed around how your team actually works, whether in ClickUp, a CRM, or both."
           },
           "agents": {
             "title": "Autonomous Task Agents",
@@ -677,11 +677,11 @@
           },
           "workflows": {
             "title": "Workflow Automation",
-            "desc": "Handoffs, approvals, and recurring processes running inside ClickUp with the right human checks."
+            "desc": "Handoffs, approvals, and recurring processes running inside your workspace tools with the right human checks."
           },
           "integrations": {
             "title": "Cross-Tool Orchestration",
-            "desc": "Connect ClickUp to CRM, email, Slack, databases, and custom systems so context stays in one place."
+            "desc": "Connect your workspace and CRM to email, Slack, databases, and custom systems so context stays in one place."
           },
           "reports": {
             "title": "Status Intelligence",
@@ -693,7 +693,7 @@
           },
           "data": {
             "title": "Live Data Access",
-            "desc": "Agents read from connected systems and update ClickUp without manual exports or stale spreadsheets."
+            "desc": "Agents read from connected systems and update your workspace or CRM without manual exports or stale spreadsheets."
           },
           "andmore": {
             "title": "Custom Agent Behavior",
