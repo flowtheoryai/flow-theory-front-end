@@ -822,5 +822,46 @@
         "a": "Yes. For larger teams we start with an AI Audit: we interview leadership and staff separately, find where time and money are lost, and recommend fixes with their expected impact. Then we build them together with your IT team."
       }
     }
+  },
+  "leadTest": {
+    "seoTitle": "Free Test: How Fast Does Your Business Answer a New Lead?",
+    "seoDesc": "We send your business a real inquiry, time the response, and email you exactly what happened. Free, within one business day.",
+    "eyebrow": "Free test",
+    "titleA": "How fast do you",
+    "titleB": "answer a new lead?",
+    "intro": "Most businesses think they reply fast. We check. We send your business a real inquiry the way a customer would, time the response, and email you exactly what happened.",
+    "steps": [
+      "Tell us your website.",
+      "We send an inquiry through your site, like a real customer would.",
+      "Within one business day, you get the result: how long it took, what the reply said, and what a customer would have done next."
+    ],
+    "labels": {
+      "name": "Your name",
+      "email": "Email",
+      "website": "Website",
+      "company": "Company",
+      "industry": "Industry"
+    },
+    "choose": "Choose one",
+    "industries": {
+      "realEstate": "Real estate",
+      "homeServices": "Home services",
+      "law": "Law firm",
+      "propertyMgmt": "Property management",
+      "insurance": "Insurance",
+      "accounting": "Accounting or tax",
+      "agencies": "Agency",
+      "other": "Other"
+    },
+    "submit": "Run my free test",
+    "fine": "Free, no call needed. We only use your details to send the result.",
+    "invalid": "Please enter a valid email and website.",
+    "failed": "Something went wrong. Please try again, or use our contact page.",
+    "doneTitle": "Got it. Your test is on the way.",
+    "doneBody": "A founder will run it and email you the result within one business day. If you'd rather talk it through, book a free 30 minute call.",
+    "bannerEyebrow": "Free test",
+    "bannerTitle": "How fast does your business answer a new lead?",
+    "bannerBody": "We send you a real inquiry, time the reply, and email you what happened. Free, in one business day.",
+    "bannerCta": "Run my free test"
   }
 }
