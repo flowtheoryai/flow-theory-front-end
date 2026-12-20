@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { ArrowRight, FileText } from "lucide-react";
+import { ArrowRight, PhoneCall } from "lucide-react";
+import { STRATEGY_CALL_URL } from "@/lib/links";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { useTranslation } from "react-i18next";
 
@@ -8,10 +9,6 @@ export const Hero = () => {
   const { ref, isVisible } = useScrollReveal({ threshold: 0.1 });
   const { t } = useTranslation();
 
-  const scrollToCaseStudy = () => {
-    const element = document.querySelector("#case-studies");
-    if (element) element.scrollIntoView({ behavior: "smooth" });
-  };
 
   const metrics = [
     { label: t("hero.metrics.savedLabel"), value: t("hero.metrics.savedValue") },
@@ -66,18 +63,20 @@ export const Hero = () => {
                 className="relative z-10 mb-10 md:mb-14"
                 style={staggerStyle(0, isVisible, { delay: 0.1, distance: 16 })}
               >
-                <button
-                  onClick={scrollToCaseStudy}
+                <a
+                  href={STRATEGY_CALL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group inline-flex items-center gap-3 border border-foreground/20 bg-background/60 px-3 py-1.5 hover:border-primary/60 transition-colors"
                 >
-                  <FileText className="w-3 h-3 text-primary" />
+                  <PhoneCall className="w-3 h-3 text-primary" />
                   <span className="text-mono text-primary">{t("hero.panel.featuredTag")}</span>
                   <span className="w-px h-3 bg-foreground/20" />
                   <span className="text-xs text-muted-foreground group-hover:text-foreground transition-colors">
                     {t("hero.featured")}
                   </span>
                   <ArrowRight className="w-3 h-3 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all" />
-                </button>
+                </a>
               </div>
 
               <div className="relative z-10 grid grid-cols-12 gap-6 md:gap-10 items-start">
@@ -124,17 +123,17 @@ export const Hero = () => {
                     size="lg"
                     className="group rounded-none font-medium tracking-wide px-8 py-6 text-sm uppercase"
                   >
-                    <Link to="/contact">
+                    <a href={STRATEGY_CALL_URL} target="_blank" rel="noopener noreferrer">
                       {t("hero.cta")}
                       <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                    </Link>
+                    </a>
                   </Button>
-                  <button
-                    onClick={scrollToCaseStudy}
+                  <Link
+                    to="/services"
                     className="text-mono text-foreground/70 hover:text-primary transition-colors story-link"
                   >
                     {t("hero.explore")}
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>

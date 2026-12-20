@@ -1,11 +1,12 @@
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
-import { WhatWeDo } from "@/components/WhatWeDo";
+import { SlipsThrough } from "@/components/SlipsThrough";
+import { Process } from "@/components/Process";
 import { Services } from "@/components/Services";
 import { Stratum } from "@/components/Stratum";
 import { Founders } from "@/components/Founders";
-import { CaseStudy } from "@/components/CaseStudy";
 import { Testimonials } from "@/components/Testimonials";
+import { FAQ } from "@/components/FAQ";
 import { SEO } from "@/components/SEO";
 import { OrganizationSchema, WebsiteSchema } from "@/components/StructuredData";
 import { BlogPreview } from "@/components/BlogPreview";
@@ -14,20 +15,21 @@ import { SiteLayout } from "@/components/SiteLayout";
 const Index = () => (
   <SiteLayout>
     <SEO
-      title="Built to Make AI Your Operating Advantage"
-      description="We help ambitious companies figure out where AI creates real leverage, then build and embed the systems that make it operational. Strategy, engineering, and adoption, end to end."
+      title="No Lead, Request or File Slips Through"
+      description="Flow Theory AI sets up the background systems that answer new inquiries in minutes, chase what's missing and keep clients updated, using the tools you already have. Book a free 30 minute Strategy Call."
       canonicalUrl="https://www.flowtheoryai.com/"
     />
     <OrganizationSchema />
     <WebsiteSchema />
     <Hero />
     <About />
-    <Services />
-    <Founders />
-    <WhatWeDo />
-    <Stratum />
-    <CaseStudy />
+    <SlipsThrough />
+    <Process />
     <Testimonials />
+    <Founders />
+    <Services />
+    <Stratum />
+    <FAQ />
     <BlogPreview />
   </SiteLayout>
 );

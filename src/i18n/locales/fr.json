@@ -6,7 +6,7 @@
     "caseStudies": "Études de cas",
     "blog": "Blog",
     "contact": "Contact",
-    "bookIntro": "Réserver un appel"
+    "bookIntro": "Appel stratégique gratuit"
   },
   "common": {
     "getInTouch": "Nous contacter",
@@ -14,34 +14,35 @@
     "readMore": "Lire la suite",
     "previous": "Précédent",
     "next": "Suivant",
-    "home": "Accueil"
+    "home": "Accueil",
+    "bookStrategyCall": "Réserver un appel stratégique gratuit"
   },
   "hero": {
-    "featured": "À la une : 96 000 $ économisés · APT Locator",
-    "title1": "Vos opérations,",
-    "title2": "conçues pour couler.",
-    "sideNote": "Nous analysons le fonctionnement actuel de votre entreprise, identifions précisément où nous pouvons créer de l'effet de levier, et construisons des systèmes que votre équipe utilisera réellement.",
-    "tagline": "Moins de battage. Plus de résultats mesurables.",
-    "cta": "Nous contacter",
-    "explore": "Découvrir nos projets →",
-    "footerLeft": "Stratégie / Systèmes / Impact",
+    "featured": "Appel stratégique gratuit de 30 minutes avec un fondateur",
+    "title1": "Aucun prospect, demande ni dossier",
+    "title2": "ne passe entre les mailles.",
+    "sideNote": "Nous mettons en place les systèmes qui répondent aux nouvelles demandes en quelques minutes, relancent ce qui manque et tiennent vos clients informés, avec les outils que vous utilisez déjà.",
+    "tagline": "Dans vos propres comptes. Prix fixe. Maintenu après le lancement.",
+    "cta": "Réserver un appel stratégique gratuit",
+    "explore": "Pour les grandes équipes →",
+    "footerLeft": "Capter / Relancer / Informer",
     "scroll": "Défiler ↓",
     "panel": {
       "status": "Statut : En service",
       "ref": "Réf. : FT / 2026",
       "live": "Systèmes actifs",
-      "featuredTag": "Dossier",
-      "brief": "Résumé"
+      "featuredTag": "Gratuit",
+      "brief": "Ce que nous faisons"
     },
     "metrics": {
-      "savedLabel": "Périmètre",
-      "savedValue": "Stratégie à production",
-      "hoursLabel": "Adoption",
-      "hoursValue": "Formés, pas seulement déployés",
-      "layersLabel": "Méthode",
-      "layersValue": "STRATUM, 7 couches",
-      "buildLabel": "Missions",
-      "buildValue": "Boutique, par choix"
+      "savedLabel": "Où",
+      "savedValue": "Dans vos comptes",
+      "hoursLabel": "Propriété",
+      "hoursValue": "Tout vous appartient",
+      "layersLabel": "Prix",
+      "layersValue": "Fixe, convenu à l'avance",
+      "buildLabel": "Après le lancement",
+      "buildValue": "Nous le maintenons"
     }
   },
   "clientsStrip": {
@@ -74,8 +75,8 @@
   },
   "about": {
     "eyebrow": "Nos clients",
-    "titleA": "La confiance",
-    "titleB": "d'entreprises innovantes."
+    "titleA": "Les entreprises",
+    "titleB": "pour qui nous avons construit."
   },
   "whatWeDo": {
     "eyebrow": "Ce que nous faisons",
@@ -151,9 +152,9 @@
     "cta": "Commencer à construire avec nous"
   },
   "services": {
-    "eyebrow": "Services",
-    "titleA": "Votre partenaire de confiance",
-    "titleB": "pour la transformation IA.",
+    "eyebrow": "Pour les grandes équipes",
+    "titleA": "Plus de revenus, moins de coûts,",
+    "titleB": "moins d'heures manuelles.",
     "items": {
       "audits": {
         "title": "Jalons Exploratoires IA",
@@ -427,7 +428,7 @@
     "eyebrow": "Discutons",
     "titleA": "Contactez",
     "titleB": "l'équipe Flow Theory.",
-    "intro": "Que vous exploriez nos services, cherchiez une opportunité de carrière, souhaitiez un partenariat ou vouliez simplement dire bonjour, écrivez-nous et nous répondrons sous 24 heures.",
+    "intro": "Que vous exploriez nos services, cherchiez une opportunité de carrière, souhaitiez un partenariat ou vouliez simplement dire bonjour, écrivez-nous et nous répondrons sous un jour ouvré.",
     "labels": {
       "firstName": "01 / Prénom",
       "lastName": "02 / Nom",
@@ -456,13 +457,13 @@
     "submit": "Envoyer le message",
     "sending": "Envoi",
     "toastSuccessTitle": "Message envoyé.",
-    "toastSuccessDesc": "Nous vous répondrons sous 24 heures.",
+    "toastSuccessDesc": "Nous vous répondrons sous un jour ouvré.",
     "toastErrorTitle": "Erreur",
     "toastErrorDesc": "Échec de l'envoi. Veuillez réessayer."
   },
   "contactDialog": {
     "title": "Nous contacter",
-    "description": "Parlez-nous de votre projet et nous vous répondrons sous 24 heures.",
+    "description": "Parlez-nous de votre projet et nous vous répondrons sous un jour ouvré.",
     "name": "Nom",
     "email": "E-mail",
     "company": "Entreprise",
@@ -478,12 +479,12 @@
     "submit": "Envoyer le message",
     "sending": "Envoi...",
     "toastSuccessTitle": "Message envoyé !",
-    "toastSuccessDesc": "Nous vous répondrons sous 24 heures.",
+    "toastSuccessDesc": "Nous vous répondrons sous un jour ouvré.",
     "toastErrorTitle": "Erreur",
     "toastErrorDesc": "Échec de l'envoi. Veuillez réessayer."
   },
   "footer": {
-    "tagline": "Transformation IA fondée sur la stratégie, la découverte et des résultats mesurables. Créée par des rêveurs, pour des entreprises ambitieuses.",
+    "tagline": "Des systèmes qui garantissent qu'aucun prospect, demande ni dossier ne se perd. Dans vos comptes, maintenus après le lancement.",
     "navigate": "Naviguer",
     "connect": "Nous suivre",
     "copyright": "© 2026 Flow Theory AI",
@@ -704,11 +705,122 @@
     }
   },
   "ctaBanner": {
-    "eyebrow": "/ Dernier appel",
-    "titleA": "Ne restez pas à la traîne.",
-    "titleB": "Agissez pendant que cela compte.",
-    "lead": "L'écart entre les entreprises nées avec l'IA et les autres se creuse chaque trimestre. Parlons de votre situation.",
+    "eyebrow": "/ Prochaine étape",
+    "titleA": "Trouvez ce qui se perd.",
+    "titleB": "En 30 minutes.",
+    "lead": "Un appel gratuit avec l'un de nos fondateurs. Vous repartez avec un court résumé écrit de ce que nous avons trouvé et de ce que nous corrigerions en premier, que vous travailliez avec nous ou non.",
     "meshLabel": "Topologie / Équipe fondatrice",
     "meshId": "MESH-FT-003"
+  },
+  "slips": {
+    "eyebrow": "Là où ça coince",
+    "titleA": "Ce qui passe entre les mailles",
+    "titleB": "dans votre entreprise.",
+    "intro": "Des secteurs différents, le même problème : une demande arrive et personne ne la traite assez vite. Voici où nous le constatons le plus souvent.",
+    "slipsLabel": "Ce qui se perd",
+    "fixLabel": "Ce que nous mettons en place",
+    "closing": "Votre secteur n'est pas listé ? Si des demandes arrivent et doivent être suivies, nous pouvons sans doute vous aider.",
+    "items": {
+      "realEstate": {
+        "title": "Immobilier",
+        "problem": "Des prospects du site qui attendent une réponse des heures ou des jours, pendant qu'ils contactent d'autres agents.",
+        "fix": "Chaque nouveau prospect reçoit un SMS et un e-mail en quelques minutes, et arrive dans votre CRM."
+      },
+      "homeServices": {
+        "title": "Services à domicile",
+        "problem": "Des appels manqués pendant que l'équipe est sur un chantier, et des clients qui appellent l'entreprise suivante.",
+        "fix": "Chaque appel manqué reçoit un SMS qui recueille les détails du chantier."
+      },
+      "propertyMgmt": {
+        "title": "Gestion immobilière",
+        "problem": "Des demandes de maintenance dispersées entre appels, SMS, e-mails et portail.",
+        "fix": "Demandes triées par urgence, envoyées au bon prestataire, et locataires informés de la suite."
+      },
+      "law": {
+        "title": "Cabinets d'avocats",
+        "problem": "Des demandes qui arrivent le soir et attendent que quelqu'un consulte la boîte mail.",
+        "fix": "Chaque demande reçoit une réponse en quelques minutes, répond à quelques questions et choisit un rendez-vous."
+      },
+      "insurance": {
+        "title": "Agences d'assurance",
+        "problem": "Des renouvellements repérés trop tard, quand le client compare déjà ailleurs.",
+        "fix": "Chaque renouvellement signalé à l'avance, avec les détails et un message de suivi prêt."
+      },
+      "accounting": {
+        "title": "Fiscalité et comptabilité",
+        "problem": "Des heures passées à relancer les clients pour des documents manquants.",
+        "fix": "Chaque client a sa propre liste et des rappels jusqu'à ce que tout soit reçu."
+      },
+      "agencies": {
+        "title": "Agences marketing",
+        "problem": "Des rapports clients qui coûtent des jours de temps non facturé chaque mois.",
+        "fix": "Des rapports générés depuis les comptes de vos clients, avec un résumé rédigé à relire."
+      },
+      "services": {
+        "title": "Titres, crédit et autres services",
+        "problem": "Des clients et partenaires qui appellent pour savoir où en est leur dossier.",
+        "fix": "Chaque intervenant reçoit une mise à jour à chaque étape, automatiquement."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Comment ça marche",
+    "titleA": "Commencez par une solution.",
+    "titleB": "Ajoutez-en quand elle est rentable.",
+    "stepLabel": "Étape",
+    "ctaNote": "Aucune préparation. Aucun engagement.",
+    "steps": {
+      "call": {
+        "title": "Appel stratégique gratuit",
+        "body": "30 minutes avec un fondateur. Nous trouvons où prospects, demandes ou documents se perdent, et vous recevez un court résumé écrit dans tous les cas."
+      },
+      "build": {
+        "title": "Nous construisons une solution",
+        "body": "Prix et périmètre fixes, convenus par écrit. Nous la construisons dans vos comptes avec vos outils actuels, et montrons à votre équipe comment elle fonctionne."
+      },
+      "keep": {
+        "title": "Nous la maintenons",
+        "body": "Nous la surveillons, la réparons si l'un de vos outils change, et l'ajustons à votre croissance. Quand la première solution est rentable, nous ajoutons la suivante."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "titleA": "Des réponses",
+    "titleB": "claires.",
+    "items": {
+      "hire": {
+        "q": "Pourquoi ne pas simplement embaucher ?",
+        "a": "Un assistant de plus coûte un salaire, de la formation et de l'encadrement, et part à 17 h. Ce que nous mettons en place fonctionne le soir et le week-end, et libère vos équipes pour le travail qui demande une personne. Souvent, l'embauche peut attendre."
+      },
+      "freelancer": {
+        "q": "Pourquoi pas un freelance ?",
+        "a": "C'est possible. Le problème habituel : le travail est dans les comptes du freelance, n'est pas documenté et n'est plus suivi quand il passe à autre chose. Nous construisons dans vos comptes, remettons les accès et un guide écrit, et restons pour le maintenir."
+      },
+      "own": {
+        "q": "Ce que vous construisez m'appartient-il ?",
+        "a": "Oui. Tout est dans vos propres comptes, avec les accès et la documentation remis. Si vous arrêtez de travailler avec nous, tout continue de fonctionner."
+      },
+      "tools": {
+        "q": "Faut-il un nouveau logiciel ?",
+        "a": "En général, non. Nous partons de ce que vous avez déjà : site, téléphone, e-mail, CRM et agenda. Si un nouvel outil aide vraiment, nous expliquons pourquoi pendant l'appel, et l'abonnement est à votre nom, au prix normal."
+      },
+      "price": {
+        "q": "Combien ça coûte ?",
+        "a": "Chaque mise en place a un prix fixe convenu avant de commencer, selon ce que nous connectons, pas selon les heures. Les plus petites commencent par une seule solution. Vous recevez le montant exact par écrit après l'appel stratégique gratuit."
+      },
+      "ai": {
+        "q": "Est-ce de l'IA ?",
+        "a": "Parfois. Nous utilisons ce qui règle vraiment le problème : de l'automatisation simple, un meilleur usage de vos outils, ou de l'IA quand elle aide, par exemple pour lire et trier les demandes entrantes. Vous n'avez rien à gérer."
+      },
+      "breaks": {
+        "q": "Et si quelque chose tombe en panne ?",
+        "a": "Pendant la garantie après le lancement, si cela ne fait pas ce qui a été convenu par écrit, nous le réparons sans frais. Ensuite, l'offre mensuelle couvre la surveillance et les corrections quand l'un de vos outils change."
+      },
+      "larger": {
+        "q": "Nous sommes une grande entreprise. Travaillez-vous avec nous ?",
+        "a": "Oui. Pour les grandes équipes, nous commençons par un audit IA : nous interrogeons séparément la direction et les équipes, trouvons où se perdent le temps et l'argent, et recommandons des solutions avec leur impact attendu. Puis nous les construisons avec votre équipe informatique."
+      }
+    }
   }
 }

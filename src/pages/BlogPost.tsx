@@ -33,6 +33,7 @@ import yunusImage from "@/assets/yunus.jpg";
 const authorImages: Record<string, string> = {
   "Hakim Cisse": hakimImage,
   "Yassine Diallo": yassineImage,
+  "Yassine Issoufou": yassineImage,
   "Yunus Kounkourou": yunusImage,
 };
 

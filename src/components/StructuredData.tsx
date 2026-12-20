@@ -31,11 +31,11 @@ export const OrganizationSchema = () => {
     name: SITE_NAME,
     url: SITE_URL,
     logo: LOGO_URL,
-    description: "Flow Theory AI helps small and growing companies evolve from manual operations to intelligent, automated ecosystems.",
+    description: "Flow Theory AI sets up the systems that make sure no lead, request or file slips through, for small and mid-sized businesses, and runs AI audits and implementation for larger companies.",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "sales",
-      url: "https://cal.com/flow-theory-ai/alignment-call",
+      url: "https://cal.com/flow-theory-ai/strategy-call",
     },
     sameAs: [
       "https://www.linkedin.com/company/107525980",
