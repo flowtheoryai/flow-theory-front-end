@@ -822,5 +822,46 @@
         "a": "Oui. Pour les grandes équipes, nous commençons par un audit IA : nous interrogeons séparément la direction et les équipes, trouvons où se perdent le temps et l'argent, et recommandons des solutions avec leur impact attendu. Puis nous les construisons avec votre équipe informatique."
       }
     }
+  },
+  "leadTest": {
+    "seoTitle": "Test gratuit : en combien de temps répondez-vous à un nouveau prospect ?",
+    "seoDesc": "Nous envoyons une vraie demande à votre entreprise, mesurons le temps de réponse et vous envoyons le résultat. Gratuit, en un jour ouvré.",
+    "eyebrow": "Test gratuit",
+    "titleA": "En combien de temps",
+    "titleB": "répondez-vous à un prospect ?",
+    "intro": "La plupart des entreprises pensent répondre vite. Nous vérifions. Nous envoyons une vraie demande comme le ferait un client, mesurons la réponse et vous envoyons exactement ce qui s'est passé.",
+    "steps": [
+      "Indiquez-nous votre site web.",
+      "Nous envoyons une demande via votre site, comme un vrai client.",
+      "En un jour ouvré, vous recevez le résultat : le délai, la réponse reçue et ce qu'un client aurait fait ensuite."
+    ],
+    "labels": {
+      "name": "Votre nom",
+      "email": "E-mail",
+      "website": "Site web",
+      "company": "Entreprise",
+      "industry": "Secteur"
+    },
+    "choose": "Choisir",
+    "industries": {
+      "realEstate": "Immobilier",
+      "homeServices": "Services à domicile",
+      "law": "Cabinet d'avocats",
+      "propertyMgmt": "Gestion locative",
+      "insurance": "Assurance",
+      "accounting": "Comptabilité ou fiscalité",
+      "agencies": "Agence",
+      "other": "Autre"
+    },
+    "submit": "Lancer mon test gratuit",
+    "fine": "Gratuit, sans appel. Vos informations servent uniquement à envoyer le résultat.",
+    "invalid": "Veuillez saisir un e-mail et un site web valides.",
+    "failed": "Une erreur s'est produite. Réessayez ou passez par notre page contact.",
+    "doneTitle": "C'est noté. Votre test est en cours.",
+    "doneBody": "Un fondateur le réalisera et vous enverra le résultat en un jour ouvré. Pour en parler directement, réservez un appel gratuit de 30 minutes.",
+    "bannerEyebrow": "Test gratuit",
+    "bannerTitle": "En combien de temps répondez-vous à un nouveau prospect ?",
+    "bannerBody": "Nous vous envoyons une vraie demande, mesurons la réponse et vous envoyons le résultat. Gratuit, en un jour ouvré.",
+    "bannerCta": "Lancer mon test gratuit"
   }
 }
