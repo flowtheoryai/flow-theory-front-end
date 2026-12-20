@@ -30,6 +30,7 @@ const POSTS_PER_PAGE = 6;
 const authorImages: Record<string, string> = {
   "Hakim Cisse": hakimImage,
   "Yassine Diallo": yassineImage,
+  "Yassine Issoufou": yassineImage,
   "Yunus Kounkourou": yunusImage,
 };
 

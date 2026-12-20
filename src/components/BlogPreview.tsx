@@ -19,6 +19,7 @@ import { BLOG_API_BASE_URL as API_BASE_URL } from "@/lib/blogApi";
 const authorImages: Record<string, string> = {
   "Hakim Cisse": hakimImage,
   "Yassine Diallo": yassineImage,
+  "Yassine Issoufou": yassineImage,
   "Yunus Kounkourou": yunusImage,
 };
 

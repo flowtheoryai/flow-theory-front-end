@@ -6,6 +6,7 @@ import { useTheme } from "./ThemeProvider";
 import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import logoSrc from "@/assets/flow-theory-logo.png";
+import { STRATEGY_CALL_URL } from "@/lib/links";
 
 interface HeaderProps {
   onContactClick: () => void;
@@ -125,12 +126,14 @@ export const Header = ({ onContactClick }: HeaderProps) => {
               </button>
 
               <Button
-                onClick={() => navigate("/contact")}
+                asChild
                 className="hidden md:inline-flex gap-2 text-mono rounded-none px-5"
                 size="sm"
               >
-                {t("nav.bookIntro")}
-                <ArrowRight className="w-3 h-3" />
+                <a href={STRATEGY_CALL_URL} target="_blank" rel="noopener noreferrer">
+                  {t("nav.bookIntro")}
+                  <ArrowRight className="w-3 h-3" />
+                </a>
               </Button>
 
               <button
@@ -167,6 +170,14 @@ export const Header = ({ onContactClick }: HeaderProps) => {
                 ))}
               </div>
             ))}
+            <a
+              href={STRATEGY_CALL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 mx-4 px-4 py-3 text-mono text-center bg-primary text-primary-foreground"
+            >
+              {t("nav.bookIntro")}
+            </a>
           </nav>
         </div>
       )}

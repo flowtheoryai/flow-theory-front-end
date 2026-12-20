@@ -6,7 +6,7 @@
     "caseStudies": "Case Studies",
     "blog": "Blog",
     "contact": "Contact",
-    "bookIntro": "Book intro"
+    "bookIntro": "Free Strategy Call"
   },
   "common": {
     "getInTouch": "Get in touch",
@@ -14,34 +14,35 @@
     "readMore": "Read more",
     "previous": "Previous",
     "next": "Next",
-    "home": "Home"
+    "home": "Home",
+    "bookStrategyCall": "Book a free Strategy Call"
   },
   "hero": {
-    "featured": "Featured: $96K saved · APT Locator",
-    "title1": "Your operations,",
-    "title2": "engineered to flow.",
-    "sideNote": "We analyze how your business runs today, identify exactly where we can create leverage, and build systems your team will actually use.",
-    "tagline": "Less hype. More measurable outcomes.",
-    "cta": "Get in touch",
-    "explore": "Explore our work →",
-    "footerLeft": "Strategy / Systems / Impact",
+    "featured": "Free 30 minute Strategy Call with a founder",
+    "title1": "No lead, request or file",
+    "title2": "slips through.",
+    "sideNote": "We set up the background systems that answer new inquiries in minutes, chase what's missing, and keep clients updated, using the tools you already have.",
+    "tagline": "Built in your own accounts. Fixed price. Kept working after launch.",
+    "cta": "Book a free Strategy Call",
+    "explore": "For larger teams →",
+    "footerLeft": "Capture / Follow up / Keep clients updated",
     "scroll": "Scroll ↓",
     "panel": {
       "status": "Status: Operating",
       "ref": "Ref: FT / 2026",
       "live": "Systems live",
-      "featuredTag": "Case file",
-      "brief": "Brief"
+      "featuredTag": "Free",
+      "brief": "What we do"
     },
     "metrics": {
-      "savedLabel": "Scope",
-      "savedValue": "Strategy to production",
-      "hoursLabel": "Adoption",
-      "hoursValue": "Trained, not just deployed",
-      "layersLabel": "Method",
-      "layersValue": "STRATUM, 7 layers",
-      "buildLabel": "Engagements",
-      "buildValue": "Boutique, by design"
+      "savedLabel": "Where",
+      "savedValue": "Built in your accounts",
+      "hoursLabel": "Ownership",
+      "hoursValue": "You own everything",
+      "layersLabel": "Price",
+      "layersValue": "Fixed, agreed up front",
+      "buildLabel": "After launch",
+      "buildValue": "We keep it working"
     }
   },
   "clientsStrip": {
@@ -74,8 +75,8 @@
   },
   "about": {
     "eyebrow": "Our clients",
-    "titleA": "Trusted by",
-    "titleB": "innovative companies."
+    "titleA": "Businesses",
+    "titleB": "we've built for."
   },
   "whatWeDo": {
     "eyebrow": "What we do",
@@ -151,9 +152,9 @@
     "cta": "Start Building With Us"
   },
   "services": {
-    "eyebrow": "Services",
-    "titleA": "Your trusted partner",
-    "titleB": "for AI transformation.",
+    "eyebrow": "For larger teams",
+    "titleA": "More revenue, lower costs,",
+    "titleB": "fewer manual hours.",
     "items": {
       "audits": {
         "title": "AI Exploratory Milestones",
@@ -427,7 +428,7 @@
     "eyebrow": "Let's talk",
     "titleA": "Get in touch with",
     "titleB": "the Flow Theory team.",
-    "intro": "Whether you're exploring our services, interested in a career, looking to partner, or just want to say hello, drop us a note and we'll reply within 24 hours.",
+    "intro": "Whether you're exploring our services, interested in a career, looking to partner, or just want to say hello, drop us a note and we'll reply within one business day.",
     "labels": {
       "firstName": "01 / First name",
       "lastName": "02 / Last name",
@@ -456,13 +457,13 @@
     "submit": "Send message",
     "sending": "Sending",
     "toastSuccessTitle": "Message sent.",
-    "toastSuccessDesc": "We'll be in touch within 24 hours.",
+    "toastSuccessDesc": "We'll be in touch within one business day.",
     "toastErrorTitle": "Error",
     "toastErrorDesc": "Failed to send. Please try again."
   },
   "contactDialog": {
     "title": "Get in Touch",
-    "description": "Tell us about your project and we'll reach out within 24 hours.",
+    "description": "Tell us about your project and we'll reach out within one business day.",
     "name": "Name",
     "email": "Email",
     "company": "Company",
@@ -478,12 +479,12 @@
     "submit": "Send Message",
     "sending": "Sending...",
     "toastSuccessTitle": "Message sent!",
-    "toastSuccessDesc": "We'll get back to you within 24 hours.",
+    "toastSuccessDesc": "We'll get back to you within one business day.",
     "toastErrorTitle": "Error",
     "toastErrorDesc": "Failed to send message. Please try again."
   },
   "footer": {
-    "tagline": "AI transformation built on strategy, discovery, and measurable results. Built by dreamers, for ambitious companies.",
+    "tagline": "Systems that make sure no lead, request or file slips through. Built in your accounts, kept working after launch.",
     "navigate": "Navigate",
     "connect": "Connect",
     "copyright": "© 2026 Flow Theory AI",
@@ -704,11 +705,122 @@
     }
   },
   "ctaBanner": {
-    "eyebrow": "/ Last call",
-    "titleA": "Don't fall behind.",
-    "titleB": "Move while it still counts.",
-    "lead": "The gap between AI-native companies and everyone else compounds every quarter. Let's talk about where you stand.",
+    "eyebrow": "/ Next step",
+    "titleA": "Find what's slipping through.",
+    "titleB": "In 30 minutes.",
+    "lead": "A free call with one of our founders. You'll leave with a short written summary of what we found and what we'd fix first, whether or not you work with us.",
     "meshLabel": "Topology / Founding team",
     "meshId": "MESH-FT-003"
+  },
+  "slips": {
+    "eyebrow": "Where it slips through",
+    "titleA": "What slips through",
+    "titleB": "in your business.",
+    "intro": "Different industries, same problem: something comes in, and nobody gets to it fast enough. Here's where we usually find it.",
+    "slipsLabel": "What slips through",
+    "fixLabel": "What we set up",
+    "closing": "Don't see your industry? If work comes in and has to be followed up, we can probably help.",
+    "items": {
+      "realEstate": {
+        "title": "Real estate",
+        "problem": "Website leads waiting hours or days for a reply, while they contact other agents.",
+        "fix": "Every new lead gets a text and email in minutes, and lands in your CRM."
+      },
+      "homeServices": {
+        "title": "Home services",
+        "problem": "Calls missed while the crew is on a job, and callers who just ring the next company.",
+        "fix": "Every missed call gets a text back that collects the job details."
+      },
+      "propertyMgmt": {
+        "title": "Property management",
+        "problem": "Maintenance requests scattered across calls, texts, email and the portal.",
+        "fix": "Requests sorted by urgency, sent to the right vendor, and tenants told what happens next."
+      },
+      "law": {
+        "title": "Law firms",
+        "problem": "New inquiries that arrive after hours and wait until someone checks the inbox.",
+        "fix": "Every inquiry gets a reply in minutes, answers a few questions and picks a consult time."
+      },
+      "insurance": {
+        "title": "Insurance agencies",
+        "problem": "Renewals noticed late, after the client has already started shopping around.",
+        "fix": "Each renewal flagged early, with the details and a drafted check-in ready."
+      },
+      "accounting": {
+        "title": "Tax and accounting",
+        "problem": "Hours spent chasing clients for missing documents.",
+        "fix": "Each client gets their own checklist and reminders until everything is in."
+      },
+      "agencies": {
+        "title": "Marketing agencies",
+        "problem": "Client reports that eat days of unbilled time every month.",
+        "fix": "Reports built from your clients' accounts, with the summary drafted for you to edit."
+      },
+      "services": {
+        "title": "Title, mortgage and other service firms",
+        "problem": "Clients and partners calling to ask where their file stands.",
+        "fix": "Everyone on the file gets an update at each step, automatically."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "titleA": "Start with one fix.",
+    "titleB": "Add more when it pays off.",
+    "stepLabel": "Step",
+    "ctaNote": "No prep needed. No obligation.",
+    "steps": {
+      "call": {
+        "title": "Free Strategy Call",
+        "body": "30 minutes with a founder. We find where leads, requests or paperwork slip through, and you get a short written summary either way."
+      },
+      "build": {
+        "title": "We build one fix",
+        "body": "Fixed price and fixed scope, agreed in writing. We build it in your own accounts with the tools you already use, and show your team how it works."
+      },
+      "keep": {
+        "title": "We keep it working",
+        "body": "We watch it, fix it if one of your tools changes, and tune it as you grow. When the first fix pays off, we add the next one."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "titleA": "Straight",
+    "titleB": "answers.",
+    "items": {
+      "hire": {
+        "q": "Why not just hire someone?",
+        "a": "An extra admin costs a salary, training and management, and still goes home at 5pm. What we set up runs nights and weekends and frees the people you already have for the work that needs a person. Often it means a hire isn't needed yet."
+      },
+      "freelancer": {
+        "q": "Why not a freelancer?",
+        "a": "You can. The usual problem is that the work lives in the freelancer's own accounts, isn't documented, and stops being looked after when they move on. We build in your accounts, hand over the logins and a written guide, and stay on to keep it working."
+      },
+      "own": {
+        "q": "Do I own what you build?",
+        "a": "Yes. Everything lives in your own accounts, with logins and documentation handed over. If you ever stop working with us, it keeps running."
+      },
+      "tools": {
+        "q": "Do I need new software?",
+        "a": "Usually not. We start with what you already have: your website, phone, email, CRM and calendar. If a new tool would genuinely help, we explain why on the call, and any subscription is in your name at its normal price."
+      },
+      "price": {
+        "q": "What does it cost?",
+        "a": "Each setup is a fixed price agreed before we start, based on what we connect, not on hours. The smallest start with a single fix. You get the exact number in writing after the free Strategy Call."
+      },
+      "ai": {
+        "q": "Is this AI?",
+        "a": "Sometimes. We use whatever actually fixes the problem: simple automation, better use of the tools you have, or AI where it helps, such as reading and sorting incoming requests. You don't need to manage any of it."
+      },
+      "breaks": {
+        "q": "What happens if something breaks?",
+        "a": "During the warranty after launch, if it doesn't do what we agreed in writing, we fix it at no charge. After that, the monthly plan covers monitoring and fixes when one of your tools changes."
+      },
+      "larger": {
+        "q": "We're a larger company. Do you work with us?",
+        "a": "Yes. For larger teams we start with an AI Audit: we interview leadership and staff separately, find where time and money are lost, and recommend fixes with their expected impact. Then we build them together with your IT team."
+      }
+    }
   }
 }

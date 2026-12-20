@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { STRATEGY_CALL_URL } from "@/lib/links";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
@@ -55,10 +55,10 @@ export const CTABanner = () => {
               size="lg"
               className="group mt-10 rounded-none font-medium tracking-wide px-8 py-6 text-sm uppercase"
             >
-              <Link to="/contact">
-                {t("common.getInTouch")}
+              <a href={STRATEGY_CALL_URL} target="_blank" rel="noopener noreferrer">
+                {t("common.bookStrategyCall")}
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </Link>
+              </a>
             </Button>
           </div>
         </div>
