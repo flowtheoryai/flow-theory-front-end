@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Check, ExternalLink, RotateCcw, UserRound, Zap, Users } from "lucide-react";
 import eenLogo from "@/assets/een-logo.png";
-import { CaseStudyTemplate, CornerTicks, type CaseStudyData } from "@/components/case-study/CaseStudyTemplate";
+import { CaseStudyTemplate, CornerTicks, Toggle, type CaseStudyData } from "@/components/case-study/CaseStudyTemplate";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { ARVYX_SHOTS, ARVYX_URL } from "@/lib/work";
 import { cn } from "@/lib/utils";
@@ -131,7 +131,7 @@ const Showcase = () => {
             </div>
             <div className="lg:col-span-6 self-end space-y-4" style={staggerStyle(1, isVisible)}>
               <p className="text-subheading">
-                The property analysis platform we designed and built for Empower Estates Network. One address in, the whole deal out. Every number comes from fixed rules, never from AI guesswork.
+                The SaaS platform Empower Estates Network asked for, designed and built by us. One address in, the whole deal out. Every number comes from fixed rules, never from AI guesswork.
               </p>
               <a href={ARVYX_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-mono text-xs text-primary">
                 Visit arvyx.ai <ExternalLink className="h-3.5 w-3.5" />
@@ -169,40 +169,164 @@ const Showcase = () => {
   );
 };
 
+/* Part two: fixing EEN's own sales operation. Three reps, three records, one seller. */
+const DedupeVisual = () => {
+  const [mode, setMode] = useState<"before" | "after">("after");
+  const reduce = useReducedMotion();
+  const after = mode === "after";
+  const reps = [70, 160, 250];
+  const accent = "hsl(var(--primary))";
+  const warn = "#f4a100";
+  const idle = "hsl(var(--foreground) / 0.15)";
+
+  return (
+    <div className="relative border border-border/60 bg-background/60 backdrop-blur-sm p-5 sm:p-7">
+      <CornerTicks />
+      <svg viewBox="0 0 560 320" className="w-full h-auto" role="img" aria-label="Three sales reps calling one seller before, and one conversation after deduplication">
+        {/* reps */}
+        {reps.map((y, i) => (
+          <g key={y} transform={`translate(30 ${y - 26})`}>
+            <rect width="110" height="52" fill="hsl(var(--card))" stroke={after && i > 0 ? idle : after ? accent : warn} style={{ transition: "stroke .4s" }} />
+            <circle cx="26" cy="26" r="11" fill={after && i > 0 ? idle : after ? accent : warn} style={{ transition: "fill .4s" }} />
+            <text x="46" y="31" fill="hsl(var(--foreground))" fontSize="14" fontFamily="Inter">Rep {i + 1}</text>
+          </g>
+        ))}
+        {/* contact records */}
+        <text x="280" y="34" textAnchor="middle" fill="hsl(var(--muted-foreground))" fontSize="13" fontFamily="Inter">Contact records</text>
+        {reps.map((y, i) => (
+          <motion.g
+            key={`rec-${i}`}
+            animate={{ x: 0, y: after ? 160 - y : 0, opacity: after && i !== 1 ? 0 : 1 }}
+            transition={{ duration: reduce ? 0 : 0.6, ease: [0.16, 1, 0.3, 1] }}
+          >
+            <rect x="230" y={y - 18} width="100" height="36" fill="hsl(var(--background))" stroke={after ? accent : warn} />
+            <rect x="242" y={y - 6} width="56" height="5" fill={after ? accent : warn} opacity={0.7} />
+            <rect x="242" y={y + 4} width="36" height="5" fill={after ? accent : warn} opacity={0.45} />
+          </motion.g>
+        ))}
+        {/* lines */}
+        {reps.map((y, i) => {
+          const show = !after || i === 1;
+          return (
+            <g key={`ln-${i}`} style={{ opacity: show ? 1 : 0, transition: "opacity .4s" }}>
+              <path d={`M140 ${y} H230`} stroke={after ? accent : warn} strokeWidth={2} fill="none" />
+              <path d={`M330 ${after ? 160 : y} C380 ${after ? 160 : y} 390 160 430 160`} stroke={after ? accent : warn} strokeWidth={2} fill="none" />
+            </g>
+          );
+        })}
+        {/* seller / property */}
+        <g transform="translate(430 110)">
+          <rect width="110" height="100" fill="hsl(var(--card))" stroke={after ? accent : warn} style={{ transition: "stroke .4s" }} />
+          <path d="M55 22 L85 46 H77 V72 H33 V46 H25 Z" fill={after ? accent : warn} style={{ transition: "fill .4s" }} />
+          <text x="55" y="122" textAnchor="middle" fill="hsl(var(--muted-foreground))" fontSize="13" fontFamily="Inter">One seller</text>
+        </g>
+        {!reduce &&
+          reps.map((y, i) =>
+            !after || i === 1 ? (
+              <motion.circle
+                key={`${mode}-dot-${i}`}
+                r="5"
+                fill={after ? accent : warn}
+                style={{ offsetPath: `path("M140 ${y} H330 C380 ${after ? 160 : y} 390 160 430 160")` } as React.CSSProperties}
+                initial={{ offsetDistance: "0%" }}
+                animate={{ offsetDistance: "100%" }}
+                transition={{ duration: 2.2, ease: "easeInOut", repeat: Infinity, repeatDelay: 0.6, delay: i * 0.25 }}
+              />
+            ) : null,
+          )}
+      </svg>
+      <div className="mt-4 flex flex-wrap items-center gap-4">
+        <Toggle id="een-dedupe" value={mode} onChange={(v) => setMode(v as typeof mode)} options={[{ v: "before", label: "Before" }, { v: "after", label: "After" }]} />
+        <AnimatePresence mode="wait">
+          <motion.p key={mode} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} className="text-sm text-muted-foreground flex-1 min-w-[200px]">
+            {after ? "Records for one address are merged, so the seller hears from one rep." : "Three records for one address meant three reps calling the same seller."}
+          </motion.p>
+        </AnimatePresence>
+      </div>
+    </div>
+  );
+};
+
+
+const opsFixes = [
+  { big: "Near zero", t: "Duplicate seller calls", d: "Every record tied to an address is found and merged across all dialer queues, so each seller hears from one rep." },
+  { big: "3 to 5x faster", t: "Buyer outreach", d: "When a property goes under contract, matched buyers are contacted within minutes. Disposition delays fell an estimated 60 to 75%." },
+  { big: "Instant", t: "Hot lead alerts", d: "Founders get an alert the moment a rep logs a high-intent lead, so they can coach and step in while it matters." },
+];
+
+const OperationsSection = () => {
+  const { ref, isVisible } = useScrollReveal({ threshold: 0.1 });
+  return (
+    <section className="py-20 sm:py-28 relative">
+      <div ref={ref} className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-screen-2xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+            <div className="lg:col-span-5" style={staggerStyle(0, isVisible)}>
+              <span className="text-mono text-primary block mb-4">Part two</span>
+              <h2 className="text-heading font-serif">
+                Fixing the <span className="text-gradient">sales engine</span>
+              </h2>
+              <div className="accent-bar mt-6" />
+              <p className="text-subheading mt-6">
+                Alongside the product, we rebuilt how Empower Estates Network's own team works. Their CRM had hit its limits: reps called the same sellers, buyers heard about deals late, and the founders found out about hot leads after the fact.
+              </p>
+            </div>
+            <div className="lg:col-span-7" style={staggerStyle(1, isVisible)}>
+              <DedupeVisual />
+              <p className="text-sm text-muted-foreground mt-3">Seller deduplication across every dialer queue.</p>
+            </div>
+          </div>
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-px bg-border/30 border border-border/40">
+            {opsFixes.map((f, i) => (
+              <article key={f.t} className="relative bg-background p-8 group hover:bg-primary/[0.03] transition-colors duration-500" style={staggerStyle(i + 2, isVisible, { delay: 0.08 })}>
+                <span className="absolute top-0 left-0 h-px w-0 group-hover:w-full bg-primary transition-all duration-500" />
+                <div className="font-serif text-4xl tracking-tight text-gradient">{f.big}</div>
+                <h3 className="font-serif text-2xl tracking-tight mt-3 mb-2">{f.t}</h3>
+                <p className="text-muted-foreground leading-relaxed">{f.d}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
 const data: CaseStudyData = {
   slug: "empower-estates-network",
   company: "Empower Estates Network",
-  seoTitle: "Empower Estates Network Case Study: ARVYX and a CRM That Runs the Deal",
-  seoDescription: "How we built ARVYX, a property analysis platform, for Empower Estates Network, connected it to GoHighLevel, and automated seller deduplication, buyer outreach and hot lead alerts.",
+  seoTitle: "Empower Estates Network Case Study: We Built ARVYX, Their SaaS Platform",
+  seoDescription: "Empower Estates Network wanted a property analysis product for real estate investors. We designed and built ARVYX, connected it to GoHighLevel, and rebuilt their sales operation.",
   logo: <img src={eenLogo} alt="Empower Estates Network" className="h-16 w-auto rounded-sm" />,
   sector: "Real estate wholesaling",
   headline: (
     <>
-      From a new lead to a <span className="text-gradient">priced deal</span>, automatically
+      They wanted a SaaS. <span className="text-gradient">We built ARVYX.</span>
     </>
   ),
   intro:
-    "Empower Estates Network is a fast-growing real estate wholesaler. We designed and built ARVYX, its property analysis platform, connected it straight into the CRM, and automated the work around every deal: seller calls, buyer outreach and lead alerts.",
+    "Empower Estates Network, a fast-growing real estate wholesaler, wanted its own software product for investors. We designed and built it end to end: ARVYX, a property analysis platform that lives inside the CRM. Then we rebuilt their own sales operation around it.",
   heroVisual: <HeroVisual />,
-  heroCaption: "The \"Run ARVYX report\" workflow action in GoHighLevel. Example figures.",
+  heroCaption: "ARVYX's \"Run ARVYX report\" action inside GoHighLevel. Example figures.",
   stats: [
+    { to: 1, label: "SaaS product, designed and built end to end" },
+    { to: 7, label: "parts of the platform, from reports to a Chrome extension" },
     { to: 0, label: "duplicate seller calls, down to near zero" },
     { to: 5, prefix: "3 to ", suffix: "x", label: "faster buyer outreach" },
-    { to: 10, label: "best comparable sales behind every valuation" },
-    { to: 3, label: "deal calculators: wholesale, flip and BRRRR" },
   ],
-  challengeTitle: "Speed and reputation, both at risk",
-  challengeIntro: "In wholesaling, the team that prices a deal first and calls the seller once wins. Growth was putting both at risk.",
+  challengeTitle: "A product idea and a team at its limits",
+  challengeIntro: "Empower Estates Network came to us with two problems: a product they wanted to sell, and a sales operation that growth had outrun.",
   challenges: [
+    { t: "A SaaS they wanted, not yet built", d: "They wanted a product investors could pay for: one address in, a value they can defend and a max offer out. They needed a team to design and build it." },
     { t: "Pricing a deal took hours", d: "Every lead meant pulling records, finding comps and running numbers by hand before anyone could make an offer." },
     { t: "Fragmented seller data", d: "Several contact records were often tied to one property, so different reps called the same seller and frustrated leads." },
-    { t: "Slow buyer outreach", d: "Once a property went under contract, buyers were contacted by hand from spreadsheets, and the deal sat cold." },
-    { t: "No real-time view", d: "Founders often heard about hot leads hours or days after first contact." },
+    { t: "Slow buyer outreach and no real-time view", d: "Buyers were contacted by hand from spreadsheets once a deal was under contract, and founders heard about hot leads hours or days late." },
   ],
-  solutionsTitle: "A platform, connected to the CRM",
-  solutionsIntro: "We built ARVYX first, then wired it and a set of automations into the CRM the team already works in. Select a system to see how it works.",
+  solutionsTitle: "Part one: the SaaS we built",
+  solutionsIntro: "We took ARVYX from idea to product: the valuation engine, the web app, the deal tools and a GoHighLevel app, then wired the automations into the CRM. Select a system to see how it works.",
   solutions: [
     {
+      tag: "The SaaS",
       name: "ARVYX property analysis",
       metric: "One address",
       metricLabel: "in, the whole deal out",
@@ -210,6 +334,7 @@ const data: CaseStudyData = {
       flow: ["An address is entered", "Comps found, filtered, ranked and adjusted", "ARV, confidence, max offer and a PDF report"],
     },
     {
+      tag: "The SaaS",
       name: "ARVYX inside GoHighLevel",
       metric: "Zero tab switching",
       metricLabel: "reports run from the contact",
@@ -217,6 +342,7 @@ const data: CaseStudyData = {
       flow: ["Rep opens ARVYX inside the CRM", "Picks a contact and runs the report", "Numbers and a note saved on the contact"],
     },
     {
+      tag: "The SaaS",
       name: "Hands-free report action",
       metric: "Automatic",
       metricLabel: "the moment a lead arrives",
@@ -224,6 +350,7 @@ const data: CaseStudyData = {
       flow: ["A new lead enters the CRM", "The workflow runs the full ARVYX report", "ARV and max offer land on the contact"],
     },
     {
+      tag: "Operations",
       name: "Cash buyer matching",
       metric: "3 to 5x faster",
       metricLabel: "buyer outreach",
@@ -231,6 +358,7 @@ const data: CaseStudyData = {
       flow: ["Property moves to Under Contract", "Buyers matched on area, price and type", "Deal sent to every matched buyer"],
     },
     {
+      tag: "Operations",
       name: "Seller deduplication",
       metric: "Near zero",
       metricLabel: "duplicate seller calls",
@@ -238,6 +366,7 @@ const data: CaseStudyData = {
       flow: ["A new lead enters the CRM", "All records for that address merged", "One rep, one conversation"],
     },
     {
+      tag: "Operations",
       name: "Hot lead alerts",
       metric: "Instant",
       metricLabel: "alerts to the founders",
@@ -245,22 +374,27 @@ const data: CaseStudyData = {
       flow: ["A rep logs a hot lead", "Founders alerted instantly", "Real-time coaching and follow-up"],
     },
   ],
-  showcase: <Showcase />,
-  resultsTitle: "A disciplined, faster deal machine",
-  resultsIntro: "The team prices deals in minutes inside the CRM it already uses, calls each seller once and gets buyers on a deal while it is hot.",
+  showcase: (
+    <>
+      <Showcase />
+      <OperationsSection />
+    </>
+  ),
+  resultsTitle: "A product of their own, and a faster deal machine",
+  resultsIntro: "Empower Estates Network now owns a SaaS platform for investors, and its own team prices deals in minutes inside the CRM, calls each seller once and gets buyers on a deal while it is hot.",
   results: [
+    { big: "ARVYX", d: "a SaaS product of their own, live at arvyx.ai" },
     { big: "Minutes", d: "to price a deal, inside the CRM" },
     { big: "Near zero", d: "duplicate seller calls" },
     { big: "3 to 5x faster", d: "buyer outreach, with disposition delays cut an estimated 60 to 75%" },
-    { big: "Instant", d: "alerts on every high-intent lead" },
   ],
   beforeAfter: [
+    { label: "Their product", before: "An idea for investor software", after: "ARVYX, a full SaaS platform at arvyx.ai" },
     { label: "Pricing a deal", before: "Hours of records, comps and spreadsheets", after: "A full ARVYX report the moment the lead lands" },
     { label: "Seller calls", before: "Several reps calling the same seller", after: "One property, one conversation" },
-    { label: "Buyer outreach", before: "Manual spreadsheets, hours per deal", after: "Matched buyers contacted within minutes" },
   ],
-  closingTitle: "Custom software, built to run your business",
-  closing: "ARVYX grew from one firm's workflow into a full product, with plans, a deal marketplace and a Chrome extension. If your team needs software that fits how it actually works, let's talk.",
+  closingTitle: "Have a product in mind?",
+  closing: "We design and build SaaS products for our clients, from the first screen to the integrations that make them useful. If you have one in mind, or a team that has outgrown its tools, let's talk.",
 };
 
 const EenCaseStudy = () => <CaseStudyTemplate data={data} />;

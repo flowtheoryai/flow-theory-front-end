@@ -83,6 +83,8 @@ export interface CaseStat {
 }
 
 export interface CaseSolution {
+  /* Optional group label shown on the card, such as "The SaaS" or "Operations". */
+  tag?: string;
   name: string;
   metric: string;
   metricLabel: string;
@@ -221,7 +223,7 @@ export const CaseStudyTemplate = ({ data }: { data: CaseStudyData }) => {
                   className={cn("relative text-left bg-background p-6 group transition-colors duration-500", sel === i ? "bg-primary/[0.06]" : "hover:bg-primary/[0.03]")}
                 >
                   <span className={cn("absolute top-0 left-0 h-px bg-primary transition-all duration-500", sel === i ? "w-full" : "w-0 group-hover:w-full")} />
-                  <span className="text-mono text-[10px] tracking-widest text-foreground/40 block mb-4">/ {String(i + 1).padStart(2, "0")}</span>
+                  <span className="text-mono text-[10px] tracking-widest text-foreground/40 block mb-4">/ {String(i + 1).padStart(2, "0")}{s.tag ? `  ${s.tag}` : ""}</span>
                   <h3 className="font-serif text-xl tracking-tight mb-4 min-h-[3.5rem]">{s.name}</h3>
                   <div className="text-lg font-semibold text-foreground">
                     {s.metric} <span className="text-xs font-normal text-muted-foreground">{s.metricLabel}</span>
