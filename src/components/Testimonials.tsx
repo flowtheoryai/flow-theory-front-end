@@ -1,4 +1,3 @@
-import { Play } from "lucide-react";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { useTranslation } from "react-i18next";
 
@@ -11,10 +10,6 @@ export const Testimonials = () => {
       <div ref={ref} className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-4xl mx-auto">
           <div className="mb-16">
-            <span className="text-mono text-primary/70 block mb-6" style={staggerStyle(0, isVisible)}>
-              <Play className="w-3.5 h-3.5 inline mr-2" />
-              {t("testimonials.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, isVisible)}>
               {t("testimonials.titleA")} <span className="text-gradient">{t("testimonials.titleB")}</span>
             </h2>

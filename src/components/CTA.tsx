@@ -89,9 +89,6 @@ export const CTA = () => {
       <div ref={ref} className="container mx-auto px-6 md:px-20 lg:px-28 max-w-[1600px]">
         <div className="grid grid-cols-12 gap-6 md:gap-10">
           <div className="col-span-12 lg:col-span-5 lg:sticky lg:top-32 lg:self-start">
-            <span className="text-mono text-primary/70 block mb-6" style={staggerStyle(0, isVisible)}>
-              {t("cta.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, isVisible)}>
               {t("cta.titleA")}<br />
               <span className="text-gradient italic font-light">{t("cta.titleB")}</span>

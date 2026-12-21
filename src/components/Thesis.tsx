@@ -27,9 +27,6 @@ export const Thesis = () => {
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
               <div className="lg:col-span-5" style={staggerStyle(1, isVisible)}>
-                <span className="text-mono text-primary/70 block mb-6">
-                  {t("thesis.label")}
-                </span>
                 <h2 className="text-heading font-serif">
                   {t("thesis.titleA")}{" "}
                   <span className="text-gradient italic font-light">

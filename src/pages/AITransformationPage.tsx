@@ -53,9 +53,6 @@ const AITransformationPage = () => {
             />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-end">
               <div className="lg:col-span-7" style={staggerStyle(0, heroVisible)}>
-                <span className="text-mono text-primary/70 block mb-6">
-                  {t("svc.transformation.eyebrow")}
-                </span>
                 <h1 className="text-display font-serif">{t("svc.transformation.title")}</h1>
                 <div className="accent-bar mt-6" />
               </div>
@@ -85,9 +82,6 @@ const AITransformationPage = () => {
               <CornerTicks />
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
                 <div className="lg:col-span-5">
-                  <span className="text-mono text-primary/70 block mb-6">
-                    {t("svc.transformation.strategy.label")}
-                  </span>
                   <h2 className="text-heading font-serif">{t("svc.transformation.strategy.title")}</h2>
                 </div>
                 <div className="lg:col-span-7 space-y-6">
@@ -108,9 +102,6 @@ const AITransformationPage = () => {
         <div ref={execRef} className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-screen-2xl mx-auto">
             <div className="mb-12 max-w-4xl" style={staggerStyle(0, execVisible)}>
-              <span className="text-mono text-primary/70 block mb-6">
-                {t("svc.transformation.execution.label")}
-              </span>
               <h2 className="text-heading font-serif">{t("svc.transformation.execution.title")}</h2>
               <div className="accent-bar mt-6" />
             </div>
@@ -158,7 +149,6 @@ const AITransformationPage = () => {
         <div ref={whyRef} className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
             <div className="lg:col-span-5" style={staggerStyle(0, whyVisible)}>
-              <span className="text-mono text-primary/70 block mb-6">{t("svc.transformation.why.label")}</span>
               <h2 className="text-heading font-serif">{t("svc.transformation.why.title")}</h2>
               <div className="accent-bar mt-6" />
             </div>
@@ -183,9 +173,6 @@ const AITransformationPage = () => {
         <div ref={capRef} className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-screen-2xl mx-auto">
             <div className="mb-12 max-w-4xl" style={staggerStyle(0, capVisible)}>
-              <span className="text-mono text-primary/70 block mb-6">
-                {t("svc.transformation.capabilities.label")}
-              </span>
               <h2 className="text-heading font-serif">{t("svc.transformation.capabilities.title")}</h2>
               <div className="accent-bar mt-6" />
             </div>

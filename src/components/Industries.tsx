@@ -117,9 +117,6 @@ export const Industries = () => {
         <div className="max-w-screen-2xl mx-auto">
           {/* Header */}
           <div ref={headerRef} className="mb-16">
-            <span className="text-mono text-primary/70 block mb-6" style={staggerStyle(0, headerVisible)}>
-              Where we operate
-            </span>
             <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
               <div>
                 <h2 className="text-heading max-w-3xl" style={staggerStyle(1, headerVisible)}>

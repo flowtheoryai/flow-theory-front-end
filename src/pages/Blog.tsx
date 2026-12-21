@@ -1,3 +1,4 @@
+import { BlogCover } from "@/components/BlogCover";
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Header } from "@/components/Header";
@@ -147,16 +148,7 @@ const Blog = () => {
                     title={blog.title}
                   >
                     <Card className="group h-full hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1 cursor-pointer overflow-hidden flex flex-col">
-                      {blog.cover_image_url && (
-                        <div className="aspect-video overflow-hidden">
-                          <img
-                            src={blog.cover_image_url}
-                            alt={blog.title}
-                            loading="lazy"
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                          />
-                        </div>
-                      )}
+                      <BlogCover post={blog} />
                       <CardHeader className="p-4 sm:p-6 pb-2">
                         <CardTitle className="text-lg sm:text-xl group-hover:text-primary transition-colors line-clamp-2">
                           {blog.title}

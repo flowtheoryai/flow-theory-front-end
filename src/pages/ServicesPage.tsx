@@ -30,7 +30,6 @@ const ServicesPage = () => {
           <div className="max-w-screen-2xl mx-auto">
             <div ref={headerRef} className="mb-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
               <div className="lg:col-span-7" style={staggerStyle(0, headerVisible)}>
-                <span className="text-mono text-primary/70 block mb-6">{t("svc.hub.eyebrow")}</span>
                 <h1 className="text-display font-serif">
                   {t("svc.hub.titleA")}<br />
                   <span className="text-gradient italic font-light">{t("svc.hub.titleB")}</span>

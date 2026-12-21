@@ -1,3 +1,4 @@
+import { BlogCover } from "@/components/BlogCover";
 import { useQuery } from "@tanstack/react-query";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
@@ -81,7 +82,6 @@ export const BlogPreview = () => {
         <div className="max-w-screen-2xl mx-auto">
           {/* Header */}
           <div ref={headerRef} className="mb-12 sm:mb-16">
-            <span className="text-mono text-primary/70 block mb-4" style={staggerStyle(0, headerVisible)}>{t("blogPreview.eyebrow")}</span>
             <h2 className="text-heading max-w-3xl" style={staggerStyle(1, headerVisible)}>
               {t("blogPreview.titleA")}<br />
               <span className="text-gradient">{t("blogPreview.titleB")}</span>
@@ -118,16 +118,7 @@ export const BlogPreview = () => {
                   style={staggerStyle(i, gridVisible, { delay: 0.12 })}
                 >
                   <Card className="group h-full hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1 cursor-pointer overflow-hidden flex flex-col">
-                    {post.cover_image_url && (
-                      <div className="aspect-video overflow-hidden">
-                        <img
-                          src={post.cover_image_url}
-                          alt={post.title}
-                          loading="lazy"
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                        />
-                      </div>
-                    )}
+                    <BlogCover post={post} />
                     <CardHeader className="p-4 sm:p-6 pb-2">
                       <CardTitle className="text-lg sm:text-xl group-hover:text-primary transition-colors line-clamp-2">
                         {post.title}

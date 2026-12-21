@@ -285,7 +285,18 @@
       }
     },
     "ctaLine": "Voyez comment cela fonctionnerait dans votre entreprise.",
-    "ctaButton": "Nous contacter"
+    "ctaButton": "Nous contacter",
+    "demo": {
+      "aria": "Exemple : une question en langage simple, avec une réponse tirée des données en direct et la source affichée.",
+      "q": "Quelles nouvelles demandes de la semaine dernière n'ont toujours pas eu de réponse ?",
+      "a1": "3 des 41 nouvelles demandes de la semaine dernière n'ont pas encore eu de réponse :",
+      "r1": "Formulaire du site, samedi 21h14, question sur les tarifs",
+      "r2": "Formulaire du site, dimanche 7h52, souhaite un appel cette semaine",
+      "r3": "Téléphone, jeudi 17h40, message vocal laissé",
+      "source": "Sources : CRM et journal d'appels · mis à jour il y a 4 min · Confiance : élevée",
+      "chip1": "Rédiger une réponse pour chacune",
+      "chip2": "Qui en était responsable ?"
+    }
   },
   "caseStudy": {
     "eyebrow": "Études de cas",
@@ -495,7 +506,8 @@
     "navigate": "Naviguer",
     "connect": "Nous suivre",
     "copyright": "© 2026 Flow Theory AI",
-    "built": "Conçu avec précision et intention."
+    "built": "Conçu avec précision et intention.",
+    "industries": "Secteurs"
   },
   "lang": {
     "label": "Langue",
@@ -768,7 +780,8 @@
         "problem": "Des clients et partenaires qui appellent pour savoir où en est leur dossier.",
         "fix": "Chaque intervenant reçoit une mise à jour à chaque étape, automatiquement."
       }
-    }
+    },
+    "learnMore": "Voir comment nous le réglons"
   },
   "process": {
     "eyebrow": "Comment ça marche",
@@ -870,5 +883,85 @@
     "bannerTitle": "En combien de temps répondez-vous à un nouveau prospect ?",
     "bannerBody": "Nous vous envoyons une vraie demande, mesurons la réponse et vous envoyons le résultat. Gratuit, en un jour ouvré.",
     "bannerCta": "Lancer mon test gratuit"
+  },
+  "industryPage": {
+    "testCta": "Lancer mon test gratuit",
+    "promises": {
+      "p1": {
+        "title": "Réponse en quelques minutes, garantie",
+        "body": "Pour les configurations de réponse instantanée et de rappel par SMS : si un contact attend plus de 5 minutes la première réponse automatique à cause de notre système, les frais du mois sont offerts.",
+        "fine": "Ne couvre pas les frais de mise en place, les pannes d'opérateur, ni le suivi effectué par votre équipe."
+      },
+      "p2": {
+        "title": "Construit dans vos propres comptes",
+        "body": "Tout est dans vos comptes, avec les accès et un guide écrit remis. Si vous arrêtez de travailler avec nous, tout continue de fonctionner."
+      },
+      "p3": {
+        "title": "Fonctionne avec vos outils actuels",
+        "body": "Nous partons de votre CRM, téléphone, e-mail et agenda actuels. Si un nouvel outil est vraiment utile, il est à votre nom, au prix normal."
+      }
+    },
+    "realEstate": {
+      "seoTitle": "Automatisation du suivi des contacts et des anciens clients en immobilier",
+      "seoDesc": "Chaque nouveau contact traité en quelques minutes, des anciens clients qui ont encore de vos nouvelles après la vente, et des documents qui se relancent seuls.",
+      "crumb": "Immobilier",
+      "title": "Des contacts qui refroidissent. Des anciens clients qui partent ailleurs.",
+      "lead1": "La plupart des acheteurs et vendeurs choisissent l'agent qui répond en premier, et la plupart des anciens clients n'ont plus jamais de nouvelles de leur agent après la vente. Dans les deux cas, c'est un client que vous aviez déjà payé pour obtenir.",
+      "lead2": "Nous mettons en place le suivi qui tourne en arrière-plan, dans le CRM et le téléphone que vous utilisez déjà, pour que vos agents se consacrent aux clients qui sont prêts.",
+      "gridTitle": "Là où l'immobilier perd des affaires.",
+      "items": {
+        "speed": {
+          "title": "Des nouveaux contacts qui attendent",
+          "problem": "Les contacts du site et des portails attendent des heures une réponse, surtout le soir et le week-end, et contactent l'agent suivant.",
+          "fix": "Chaque nouveau contact reçoit un SMS et un e-mail en quelques minutes, répond à quelques questions, et arrive dans votre CRM avec les informations utiles."
+        },
+        "missed": {
+          "title": "Des appels manqués pendant les visites",
+          "problem": "Des appels manqués pendant que vous êtes avec un client, et des appelants qui ne laissent jamais de message.",
+          "fix": "Chaque appel manqué reçoit un SMS qui demande ce dont la personne a besoin et propose un créneau."
+        },
+        "past": {
+          "title": "Des anciens clients qui s'éloignent",
+          "problem": "Après la vente, les clients n'ont plus de nouvelles. Quand ils veulent déménager à nouveau, ils cherchent seuls.",
+          "fix": "Chaque ancien client reçoit un message personnel plusieurs fois par an : l'anniversaire de la vente, les prix des maisons vendues près de chez lui, un point sur le marché. Les réponses vont directement à son agent."
+        },
+        "paperwork": {
+          "title": "Relances de documents et appels de suivi",
+          "problem": "Des heures passées à courir après les signatures et les documents, et des clients qui appellent pour savoir où en est leur dossier.",
+          "fix": "Chaque dossier a sa liste de pièces avec des rappels jusqu'à ce que tout soit reçu, et les clients reçoivent un court SMS à chaque étape."
+        }
+      }
+    },
+    "law": {
+      "seoTitle": "Automatisation de l'accueil des clients et du suivi des dossiers pour cabinets d'avocats",
+      "seoDesc": "Chaque demande traitée en quelques minutes avec un créneau de consultation, des clients informés à chaque étape, et des documents qui se relancent seuls.",
+      "crumb": "Cabinets d'avocats",
+      "title": "Des demandes qui attendent. Des clients qui appellent pour avoir des nouvelles.",
+      "lead1": "Les personnes qui cherchent un avocat contactent souvent plusieurs cabinets et choisissent le premier qui répond. Une fois clientes, leur plainte la plus fréquente est de ne pas savoir où en est leur dossier.",
+      "lead2": "Nous mettons en place l'accueil et le suivi des clients qui tournent en arrière-plan, reliés aux outils de votre cabinet, pour que votre équipe se consacre au travail juridique.",
+      "gridTitle": "Là où les cabinets perdent des affaires.",
+      "items": {
+        "intake": {
+          "title": "Les demandes hors horaires",
+          "problem": "Les formulaires et appels reçus le soir attendent le lendemain matin, et la personne a déjà appelé un autre cabinet.",
+          "fix": "Chaque demande reçoit une réponse en quelques minutes, répond à quelques questions d'accueil et choisit un créneau de consultation."
+        },
+        "updates": {
+          "title": "Les appels « Où en est mon dossier ? »",
+          "problem": "Du temps perdu par l'équipe avec les clients qui appellent pour avoir des nouvelles, et des clients qui se sentent oubliés entre deux étapes.",
+          "fix": "Les clients reçoivent un court SMS à chaque étape de leur dossier, avec ce qui s'est passé et la suite."
+        },
+        "documents": {
+          "title": "Questionnaires et documents non renvoyés",
+          "problem": "Des questionnaires, formulaires signés et pièces qui arrivent en retard ou jamais, et des dossiers qui stagnent.",
+          "fix": "Chaque client reçoit une liste de pièces et des rappels courtois jusqu'à ce que tout soit reçu."
+        },
+        "noshows": {
+          "title": "Les consultations manquées",
+          "problem": "Des consultations réservées qui n'ont jamais lieu, et des créneaux vides qui auraient pu servir à quelqu'un d'autre.",
+          "fix": "Des rappels avant chaque consultation, avec un moyen simple de confirmer ou de décaler."
+        }
+      }
+    }
   }
 }

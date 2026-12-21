@@ -42,7 +42,6 @@ export const CTABanner = () => {
       <div ref={ref} className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-20 sm:py-28">
         <div className="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-7" style={staggerStyle(0, isVisible)}>
-            <span className="text-mono text-primary/70 block mb-6">{t("ctaBanner.eyebrow")}</span>
             <h2 className="text-heading font-serif">
               {t("ctaBanner.titleA")}
               <br />

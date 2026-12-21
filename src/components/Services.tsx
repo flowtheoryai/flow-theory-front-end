@@ -131,12 +131,6 @@ export const Services = () => {
         <div className="max-w-screen-2xl mx-auto">
           {/* Editorial header - matches site pattern */}
           <div ref={headerRef} className="mb-12 max-w-4xl">
-            <span
-              className="text-mono text-primary/70 block mb-6"
-              style={staggerStyle(0, headerVisible)}
-            >
-              {t("services.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, headerVisible)}>
               {t("services.titleA")}<br />
               <span className="text-gradient">{t("services.titleB")}</span>

@@ -1,3 +1,4 @@
+import { BlogCover } from "@/components/BlogCover";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -113,16 +114,7 @@ export const RelatedPosts = ({ currentPostId, maxPosts = 3 }: RelatedPostsProps)
             title={post.title}
           >
             <Card className="group h-full hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1 cursor-pointer overflow-hidden flex flex-col">
-              {post.cover_image_url && (
-                <div className="aspect-video overflow-hidden">
-                  <img
-                    src={post.cover_image_url}
-                    alt={post.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-              )}
+              <BlogCover post={post} />
               <CardHeader className="pb-2">
                 <CardTitle className="text-lg group-hover:text-primary transition-colors line-clamp-2">
                   {post.title}

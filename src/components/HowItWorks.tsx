@@ -15,7 +15,6 @@ export const HowItWorks = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-screen-2xl mx-auto">
           <div className="mb-14 max-w-3xl">
-            <span className="text-mono text-primary/70 block mb-6">{t("howItWorks.eyebrow")}</span>
             <h2 className="text-heading">
               {t("howItWorks.titleA")}<br />
               <span className="text-gradient">{t("howItWorks.titleB")}</span>

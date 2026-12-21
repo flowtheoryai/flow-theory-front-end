@@ -24,12 +24,6 @@ export const WhatWeDo = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-32 pb-8">
         <div className="max-w-screen-2xl mx-auto">
           <div ref={headerRef} className="mb-12 max-w-4xl">
-            <span
-              className="text-mono text-primary/70 block mb-6"
-              style={staggerStyle(0, headerVisible)}
-            >
-              {t("whatWeDo.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, headerVisible)}>
               {t("whatWeDo.titleA")}<br />
               <span className="text-gradient">{t("whatWeDo.titleB")}</span>

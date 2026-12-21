@@ -2,7 +2,6 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
-import stratumBrainScreenshot from "@/assets/stratum-brain-screenshot.png";
 import { useTranslation } from "react-i18next";
 
 // STRATUM letters + short titles stay in English by design.
@@ -39,9 +38,6 @@ export const Stratum = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-screen-2xl mx-auto">
           <div ref={headerRef} className="mb-20 max-w-4xl">
-            <span className="text-mono text-primary/70 block mb-6" style={staggerStyle(0, headerVisible)}>
-              {t("stratum.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, headerVisible)}>
               {t("stratum.titleA")}<br />
               <span className="text-gradient">{t("stratum.titleB")}</span>
@@ -144,18 +140,37 @@ export const Stratum = () => {
                       <span className="w-2.5 h-2.5 rounded-full bg-foreground/20" />
                     </div>
                     <div className="text-mono text-[10px] sm:text-xs text-muted-foreground truncate px-3">
-                      stratum.yourcompany.com
+                      ask.yourcompany.com
                     </div>
                     <div className="text-mono text-[10px] text-primary/60 hidden sm:block">LIVE</div>
                   </div>
 
                   <div className="relative overflow-hidden bg-background">
-                    <img
-                      src={stratumBrainScreenshot}
-                      alt="STRATUM interface answering a plain-English query against live CRM data, with confidence and reasoning."
-                      className="w-full h-auto block"
-                      loading="lazy"
-                    />
+                    <div className="p-4 sm:p-6 space-y-4 text-sm min-h-[320px]" role="img" aria-label={t("stratum.demo.aria")}>
+                      <div className="flex justify-end">
+                        <div className="max-w-[80%] bg-primary/10 border border-primary/20 px-4 py-2.5 text-foreground">
+                          {t("stratum.demo.q")}
+                        </div>
+                      </div>
+                      <div className="max-w-[90%] space-y-3">
+                        <p className="text-foreground leading-relaxed">{t("stratum.demo.a1")}</p>
+                        <ul className="space-y-1.5 text-muted-foreground">
+                          {["r1", "r2", "r3"].map((k) => (
+                            <li key={k} className="flex gap-2">
+                              <span className="mt-2 h-1 w-1 shrink-0 bg-primary" />
+                              <span>{t(`stratum.demo.${k}`)}</span>
+                            </li>
+                          ))}
+                        </ul>
+                        <p className="text-mono text-[10px] sm:text-xs text-muted-foreground border-t border-border/40 pt-3">
+                          {t("stratum.demo.source")}
+                        </p>
+                      </div>
+                      <div className="flex gap-2 flex-wrap">
+                        <span className="text-xs border border-border/60 px-3 py-1.5 text-muted-foreground">{t("stratum.demo.chip1")}</span>
+                        <span className="text-xs border border-border/60 px-3 py-1.5 text-muted-foreground">{t("stratum.demo.chip2")}</span>
+                      </div>
+                    </div>
                     <div className="absolute inset-0 pointer-events-none ring-1 ring-inset ring-primary/10" />
                   </div>
                 </div>
@@ -167,9 +182,6 @@ export const Stratum = () => {
           </div>
 
           <div ref={principlesRef} className="mt-24">
-            <div className="text-center mb-12" style={staggerStyle(0, principlesVisible)}>
-              <span className="text-mono text-primary/70">{t("stratum.principlesEyebrow")}</span>
-            </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-border/30">
               {principleKeys.map((k, i) => (
                 <div

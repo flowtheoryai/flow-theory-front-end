@@ -27,9 +27,6 @@ export const FlowDefinition = () => {
 
             <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-10 lg:gap-16">
               <div className="lg:w-1/2" style={staggerStyle(1, isVisible)}>
-                <span className="text-mono text-primary/70 block mb-6">
-                  {t("flowDefinition.label")}
-                </span>
                 <div className="flex items-baseline gap-4 flex-wrap">
                   <h2 className="text-display font-serif text-foreground lowercase">
                     {t("flowDefinition.word")}

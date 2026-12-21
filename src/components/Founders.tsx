@@ -101,9 +101,6 @@ export const Founders = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-screen-xl mx-auto">
           <div ref={headerRef} className="mb-10 sm:mb-14">
-            <span className="text-mono text-primary/70 block mb-6" style={staggerStyle(0, headerVisible)}>
-              {t("founders.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, headerVisible)}>
               {t("founders.titleA")}<br />
               <span className="text-gradient">{t("founders.titleB")}</span>

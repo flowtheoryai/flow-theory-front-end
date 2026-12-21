@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { useTranslation } from "react-i18next";
 
@@ -12,6 +13,8 @@ const items = [
   { key: "services" },
 ] as const;
 
+const INDUSTRY_LINKS: Record<string, string> = { realEstate: "/real-estate", law: "/law-firms" };
+
 export const SlipsThrough = () => {
   const { ref, isVisible } = useScrollReveal({ threshold: 0.1 });
   const { t } = useTranslation();
@@ -21,9 +24,6 @@ export const SlipsThrough = () => {
       <div ref={ref} className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-screen-2xl mx-auto">
           <div className="mb-14 max-w-3xl">
-            <span className="text-mono text-primary/70 block mb-6" style={staggerStyle(0, isVisible)}>
-              {t("slips.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, isVisible)}>
               {t("slips.titleA")}<br />
               <span className="text-gradient italic font-light">{t("slips.titleB")}</span>
@@ -53,6 +53,11 @@ export const SlipsThrough = () => {
                 <div className="mt-auto pt-4 border-t border-foreground/10">
                   <span className="text-mono text-primary/80 block mb-1">{t("slips.fixLabel")}</span>
                   <p className="text-sm text-muted-foreground leading-relaxed">{t(`slips.items.${key}.fix`)}</p>
+                  {INDUSTRY_LINKS[key] && (
+                    <Link to={INDUSTRY_LINKS[key]} className="inline-block mt-3 text-mono text-xs text-primary hover:underline">
+                      {t("slips.learnMore")} →
+                    </Link>
+                  )}
                 </div>
               </article>
             ))}

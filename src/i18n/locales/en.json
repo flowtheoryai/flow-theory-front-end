@@ -285,7 +285,18 @@
       }
     },
     "ctaLine": "See how this would work in your company.",
-    "ctaButton": "Get in touch"
+    "ctaButton": "Get in touch",
+    "demo": {
+      "aria": "Example: a plain-English question answered from live business data, with its source shown.",
+      "q": "Which new inquiries from last week still haven't had a reply?",
+      "a1": "3 of last week's 41 new inquiries have no reply yet:",
+      "r1": "Website form, Saturday 9:14pm, asked about pricing",
+      "r2": "Website form, Sunday 7:52am, wants a call this week",
+      "r3": "Phone, Thursday 5:40pm, left a voicemail",
+      "source": "Sources: CRM and call log · updated 4 min ago · Confidence: high",
+      "chip1": "Draft a reply for each",
+      "chip2": "Who was assigned?"
+    }
   },
   "caseStudy": {
     "eyebrow": "Case Studies",
@@ -495,7 +506,8 @@
     "navigate": "Navigate",
     "connect": "Connect",
     "copyright": "© 2026 Flow Theory AI",
-    "built": "Built with precision and purpose."
+    "built": "Built with precision and purpose.",
+    "industries": "Industries"
   },
   "lang": {
     "label": "Language",
@@ -768,7 +780,8 @@
         "problem": "Clients and partners calling to ask where their file stands.",
         "fix": "Everyone on the file gets an update at each step, automatically."
       }
-    }
+    },
+    "learnMore": "See how we fix it"
   },
   "process": {
     "eyebrow": "How it works",
@@ -870,5 +883,85 @@
     "bannerTitle": "How fast does your business answer a new lead?",
     "bannerBody": "We send you a real inquiry, time the reply, and email you what happened. Free, in one business day.",
     "bannerCta": "Run my free test"
+  },
+  "industryPage": {
+    "testCta": "Run my free test",
+    "promises": {
+      "p1": {
+        "title": "Replies in minutes, guaranteed",
+        "body": "On instant-reply and missed-call setups: if any lead waits more than 5 minutes for the first automated reply because of our system, that month's fee is waived.",
+        "fine": "Does not cover the setup fee, carrier outages, or your team's own follow-up."
+      },
+      "p2": {
+        "title": "Built in your own accounts",
+        "body": "Everything lives in your accounts, with the logins and a written guide handed over. If you ever stop working with us, it keeps running."
+      },
+      "p3": {
+        "title": "Works with what you already have",
+        "body": "We start with your current CRM, phone, email and calendar. If a new tool would genuinely help, it's in your name at its normal price."
+      }
+    },
+    "realEstate": {
+      "seoTitle": "Lead Follow-Up and Past Client Automation for Real Estate",
+      "seoDesc": "Every new lead answered in minutes, past clients who keep hearing from you after closing, and paperwork that chases itself. Built in your own CRM.",
+      "crumb": "Real estate",
+      "title": "Leads that go cold. Past clients who move on.",
+      "lead1": "Most buyers and sellers go with the agent who answers first, and most past clients never hear from their agent again after closing. Both are business you already paid to win.",
+      "lead2": "We set up the follow-up that runs in the background, inside the CRM and phone you already use, so your agents spend their time on the clients who are ready.",
+      "gridTitle": "Where real estate business slips through.",
+      "items": {
+        "speed": {
+          "title": "New leads waiting for a reply",
+          "problem": "Website and portal leads wait hours for a reply, especially at night and on weekends, and contact the next agent.",
+          "fix": "Every new lead gets a text and email within minutes, answers a few questions, and lands in your CRM with the details your agent needs."
+        },
+        "missed": {
+          "title": "Calls missed during showings",
+          "problem": "Calls missed while you're with a client, and callers who never leave a voicemail.",
+          "fix": "Every missed call gets a text back that asks what they need and offers a time to talk."
+        },
+        "past": {
+          "title": "Past clients who drift away",
+          "problem": "After closing, clients stop hearing from you. When they're ready to move again, they start searching on their own.",
+          "fix": "Each past client gets a personal check-in a few times a year: a closing anniversary note, what homes near them sold for, a market update. Replies go straight to their agent."
+        },
+        "paperwork": {
+          "title": "Chasing documents and status calls",
+          "problem": "Hours spent chasing signatures and documents, and clients calling to ask where things stand.",
+          "fix": "Each file gets a checklist with reminders until everything is in, and clients get a short text at each milestone."
+        }
+      }
+    },
+    "law": {
+      "seoTitle": "Client Intake and Case Update Automation for Law Firms",
+      "seoDesc": "Every inquiry answered in minutes with a consult time, clients updated each time their matter moves, and documents that chase themselves.",
+      "crumb": "Law firms",
+      "title": "Inquiries that wait. Clients who call for updates.",
+      "lead1": "People who need a lawyer often contact several firms and hire the first one that responds. Once they hire you, the most common complaint is not knowing what is happening with their case.",
+      "lead2": "We set up intake and client updates that run in the background, connected to the tools your firm already uses, so your staff spend their time on legal work.",
+      "gridTitle": "Where law firm business slips through.",
+      "items": {
+        "intake": {
+          "title": "After-hours inquiries",
+          "problem": "Contact forms and calls that arrive after hours wait until someone checks in the morning, and the person has already called another firm.",
+          "fix": "Every inquiry gets a reply within minutes, answers a few intake questions, and picks a consult time."
+        },
+        "updates": {
+          "title": "\"Any update on my case?\" calls",
+          "problem": "Staff time lost to clients calling for news, and clients who feel ignored between steps.",
+          "fix": "Clients get a short text each time their matter moves, saying what happened and what comes next."
+        },
+        "documents": {
+          "title": "Questionnaires and documents not returned",
+          "problem": "Intake questionnaires, signed forms and records that arrive late or not at all, so files stall.",
+          "fix": "Each client gets a checklist and friendly reminders until every document is in."
+        },
+        "noshows": {
+          "title": "Consult no-shows",
+          "problem": "Booked consultations that never happen, and empty slots that could have gone to someone else.",
+          "fix": "Reminders before each consult, with a one-tap way to confirm or reschedule."
+        }
+      }
+    }
   }
 }

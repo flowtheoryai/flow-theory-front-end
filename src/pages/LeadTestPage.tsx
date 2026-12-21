@@ -56,7 +56,6 @@ const LeadTestPage = () => {
         <div className="container mx-auto px-6 md:px-20 lg:px-28 max-w-[1600px]">
           <div className="grid grid-cols-12 gap-6 md:gap-10">
             <div className="col-span-12 lg:col-span-5">
-              <span className="text-mono text-primary/70 block mb-6">{t("leadTest.eyebrow")}</span>
               <h1 className="text-heading">
                 {t("leadTest.titleA")}
                 <br />

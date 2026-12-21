@@ -19,9 +19,6 @@ export const Process = () => {
       <div ref={ref} className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-screen-2xl mx-auto">
           <div className="mb-14 max-w-3xl">
-            <span className="text-mono text-primary/70 block mb-6" style={staggerStyle(0, isVisible)}>
-              {t("process.eyebrow")}
-            </span>
             <h2 className="text-heading" style={staggerStyle(1, isVisible)}>
               {t("process.titleA")}<br />
               <span className="text-gradient">{t("process.titleB")}</span>

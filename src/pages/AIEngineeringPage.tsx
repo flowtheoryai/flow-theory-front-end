@@ -35,9 +35,6 @@ const AIEngineeringPage = () => {
             />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-end">
               <div className="lg:col-span-7" style={staggerStyle(0, heroVisible)}>
-                <span className="text-mono text-primary/70 block mb-6">
-                  {t("svc.engineering.eyebrow")}
-                </span>
                 <h1 className="text-display font-serif">{t("svc.engineering.title")}</h1>
                 <div className="accent-bar mt-6" />
               </div>
@@ -60,9 +57,6 @@ const AIEngineeringPage = () => {
         <div ref={capRef} className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-screen-2xl mx-auto">
             <div className="mb-12 max-w-4xl" style={staggerStyle(0, capVisible)}>
-              <span className="text-mono text-primary/70 block mb-6">
-                {t("svc.engineering.capabilities.label")}
-              </span>
               <h2 className="text-heading font-serif">{t("svc.engineering.capabilities.title")}</h2>
               <div className="accent-bar mt-6" />
             </div>

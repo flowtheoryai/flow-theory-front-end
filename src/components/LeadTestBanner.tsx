@@ -15,7 +15,6 @@ export const LeadTestBanner = () => {
           style={staggerStyle(0, isVisible)}
         >
           <div className="max-w-2xl">
-            <span className="text-mono text-primary/70 block mb-3">{t("leadTest.bannerEyebrow")}</span>
             <h2 className="text-2xl md:text-3xl font-medium">{t("leadTest.bannerTitle")}</h2>
             <p className="text-muted-foreground mt-3">{t("leadTest.bannerBody")}</p>
           </div>

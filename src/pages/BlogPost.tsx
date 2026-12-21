@@ -1,3 +1,4 @@
+import { BlogCover } from "@/components/BlogCover";
 import { useState, useMemo, useEffect } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
@@ -313,16 +314,7 @@ const BlogPost = () => {
 
 
 
-            {blog.cover_image_url && (
-              <figure className="aspect-video rounded-lg overflow-hidden mb-5 sm:mb-8">
-                <img
-                  src={blog.cover_image_url}
-                  alt={blog.title}
-                  loading="eager"
-                  className="w-full h-full object-cover"
-                />
-              </figure>
-            )}
+            <BlogCover post={blog} variant="hero" />
 
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6 mb-6 sm:mb-8">
               <div className="flex items-center gap-3 sm:gap-4">

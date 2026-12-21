@@ -29,7 +29,6 @@ export const About = () => {
       <div ref={ref} className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-screen-2xl mx-auto">
           <div className="mb-16" style={staggerStyle(0, isVisible)}>
-            <span className="text-mono text-primary/70 block mb-6">{t("about.eyebrow")}</span>
             <h2 className="text-heading">
               {t("about.titleA")}<br />
               <span className="text-gradient italic font-light">{t("about.titleB")}</span>
