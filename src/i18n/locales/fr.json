@@ -152,112 +152,119 @@
     "cta": "Commencer à construire avec nous"
   },
   "services": {
-    "eyebrow": "Pour les grandes équipes",
-    "titleA": "Plus de revenus, moins de coûts,",
-    "titleB": "moins d'heures manuelles.",
+    "eyebrow": "Pour les équipes plus grandes",
+    "titleA": "Les problèmes que nous réglons,",
+    "titleB": "d'un seul processus à toute l'entreprise.",
     "items": {
       "audits": {
-        "title": "Jalons Exploratoires IA",
-        "description": "Nous identifions ce qui vous coûte du temps et de l'argent avant d'écrire la moindre ligne de code.",
-        "kicker": "Diagnostiquer",
-        "h1": "Cartographie des flux",
-        "h2": "Modélisation du ROI",
-        "h3": "Grille d'opportunités"
+        "title": "Personne ne sait où partent les heures",
+        "description": "Nous interrogeons la direction et les équipes séparément, nous repérons où le temps et l'argent se perdent, et nous classons les solutions par impact avant de construire quoi que ce soit.",
+        "kicker": "Audit IA",
+        "h1": "Entretiens à tous les niveaux",
+        "h2": "Un coût pour chaque problème",
+        "h3": "Une liste de solutions classée"
       },
       "workflows": {
-        "title": "Workflows sur mesure",
-        "description": "Des systèmes d'automatisation taillés pour éliminer le travail répétitif que votre équipe ne devrait pas faire.",
-        "kicker": "Automatiser",
-        "h1": "Orchestration de bout en bout",
-        "h2": "Humain dans la boucle",
-        "h3": "Conçu pour scaler"
+        "title": "Les mêmes tâches, à la main, chaque jour",
+        "description": "Accueil des clients, relances de documents, validations, transmissions et suivis tournent seuls, et une personne n'intervient que lorsqu'une décision est nécessaire.",
+        "kicker": "Automatisation",
+        "h1": "Accueil et relances",
+        "h2": "Relance des documents",
+        "h3": "Suivi envoyé aux clients"
       },
       "integrations": {
-        "title": "Intégrations IA",
-        "description": "Connectez vos outils en un écosystème intelligent qui apprend et évolue avec votre entreprise.",
-        "kicker": "Connecter",
-        "h1": "CRM, ERP, communication",
-        "h2": "Synchro données en temps réel",
-        "h3": "Contexte unifié"
+        "title": "Les mêmes données saisies dans trois logiciels",
+        "description": "Nous relions votre CRM, votre comptabilité, vos e-mails et vos outils de gestion pour qu'une information soit saisie une seule fois et apparaisse partout où il le faut.",
+        "kicker": "Intégration",
+        "h1": "CRM, comptabilité, gestion",
+        "h2": "Saisi une fois, partout",
+        "h3": "Fini les ressaisies"
       },
       "agents": {
-        "title": "Intégration CRM & Agents IA",
-        "description": "Nous connectons votre CRM et vos outils de projet au reste de votre stack et construisons des agents IA autonomes qui mettent à jour les enregistrements, rédigent des comptes-rendus et font avancer le travail sans intervention manuelle.",
-        "kicker": "Opérer",
-        "h1": "Architecture CRM et espace de travail",
-        "h2": "Agents de tâches autonomes",
-        "h3": "Orchestration multi-outils"
+        "title": "Des demandes et des appels qui attendent",
+        "description": "Nouvelles demandes traitées en quelques minutes, appels manqués rappelés par SMS, rendez-vous pris et rappelés, jour et nuit, pour que personne ne parte chez un concurrent.",
+        "kicker": "Accueil",
+        "h1": "Réponse en quelques minutes",
+        "h2": "SMS après un appel manqué",
+        "h3": "Prise de rendez-vous et rappels"
       },
       "development": {
-        "title": "Développement",
-        "description": "Applications IA sur mesure, construites pour vos vrais problèmes métier, pas des templates génériques.",
-        "kicker": "Construire",
-        "h1": "Code de production",
-        "h2": "Stack moderne",
-        "h3": "Vous êtes propriétaire"
+        "title": "Aucun logiciel du marché ne convient",
+        "description": "Quand aucun outil ne correspond à votre façon de travailler, nous le construisons : logiciels et fonctionnalités sur mesure, documentés et remis à votre équipe.",
+        "kicker": "Sur mesure",
+        "h1": "Conçu pour vos processus",
+        "h2": "Code de production",
+        "h3": "Le code vous appartient"
       },
       "training": {
-        "title": "Formation",
-        "description": "Formations pratiques pour que votre équipe s'approprie les systèmes IA que nous construisons. Sans dépendance.",
-        "kicker": "Habiliter",
-        "h1": "Ateliers en direct",
-        "h2": "Playbooks internes",
-        "h3": "Support continu"
+        "title": "De nouveaux outils que personne n'utilise",
+        "description": "Formation pratique par métier, guides écrits courts et une politique claire d'usage de l'IA, pour que votre équipe utilise vraiment ce que nous construisons, en toute sécurité.",
+        "kicker": "Formation",
+        "h1": "Formation par métier",
+        "h2": "Guides écrits",
+        "h3": "Politique d'usage de l'IA"
       },
-      "education": {
-        "title": "Éducation",
-        "description": "Donnez à vos équipes les connaissances et bonnes pratiques IA pour une transformation durable.",
-        "kicker": "Éduquer",
-        "h1": "Briefings dirigeants",
-        "h2": "Programme d'équipe",
-        "h3": "Culture IA à grande échelle"
+      "managedAI": {
+        "title": "Votre équipe utilise l'IA sans règles",
+        "description": "Nous installons Claude ou ChatGPT pour toute votre équipe dans votre propre espace, relié à vos documents et outils, avec des garde-fous, un suivi d'utilisation et une formation par métier.",
+        "kicker": "IA gérée",
+        "h1": "Vos documents, vos comptes",
+        "h2": "Garde-fous et suivi",
+        "h3": "Une nouvelle compétence chaque mois"
+      },
+      "reporting": {
+        "title": "Des réponses cachées dans cinq outils",
+        "description": "Une vue dirigeant des chiffres qui comptent, et des réponses en langage simple tirées de vos données en direct, avec la source affichée, pour ne plus attendre un rapport.",
+        "kicker": "Pilotage",
+        "h1": "Vue dirigeant",
+        "h2": "Questions en langage simple",
+        "h3": "Chaque chiffre relié à sa source"
       }
     },
     "featured": "À la une",
-    "saasTitle": "Développement SaaS sur mesure",
-    "saasDescription": "Du concept au lancement. Nous concevons, construisons et déployons des plateformes SaaS scalables, adaptées à votre marché et à vos objectifs de croissance.",
-    "saasCta": "Discutons",
-    "toolsCaption": "Construit sur les outils que votre équipe utilise déjà"
+    "saasTitle": "Vous créez un produit logiciel ?",
+    "saasDescription": "De la première version au lancement : nous concevons, construisons et livrons des produits SaaS et des fonctionnalités IA qui vous appartiennent.",
+    "saasCta": "Discutons"
   },
   "founders": {
     "eyebrow": "Notre équipe",
-    "titleA": "L'équipe derrière",
-    "titleB": "le projet.",
+    "titleA": "Les personnes",
+    "titleB": "qui font le travail.",
     "members": {
       "hakim": {
         "title": "Associé gérant",
-        "description": "Entrepreneur visionnaire à la tête de la mission de Flow Theory AI : aider les entreprises à scaler intelligemment grâce à l'automatisation et aux systèmes IA."
+        "description": "Mène les Strategy Calls et les audits : trouver où une entreprise perd du temps, des clients et de l'argent, et décider quoi régler en premier."
       },
       "yassine": {
         "title": "Associé gérant",
-        "description": "Leader technique et architecte d'automatisation, concentré sur la construction d'écosystèmes IA stables et performants pour les clients."
+        "description": "Dirige les réalisations : intégrations, automatisations et systèmes d'IA, installés dans vos propres comptes et documentés pour que votre équipe puisse les gérer."
       },
       "yunus": {
         "title": "Associé gérant",
-        "description": "Responsable des opérations avec une expérience technique, permettant une exécution scalable et une efficacité opérationnelle."
+        "description": "Dirige les opérations et la livraison : chaque solution est lancée comme convenu et continue de fonctionner ensuite."
       }
     }
   },
   "stratum": {
-    "eyebrow": "La méthodologie STRATUM",
-    "titleA": "Pourquoi 80 % des projets IA échouent,",
-    "titleB": "et comment nous y remédions.",
-    "intro": "La plupart des transformations IA échouent non pas à cause de la technologie, mais à cause de facteurs humains et organisationnels : des solutions conçues sans les personnes qui font le travail, construites sans l'IT, et déployées sans aucun moyen de mesurer ce qui a changé. STRATUM est notre réponse. C'est une méthodologie de transformation IA en sept couches qui traite chaque mode d'échec, dans l'ordre, sans rien sauter.",
+    "eyebrow": "Comment nous faisons durer",
+    "titleA": "Pourquoi la plupart des nouveaux systèmes ne sont jamais utilisés,",
+    "titleB": "et comment nous l'évitons.",
+    "intro": "La plupart des projets échouent pour des raisons humaines, pas techniques : conçus sans les personnes qui font le travail, construits sans l'informatique, et lancés sans moyen de mesurer ce qui a changé. STRATUM est notre méthode en sept étapes qui corrige chacun de ces points, dans l'ordre, sans en sauter aucun.",
     "layerLabel": "COUCHE",
     "layers": {
-      "scan": "Découverte multi-niveaux, auprès des dirigeants et des travailleurs du savoir, pas seulement du sommet.",
-      "target": "Conception de solutions centrées utilisateur, avec des jalons de confiance et de réversibilité.",
-      "resolve": "L'IT comme co-concepteur de chaque solution, avec un jalon formel de gouvernance IA après les Quick Wins.",
-      "activate": "Déploiement progressif à l'intérieur des outils que les équipes utilisent déjà. Les Quick Wins d'abord.",
-      "transfer": "Aisance IA spécifique à chaque rôle pour que les équipes possèdent leur IA, pas qu'elles s'en servent seulement.",
-      "uplift": "ROI mesuré par rapport à des références posées au démarrage, pas estimées après coup.",
-      "multiply": "Paris stratégiques de long terme, bâtis sur une fondation éprouvée."
+      "scan": "Nous interrogeons la direction et les équipes séparément, car chacun voit une partie différente du problème.",
+      "target": "Nous concevons chaque solution avec ceux qui l'utiliseront, et vérifions qu'on peut revenir en arrière avant la mise en ligne.",
+      "resolve": "Votre équipe informatique participe à la conception dès le départ, avec une politique IA formelle après les premières solutions.",
+      "activate": "Nous lançons dans les outils que votre équipe utilise déjà, en commençant par ce qui rapporte le plus vite.",
+      "transfer": "Une formation par métier, pour que votre équipe fasse tourner le système elle-même.",
+      "uplift": "Nous mesurons les résultats par rapport à des chiffres relevés avant de commencer, pas à des estimations après coup.",
+      "multiply": "Les projets plus ambitieux viennent seulement après que les premiers ont fait leurs preuves."
     },
     "showcase": {
-      "badge": "STRATUM en action",
-      "titleA": "Simplifiez l'accès aux données.",
-      "titleB": "Posez toutes vos questions à votre entreprise.",
-      "body": "Un des résultats que STRATUM débloque : un accès instantané, en langage courant, aux données en direct de tous les outils que vos équipes utilisent déjà. Aucun dashboard à apprendre, aucun analyste à mobiliser, aucun export. Juste des réponses, avec le raisonnement associé.",
+      "badge": "Exemple",
+      "titleA": "Des réponses coincées dans cinq outils ?",
+      "titleB": "Posez la question en langage simple.",
+      "body": "Une chose que nous construisons : des réponses en langage simple tirées des données en direct des outils que votre équipe utilise déjà. Aucun tableau de bord à apprendre, aucune attente, et chaque réponse indique d'où elle vient.",
       "b1": "Lit directement dans vos systèmes connectés",
       "b2": "Montre la confiance et le raisonnement, pas seulement les chiffres",
       "b3": "Fait appel à un humain quand la réponse n'est pas claire"
@@ -265,19 +272,19 @@
     "principlesEyebrow": "Nos principes",
     "principles": {
       "quickWins": {
-        "title": "Quick Wins d'abord",
-        "description": "Nous commençons par de la valeur à haute confiance et haute réversibilité en 60 à 90 jours. Cette crédibilité finance tout ce qui suit."
+        "title": "Les solutions rapides d'abord",
+        "description": "Nous commençons par les solutions peu risquées et faciles à annuler. Leurs résultats financent la suite."
       },
       "builtIn": {
         "title": "Intégré à vos outils",
         "description": "Chaque solution s'exécute dans les plateformes que vos équipes utilisent déjà. Pas de nouvel outil sauf si c'est clairement la meilleure voie, et aucune barrière d'adoption dès le premier jour."
       },
       "limits": {
-        "title": "Une IA qui connaît ses limites",
-        "description": "Chaque système que nous construisons a un seuil de confiance. Quand les données sont insuffisantes ou la bonne action peu claire, il défère à un humain plutôt que de deviner."
+        "title": "Des systèmes qui connaissent leurs limites",
+        "description": "Tout ce que nous construisons vérifie s'il a assez d'informations pour agir. Sinon, il laisse la décision à une personne au lieu de deviner."
       }
     },
-    "ctaLine": "Voyez comment STRATUM s'applique à votre organisation.",
+    "ctaLine": "Voyez comment cela fonctionnerait dans votre entreprise.",
     "ctaButton": "Nous contacter"
   },
   "caseStudy": {
@@ -428,7 +435,7 @@
     "eyebrow": "Discutons",
     "titleA": "Contactez",
     "titleB": "l'équipe Flow Theory.",
-    "intro": "Que vous exploriez nos services, cherchiez une opportunité de carrière, souhaitiez un partenariat ou vouliez simplement dire bonjour, écrivez-nous et nous répondrons sous un jour ouvré.",
+    "intro": "Que vous découvriez nos services, cherchiez un poste, souhaitiez devenir partenaire ou simplement nous dire bonjour, écrivez-nous et un fondateur vous répondra le jour ouvré même.",
     "labels": {
       "firstName": "01 / Prénom",
       "lastName": "02 / Nom",
@@ -457,7 +464,7 @@
     "submit": "Envoyer le message",
     "sending": "Envoi",
     "toastSuccessTitle": "Message envoyé.",
-    "toastSuccessDesc": "Nous vous répondrons sous un jour ouvré.",
+    "toastSuccessDesc": "Un fondateur vous répondra le jour ouvré même.",
     "toastErrorTitle": "Erreur",
     "toastErrorDesc": "Échec de l'envoi. Veuillez réessayer."
   },
@@ -503,36 +510,36 @@
   "svc": {
     "hub": {
       "eyebrow": "Services",
-      "titleA": "Trois services.",
-      "titleB": "Un seul partenaire.",
-      "lead": "Trois façons de travailler avec vous. Nous déterminons où l'IA a sa place dans votre entreprise, nous construisons le logiciel qui la rend réelle, et nous l'opérons dans vos outils pour que le travail continue à avancer. Commencez par ce dont vous avez besoin.",
+      "titleA": "Trois points d'entrée.",
+      "titleB": "Chacun part d'un problème.",
+      "lead": "Choisissez celui qui vous ressemble : vous perdez du temps et de l'argent sans savoir où, le logiciel dont vous avez besoin n'existe pas, ou le travail reste bloqué entre les personnes et les outils.",
       "cards": {
         "transformation": {
           "index": "01",
-          "label": "Transformation IA",
-          "eyebrow": "Stratégie → Opérations",
-          "tagline": "Faites passer l'IA de l'expérimentation en comité à un avantage opérationnel. Nous diagnostiquons, priorisons et pilotons la transformation pour que l'entreprise change réellement.",
-          "p1": "Cartographie des opportunités IA et scoring ROI",
-          "p2": "Redesign des workflows et adoption",
-          "p3": "Exécution intégrée, pas de présentations"
+          "label": "Trouver les fuites",
+          "eyebrow": "Audit IA et feuille de route",
+          "tagline": "Vous sentez que du temps et de l'argent se perdent, sans savoir où. Nous le trouvons, nous le chiffrons, et nous le réglons par ordre d'impact.",
+          "p1": "Entretiens avec la direction et les équipes",
+          "p2": "Un coût pour chaque problème",
+          "p3": "Des solutions construites, pas seulement recommandées"
         },
         "engineering": {
           "index": "02",
-          "label": "Ingénierie IA",
-          "eyebrow": "Build → Ship",
-          "tagline": "Le bras industriel qui transforme vos paris IA validés en logiciels opérationnels que vous possédez, exploitez et faites évoluer.",
-          "p1": "Produits et fonctionnalités IA prêts pour la production",
-          "p2": "Intégration de systèmes et pipelines de données",
-          "p3": "Passation de relais propre, sans dépendance"
+          "label": "Construire ce qui n'existe pas",
+          "eyebrow": "Logiciels et fonctionnalités IA sur mesure",
+          "tagline": "Quand aucun outil ne correspond à votre façon de travailler, nous construisons le logiciel, les intégrations et les fonctionnalités IA dont vous avez besoin, et nous vous remettons les clés.",
+          "p1": "Des produits qui vous appartiennent",
+          "p2": "Reliés à vos systèmes existants",
+          "p3": "Remise documentée, sans dépendance"
         },
         "agents": {
           "index": "03",
-          "label": "CRM & Agents IA",
-          "eyebrow": "Opérer → Automatiser",
-          "tagline": "Faites de votre CRM et de vos outils d'espace de travail le centre de commande d'un travail piloté par l'IA. Nous connectons votre stack et déployons des agents qui mettent à jour les enregistrements, rédigent des comptes-rendus et font avancer le travail.",
-          "p1": "Architecture CRM et espace de travail",
-          "p2": "Agents de tâches autonomes et comptes-rendus",
-          "p3": "Orchestration multi-outils avec garde-fous"
+          "label": "Débloquer le travail",
+          "eyebrow": "Automatisation et IA gérée",
+          "tagline": "Le travail attend que quelqu'un copie, relance ou mette à jour. Nous relions vos outils, automatisons les tâches répétitives et installons une IA que toute votre équipe peut utiliser en sécurité.",
+          "p1": "CRM et espace de travail bien configurés",
+          "p2": "Relances et suivis automatiques",
+          "p3": "IA d'équipe avec garde-fous et formation"
         }
       },
       "explore": "Explorer"
@@ -716,15 +723,15 @@
     "eyebrow": "Là où ça coince",
     "titleA": "Ce qui passe entre les mailles",
     "titleB": "dans votre entreprise.",
-    "intro": "Des secteurs différents, le même problème : une demande arrive et personne ne la traite assez vite. Voici où nous le constatons le plus souvent.",
+    "intro": "Des secteurs différents, un même problème : quelque chose arrive, et personne ne s'en occupe à temps. Voici où nous le trouvons le plus souvent.",
     "slipsLabel": "Ce qui se perd",
     "fixLabel": "Ce que nous mettons en place",
     "closing": "Votre secteur n'est pas listé ? Si des demandes arrivent et doivent être suivies, nous pouvons sans doute vous aider.",
     "items": {
       "realEstate": {
         "title": "Immobilier",
-        "problem": "Des prospects du site qui attendent une réponse des heures ou des jours, pendant qu'ils contactent d'autres agents.",
-        "fix": "Chaque nouveau prospect reçoit un SMS et un e-mail en quelques minutes, et arrive dans votre CRM."
+        "problem": "Les nouveaux contacts attendent des heures une réponse, et les anciens clients n'ont plus de nouvelles après la vente.",
+        "fix": "Chaque nouveau contact reçoit une réponse en quelques minutes, et vos anciens clients reçoivent un message personnel plusieurs fois par an, depuis votre CRM."
       },
       "homeServices": {
         "title": "Services à domicile",
@@ -738,8 +745,8 @@
       },
       "law": {
         "title": "Cabinets d'avocats",
-        "problem": "Des demandes qui arrivent le soir et attendent que quelqu'un consulte la boîte mail.",
-        "fix": "Chaque demande reçoit une réponse en quelques minutes, répond à quelques questions et choisit un rendez-vous."
+        "problem": "Les demandes du soir attendent le lendemain, et les clients appellent le cabinet pour avoir des nouvelles.",
+        "fix": "Chaque demande reçoit une réponse et un créneau de consultation, et chaque client reçoit un court message à chaque étape de son dossier."
       },
       "insurance": {
         "title": "Agences d'assurance",

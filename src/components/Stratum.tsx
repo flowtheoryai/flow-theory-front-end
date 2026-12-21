@@ -1,4 +1,4 @@
-import { Search, Target, ShieldCheck, Rocket, GraduationCap, LineChart, Infinity as InfinityIcon, ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
@@ -7,13 +7,13 @@ import { useTranslation } from "react-i18next";
 
 // STRATUM letters + short titles stay in English by design.
 const layers = [
-  { letter: "S", title: "Scan", key: "scan", icon: Search },
-  { letter: "T", title: "Target", key: "target", icon: Target },
-  { letter: "R", title: "Resolve", key: "resolve", icon: ShieldCheck },
-  { letter: "A", title: "Activate", key: "activate", icon: Rocket },
-  { letter: "T", title: "Transfer", key: "transfer", icon: GraduationCap },
-  { letter: "U", title: "Uplift", key: "uplift", icon: LineChart },
-  { letter: "M", title: "Multiply", key: "multiply", icon: InfinityIcon },
+  { letter: "S", title: "Scan", key: "scan" },
+  { letter: "T", title: "Target", key: "target" },
+  { letter: "R", title: "Resolve", key: "resolve" },
+  { letter: "A", title: "Activate", key: "activate" },
+  { letter: "T", title: "Transfer", key: "transfer" },
+  { letter: "U", title: "Uplift", key: "uplift" },
+  { letter: "M", title: "Multiply", key: "multiply" },
 ] as const;
 
 const principleKeys = ["quickWins", "builtIn", "limits"] as const;
@@ -60,7 +60,6 @@ export const Stratum = () => {
 
             <div className="space-y-4 sm:space-y-5">
               {layers.map((layer, i) => {
-                const Icon = layer.icon;
                 const offset = i * 14;
                 return (
                   <div
@@ -76,9 +75,6 @@ export const Stratum = () => {
                         <span className="font-serif text-4xl sm:text-5xl leading-none text-primary tabular-nums">
                           {layer.letter}
                         </span>
-                        <div className="w-10 h-10 flex items-center justify-center bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-all duration-300">
-                          <Icon className="w-4 h-4" strokeWidth={1.5} />
-                        </div>
                       </div>
 
                       <div className="flex-1 min-w-0">
@@ -110,7 +106,6 @@ export const Stratum = () => {
                   className="inline-flex items-center gap-2 text-mono text-xs text-primary/80 border border-primary/20 bg-primary/5 px-3 py-1.5 mb-6"
                   style={staggerStyle(0, showcaseVisible)}
                 >
-                  <Sparkles className="w-3.5 h-3.5" strokeWidth={2} />
                   {t("stratum.showcase.badge")}
                 </div>
                 <h3

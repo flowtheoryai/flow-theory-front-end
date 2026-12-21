@@ -3,7 +3,9 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { useTranslation } from "react-i18next";
-import meshTeam from "@/assets/mesh-team-cutout.png";
+import photoHakim from "@/assets/hakim.png";
+import photoYassine from "@/assets/yassine.jpg";
+import photoYunus from "@/assets/yunus.jpg";
 
 export const CTABanner = () => {
   const { ref, isVisible } = useScrollReveal({ threshold: 0.2 });
@@ -21,21 +23,11 @@ export const CTABanner = () => {
         }}
       />
 
-      {/* team mesh blended into the environment */}
-      <div className="absolute inset-y-0 right-0 w-full lg:w-1/2 pointer-events-none select-none flex items-end justify-center lg:justify-end">
-        <img
-          src={meshTeam}
-          alt="Wireframe mesh render of the Flow Theory AI founding team"
-          className="h-[85%] lg:h-[92%] w-auto max-w-none object-contain opacity-20 lg:opacity-50"
-          style={{
-            maskImage:
-              "linear-gradient(to right, transparent 0%, black 28%), linear-gradient(to top, transparent 0%, black 18%)",
-            maskComposite: "intersect",
-            WebkitMaskImage:
-              "linear-gradient(to right, transparent 0%, black 28%), linear-gradient(to top, transparent 0%, black 18%)",
-            WebkitMaskComposite: "source-in",
-          }}
-        />
+      {/* founders, real photos */}
+      <div className="hidden lg:flex absolute inset-y-0 right-0 w-1/2 items-center justify-end gap-4 pr-12 pointer-events-none select-none">
+        {[photoHakim, photoYassine, photoYunus].map((src, i) => (
+          <img key={i} src={src} alt="" className="w-44 h-56 object-cover border border-border/60" style={{ marginTop: i === 1 ? "4rem" : 0 }} />
+        ))}
       </div>
 
 

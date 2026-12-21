@@ -1,16 +1,15 @@
-import { Building2, Wrench, KeyRound, Scale, ShieldCheck, Calculator, BarChart3, FileClock } from "lucide-react";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { useTranslation } from "react-i18next";
 
 const items = [
-  { key: "realEstate", icon: Building2 },
-  { key: "homeServices", icon: Wrench },
-  { key: "propertyMgmt", icon: KeyRound },
-  { key: "law", icon: Scale },
-  { key: "insurance", icon: ShieldCheck },
-  { key: "accounting", icon: Calculator },
-  { key: "agencies", icon: BarChart3 },
-  { key: "services", icon: FileClock },
+  { key: "realEstate" },
+  { key: "homeServices" },
+  { key: "propertyMgmt" },
+  { key: "law" },
+  { key: "insurance" },
+  { key: "accounting" },
+  { key: "agencies" },
+  { key: "services" },
 ] as const;
 
 export const SlipsThrough = () => {
@@ -36,14 +35,14 @@ export const SlipsThrough = () => {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-foreground/15">
-            {items.map(({ key, icon: Icon }, i) => (
+            {items.map(({ key }, i) => (
               <article
                 key={key}
                 className="group border-b border-r border-foreground/15 p-6 sm:p-7 flex flex-col gap-4 bg-card/30 hover:bg-primary/[0.04] transition-colors"
                 style={staggerStyle(4 + (i % 4), isVisible, { distance: 16 })}
               >
                 <div className="flex items-center justify-between">
-                  <Icon className="w-5 h-5 text-primary" strokeWidth={1.5} />
+                  <span className="h-px w-6 bg-primary" />
                   <span className="text-mono text-muted-foreground/60">{String(i + 1).padStart(2, "0")}</span>
                 </div>
                 <h3 className="font-display text-xl tracking-tight text-foreground">{t(`slips.items.${key}.title`)}</h3>

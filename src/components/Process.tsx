@@ -1,13 +1,13 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, PhoneCall, Wrench, ShieldCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { useTranslation } from "react-i18next";
 import { STRATEGY_CALL_URL } from "@/lib/links";
 
 const steps = [
-  { key: "call", icon: PhoneCall },
-  { key: "build", icon: Wrench },
-  { key: "keep", icon: ShieldCheck },
+  { key: "call" },
+  { key: "build" },
+  { key: "keep" },
 ] as const;
 
 export const Process = () => {
@@ -30,12 +30,10 @@ export const Process = () => {
           </div>
 
           <ol className="grid md:grid-cols-3 gap-px bg-foreground/15 border border-foreground/15">
-            {steps.map(({ key, icon: Icon }, i) => (
+            {steps.map(({ key }, i) => (
               <li key={key} className="bg-background p-7 sm:p-9 flex flex-col gap-5" style={staggerStyle(3 + i, isVisible, { distance: 20 })}>
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 border border-primary/50 flex items-center justify-center text-primary">
-                    <Icon className="w-5 h-5" strokeWidth={1.5} />
-                  </div>
+                  <span className="font-display text-3xl text-primary leading-none">{String(i + 1).padStart(2, "0")}</span>
                   <span className="text-mono text-muted-foreground">{t("process.stepLabel")} {String(i + 1).padStart(2, "0")}</span>
                 </div>
                 <h3 className="font-display text-2xl tracking-tight">{t(`process.steps.${key}.title`)}</h3>

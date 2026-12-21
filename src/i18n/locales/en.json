@@ -153,111 +153,118 @@
   },
   "services": {
     "eyebrow": "For larger teams",
-    "titleA": "More revenue, lower costs,",
-    "titleB": "fewer manual hours.",
+    "titleA": "The problems we fix,",
+    "titleB": "from one workflow to the whole company.",
     "items": {
       "audits": {
-        "title": "AI Exploratory Milestones",
-        "description": "We identify what's costing you time and money before writing a single line of code.",
-        "kicker": "Diagnose",
-        "h1": "Workflow mapping",
-        "h2": "ROI modeling",
-        "h3": "Opportunity scorecard"
+        "title": "Nobody can say where the hours go",
+        "description": "We interview leadership and staff separately, map where time and money leak, and rank the fixes by impact before anything is built.",
+        "kicker": "AI Audit",
+        "h1": "Interviews at every level",
+        "h2": "A cost on each problem",
+        "h3": "A ranked list of fixes"
       },
       "workflows": {
-        "title": "Custom Workflows",
-        "description": "Tailored automation systems that eliminate repetitive work your team shouldn't be doing.",
-        "kicker": "Automate",
-        "h1": "End-to-end orchestration",
-        "h2": "Human-in-the-loop",
-        "h3": "Built to scale"
+        "title": "The same steps, by hand, every day",
+        "description": "Intake, document chasing, approvals, handoffs and status updates run on their own, and a person steps in only when a decision is needed.",
+        "kicker": "Automation",
+        "h1": "Intake and follow-up",
+        "h2": "Document chasing",
+        "h3": "Client status updates"
       },
       "integrations": {
-        "title": "AI Integrations",
-        "description": "Connect your tools into one intelligent ecosystem that learns and adapts with your business.",
-        "kicker": "Connect",
-        "h1": "CRM, ERP, comms",
-        "h2": "Real-time data sync",
-        "h3": "Unified context"
+        "title": "The same data typed into three systems",
+        "description": "We connect your CRM, accounting, email and operations tools so information is entered once and shows up everywhere it is needed.",
+        "kicker": "Integration",
+        "h1": "CRM, accounting, operations",
+        "h2": "Entered once, everywhere",
+        "h3": "No more re-keying"
       },
       "agents": {
-        "title": "CRM Integration & AI Agents",
-        "description": "We connect your CRM and workspace tools to the rest of your stack and build autonomous AI agents that update records, draft status updates, and move work forward without manual prompting.",
-        "kicker": "Operate",
-        "h1": "CRM and workspace architecture",
-        "h2": "Autonomous task agents",
-        "h3": "Cross-tool orchestration"
+        "title": "Inquiries and calls that wait",
+        "description": "New inquiries answered in minutes, missed calls texted back, consults booked and reminded, day or night, so nobody goes to a competitor while you're busy.",
+        "kicker": "Front desk",
+        "h1": "Replies in minutes",
+        "h2": "Missed call text back",
+        "h3": "Booking and reminders"
       },
       "development": {
-        "title": "Development",
-        "description": "Custom AI-powered applications built for your specific business problems, not generic templates.",
-        "kicker": "Build",
-        "h1": "Production-grade code",
-        "h2": "Modern stack",
-        "h3": "Owned by you"
+        "title": "Off-the-shelf software doesn't fit",
+        "description": "When no tool on the market fits how you work, we build it: custom software and features, documented and handed over.",
+        "kicker": "Custom build",
+        "h1": "Built around your process",
+        "h2": "Production-grade code",
+        "h3": "You own the code"
       },
       "training": {
-        "title": "Training",
-        "description": "Hands-on training so your team owns the AI systems we build. No vendor lock-in.",
-        "kicker": "Enable",
-        "h1": "Live workshops",
-        "h2": "Internal playbooks",
-        "h3": "Ongoing support"
+        "title": "New tools nobody uses",
+        "description": "Hands-on training by role, short written guides and a clear AI use policy, so your team actually uses what we build, and uses it safely.",
+        "kicker": "Training",
+        "h1": "Training by role",
+        "h2": "Written guides",
+        "h3": "AI use policy"
       },
-      "education": {
-        "title": "Education",
-        "description": "Empower your people with AI knowledge and best practices for lasting transformation.",
-        "kicker": "Educate",
-        "h1": "Executive briefings",
-        "h2": "Team curriculum",
-        "h3": "AI literacy at scale"
+      "managedAI": {
+        "title": "Your team uses AI with no rules",
+        "description": "We set up Claude or ChatGPT for your whole team in your own workspace, connected to your documents and tools, with guardrails, usage logs and training by role.",
+        "kicker": "Managed AI",
+        "h1": "Your documents, your accounts",
+        "h2": "Guardrails and usage logs",
+        "h3": "A new skill every month"
+      },
+      "reporting": {
+        "title": "Answers buried in five tools",
+        "description": "An owner view of the numbers that matter, and plain-English answers from your live data with the source shown, so decisions don't wait on someone pulling a report.",
+        "kicker": "Reporting",
+        "h1": "Owner reporting view",
+        "h2": "Ask in plain English",
+        "h3": "Every number traced to its source"
       }
     },
     "featured": "Featured",
-    "saasTitle": "Custom SaaS Development",
-    "saasDescription": "From concept to launch. We design, build, and deploy scalable SaaS platforms tailored to your market and growth goals.",
-    "saasCta": "Let's talk",
-    "toolsCaption": "Built on the tools your team already uses"
+    "saasTitle": "Building a software product?",
+    "saasDescription": "From first version to launch: we design, build and ship SaaS products and AI features that you own.",
+    "saasCta": "Let's talk"
   },
   "founders": {
     "eyebrow": "Our team",
-    "titleA": "The team behind",
-    "titleB": "the dream.",
+    "titleA": "The people",
+    "titleB": "doing the work.",
     "members": {
       "hakim": {
         "title": "Managing Partner",
-        "description": "Visionary entrepreneur leading Flow Theory AI's mission to help companies scale intelligently through automation and AI systems."
+        "description": "Runs the Strategy Calls and audits: finding where a business loses time, leads and money, and deciding what to fix first."
       },
       "yassine": {
         "title": "Managing Partner",
-        "description": "Technical leader and automation architect focused on building stable, high-performance AI ecosystems for clients."
+        "description": "Leads the builds: the integrations, automations and AI systems, set up in your own accounts and documented so your team can run them."
       },
       "yunus": {
         "title": "Managing Partner",
-        "description": "Operations leader with technical experience enabling scalable execution and efficiency."
+        "description": "Leads operations and delivery: making sure each fix launches as agreed and keeps working after it does."
       }
     }
   },
   "stratum": {
-    "eyebrow": "The STRATUM Methodology",
-    "titleA": "Why 80% of AI projects fail,",
-    "titleB": "and how we fix it.",
-    "intro": "Most AI transformations fail not because of the technology, but because of human and organizational factors: solutions designed without the people doing the work, built without IT involvement, and deployed without any way to measure what changed. STRATUM is our answer to that. It is a seven-layer AI transformation methodology that addresses every failure mode, in sequence, with nothing skipped.",
+    "eyebrow": "How we make it stick",
+    "titleA": "Why most new systems never get used,",
+    "titleB": "and how we prevent it.",
+    "intro": "Most projects fail for people reasons, not technical ones: they're designed without the staff who do the work, built without IT, and launched with no way to measure what changed. STRATUM is our seven-step method that fixes each of those, in order, with nothing skipped.",
     "layerLabel": "LAYER",
     "layers": {
-      "scan": "Multi-level discovery across leadership and knowledge workers, not just the top.",
-      "target": "User-centered solution design with confidence and irreversibility gating.",
-      "resolve": "IT as a co-designer in every solution, with a formal AI Governance milestone after Quick Wins.",
-      "activate": "Phased deployment inside the tools teams already use. Quick Wins first.",
-      "transfer": "Role-specific AI fluency so teams own their AI, not just use it.",
-      "uplift": "ROI measured against baselines set at the start, not estimated after.",
-      "multiply": "Long-horizon strategic bets built on a proven foundation."
+      "scan": "We interview leadership and staff separately, because each sees a different part of the problem.",
+      "target": "We design each fix with the people who will use it, and check it is safe to undo before it goes live.",
+      "resolve": "Your IT team helps design every solution from the start, with a formal AI policy after the first fixes.",
+      "activate": "We launch inside the tools your team already uses, starting with the fixes that pay off fastest.",
+      "transfer": "Training by role, so your team runs it themselves, not just uses it.",
+      "uplift": "We measure results against numbers taken before we started, not estimates after.",
+      "multiply": "Bigger projects come only after the first ones have proven themselves."
     },
     "showcase": {
-      "badge": "STRATUM in action",
-      "titleA": "Simplify data access.",
-      "titleB": "Ask your business anything.",
-      "body": "One of the outcomes STRATUM unlocks: instant, plain-English access to live data across the tools your teams already use. No dashboards to learn, no analysts in the loop, no exports. Just answers, with the reasoning attached.",
+      "badge": "Example",
+      "titleA": "Answers stuck in five tools?",
+      "titleB": "Ask in plain English.",
+      "body": "One thing we build: plain-English answers from the live data in the tools your team already uses. No dashboards to learn, no waiting on someone to pull a report, and every answer shows where it came from.",
       "b1": "Reads directly from your connected systems",
       "b2": "Shows confidence and reasoning, not just numbers",
       "b3": "Defers to a human when the answer is unclear"
@@ -265,19 +272,19 @@
     "principlesEyebrow": "Principles we hold to",
     "principles": {
       "quickWins": {
-        "title": "Quick Wins first",
-        "description": "We start with high-confidence, high-reversibility value in 60 to 90 days. That credibility funds everything that comes after."
+        "title": "Quick fixes first",
+        "description": "We start with the fixes that are low risk and easy to undo. Their results pay for what comes next."
       },
       "builtIn": {
         "title": "Built into your tools",
         "description": "Every solution runs inside the platforms your teams already use. No new tool unless it is clearly the best path, and no adoption barrier from day one."
       },
       "limits": {
-        "title": "AI that knows its limits",
-        "description": "Every system we build has a confidence threshold. When the data is insufficient or the right action is unclear, it defers to a human instead of guessing."
+        "title": "Systems that know their limits",
+        "description": "Everything we build checks whether it has enough information to act. When it doesn't, it hands the decision to a person instead of guessing."
       }
     },
-    "ctaLine": "See how STRATUM applies to your organization.",
+    "ctaLine": "See how this would work in your company.",
     "ctaButton": "Get in touch"
   },
   "caseStudy": {
@@ -428,7 +435,7 @@
     "eyebrow": "Let's talk",
     "titleA": "Get in touch with",
     "titleB": "the Flow Theory team.",
-    "intro": "Whether you're exploring our services, interested in a career, looking to partner, or just want to say hello, drop us a note and we'll reply within one business day.",
+    "intro": "Whether you're exploring our services, interested in a career, looking to partner, or just want to say hello, drop us a note and a founder will reply the same business day.",
     "labels": {
       "firstName": "01 / First name",
       "lastName": "02 / Last name",
@@ -457,7 +464,7 @@
     "submit": "Send message",
     "sending": "Sending",
     "toastSuccessTitle": "Message sent.",
-    "toastSuccessDesc": "We'll be in touch within one business day.",
+    "toastSuccessDesc": "A founder will reply the same business day.",
     "toastErrorTitle": "Error",
     "toastErrorDesc": "Failed to send. Please try again."
   },
@@ -503,36 +510,36 @@
   "svc": {
     "hub": {
       "eyebrow": "Services",
-      "titleA": "Three services.",
-      "titleB": "One operating partner.",
-      "lead": "Three ways we work with you. We figure out where AI belongs in your business, we build the software that makes it real, and we operate it inside your tools so work keeps moving. Start with whichever one you need.",
+      "titleA": "Three ways in.",
+      "titleB": "Each starts with a problem.",
+      "lead": "Pick the one that sounds like you: you know money and time are leaking but not where, the software you need doesn't exist, or work is stuck between people and tools.",
       "cards": {
         "transformation": {
           "index": "01",
-          "label": "AI Transformation",
-          "eyebrow": "Strategy → Operations",
-          "tagline": "Turn AI from boardroom curiosity into operating advantage. We diagnose, prioritize, and run the transformation so your business actually changes.",
-          "p1": "AI opportunity mapping & ROI scoring",
-          "p2": "Workflow redesign and adoption",
-          "p3": "Embedded execution, not slide decks"
+          "label": "Find the leaks",
+          "eyebrow": "AI Audit and roadmap",
+          "tagline": "You can feel time and money slipping away, but not where. We find it, put a number on it, and fix it in order of impact.",
+          "p1": "Interviews with leadership and staff",
+          "p2": "A cost on every problem",
+          "p3": "Fixes built, not just recommended"
         },
         "engineering": {
           "index": "02",
-          "label": "AI Engineering",
-          "eyebrow": "Build → Ship",
-          "tagline": "The build arm that turns approved AI bets into working software you own, operate, and scale.",
-          "p1": "Production-grade AI products & features",
-          "p2": "Systems integration & data pipelines",
-          "p3": "Clean handoff, no vendor lock-in"
+          "label": "Build what doesn't exist",
+          "eyebrow": "Custom software and AI features",
+          "tagline": "When no tool fits how you work, we build the software, integrations and AI features you need, and hand you the keys.",
+          "p1": "Products and features you own",
+          "p2": "Connected to your existing systems",
+          "p3": "Documented handover, no lock-in"
         },
         "agents": {
           "index": "03",
-          "label": "CRM & AI Agents",
-          "eyebrow": "Operate → Automate",
-          "tagline": "Make your CRM and workspace tools the command center for AI-driven work. We connect your stack and deploy agents that update records, draft updates, and move work forward.",
-          "p1": "CRM and workspace architecture",
-          "p2": "Autonomous task agents & status updates",
-          "p3": "Cross-tool orchestration with guardrails"
+          "label": "Unstick the work",
+          "eyebrow": "Automation and Managed AI",
+          "tagline": "Work waits on people copying, chasing and updating. We connect your tools, automate the repeat steps, and set up AI your whole team can use safely.",
+          "p1": "CRM and workspace set up properly",
+          "p2": "Follow-ups and status updates on autopilot",
+          "p3": "Team AI with guardrails and training"
         }
       },
       "explore": "Explore"
@@ -716,15 +723,15 @@
     "eyebrow": "Where it slips through",
     "titleA": "What slips through",
     "titleB": "in your business.",
-    "intro": "Different industries, same problem: something comes in, and nobody gets to it fast enough. Here's where we usually find it.",
+    "intro": "Different industries, same problem: something comes in, and nobody gets to it in time. Here's where we usually find it.",
     "slipsLabel": "What slips through",
     "fixLabel": "What we set up",
     "closing": "Don't see your industry? If work comes in and has to be followed up, we can probably help.",
     "items": {
       "realEstate": {
         "title": "Real estate",
-        "problem": "Website leads waiting hours or days for a reply, while they contact other agents.",
-        "fix": "Every new lead gets a text and email in minutes, and lands in your CRM."
+        "problem": "New leads wait hours for a reply, and past clients stop hearing from you after closing.",
+        "fix": "Every new lead gets a reply in minutes, and past clients get a personal check-in a few times a year, from your CRM."
       },
       "homeServices": {
         "title": "Home services",
@@ -738,8 +745,8 @@
       },
       "law": {
         "title": "Law firms",
-        "problem": "New inquiries that arrive after hours and wait until someone checks the inbox.",
-        "fix": "Every inquiry gets a reply in minutes, answers a few questions and picks a consult time."
+        "problem": "After-hours inquiries wait until morning, and clients call the office asking for updates.",
+        "fix": "Every inquiry gets a reply and a consult time, and clients get a short text each time their matter moves."
       },
       "insurance": {
         "title": "Insurance agencies",
