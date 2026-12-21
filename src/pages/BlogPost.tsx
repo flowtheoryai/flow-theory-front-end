@@ -39,6 +39,7 @@ const authorImages: Record<string, string> = {
 };
 
 import { BLOG_API_BASE_URL as API_BASE_URL } from "@/lib/blogApi";
+import { isCaseStudyPost, CASE_STUDY_POST_PAGES } from "@/lib/work";
 const SITE_URL = "https://www.flowtheoryai.com";
 
 interface BlogPostData {
@@ -138,6 +139,11 @@ const BlogPost = () => {
 
     window.open(urls[platform], "_blank", "noopener,noreferrer,width=600,height=400");
   };
+
+  // Case studies moved to their own pages: send any old link there.
+  useEffect(() => {
+    if (postId && CASE_STUDY_POST_PAGES[postId]) navigate(CASE_STUDY_POST_PAGES[postId], { replace: true });
+  }, [postId, navigate]);
 
   const { data: blog, isLoading: isBlogLoading, error } = useQuery({
     queryKey: ["blog", postId],

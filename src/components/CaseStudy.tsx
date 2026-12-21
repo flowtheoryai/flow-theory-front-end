@@ -27,7 +27,7 @@ const caseStudies: CaseStudyData[] = [
     id: "apt-locator",
     company: "APT Locator",
     logo: aptLocatorLogo,
-    slug: "saving-120k-and-55-hours-a-week-how-apt-locator-automated-the-future-of-apartment-finding",
+    slug: "apt-locator",
     metricValues: ["$72K–$120K", "~55 hrs"],
     metricIcons: [<DollarSign className="w-4 h-4" />, <Clock className="w-4 h-4" />],
   },
@@ -36,7 +36,7 @@ const caseStudies: CaseStudyData[] = [
     id: "empower-estates-network",
     company: "Empower Estates Network",
     logo: eenLogo,
-    slug: "rebuilding-the-engine-how-empower-estates-network-scaled-their-wholesaling-operations",
+    slug: "empower-estates-network",
     metricValues: ["0 duplicates", "3–5× faster"],
     metricIcons: [<PhoneOff className="w-4 h-4" />, <Zap className="w-4 h-4" />],
   },
@@ -45,7 +45,7 @@ const caseStudies: CaseStudyData[] = [
     id: "elite-auto-plus",
     company: "Elite Auto Plus",
     logo: eliteAutoLogo,
-    slug: "we-gave-a-car-rental-company-in-niger-an-intelligence-layer-heres-what-happened",
+    slug: "elite-auto-plus",
     metricValues: ["+23%", "60%"],
     metricIcons: [<TrendingUp className="w-4 h-4" />, <Clock className="w-4 h-4" />],
   },
@@ -248,7 +248,7 @@ export const CaseStudy = () => {
 
                   {active.slug && active.slug !== "#" && (
                     <Link
-                      to={`/blog/${active.slug}`}
+                      to={`/case-studies/${active.slug}`}
                       className="flex items-center gap-1.5 text-xs font-medium text-primary hover:text-primary/80 transition-colors group"
                     >
                       {t("caseStudy.readFull")}

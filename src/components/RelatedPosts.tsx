@@ -15,6 +15,7 @@ import yassineImage from "@/assets/yassine.png";
 import yunusImage from "@/assets/yunus.jpg";
 
 import { BLOG_API_BASE_URL as API_BASE_URL } from "@/lib/blogApi";
+import { isCaseStudyPost } from "@/lib/work";
 
 const authorImages: Record<string, string> = {
   "Hakim Cisse": hakimImage,
@@ -75,7 +76,7 @@ export const RelatedPosts = ({ currentPostId, maxPosts = 3 }: RelatedPostsProps)
 
   // Filter out the current post and get random related posts
   const relatedPosts = data?.posts
-    .filter((post) => post.id !== currentPostId)
+    .filter((post) => post.id !== currentPostId && !isCaseStudyPost(post.id))
     .slice(0, maxPosts) || [];
 
   if (isLoading) {

@@ -24,6 +24,7 @@ import yassineImage from "@/assets/yassine.png";
 import yunusImage from "@/assets/yunus.jpg";
 
 import { BLOG_API_BASE_URL as API_BASE_URL } from "@/lib/blogApi";
+import { isCaseStudyPost } from "@/lib/work";
 const SITE_URL = "https://www.flowtheoryai.com";
 const POSTS_PER_PAGE = 6;
 
@@ -85,7 +86,7 @@ const Blog = () => {
     },
   });
 
-  const allBlogs = data?.posts || [];
+  const allBlogs = (data?.posts || []).filter((post) => !isCaseStudyPost(post.id));
   const totalPages = Math.ceil(allBlogs.length / POSTS_PER_PAGE);
   const startIndex = (currentPage - 1) * POSTS_PER_PAGE;
   const blogs = allBlogs.slice(startIndex, startIndex + POSTS_PER_PAGE);

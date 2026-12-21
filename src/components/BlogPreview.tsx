@@ -16,6 +16,7 @@ import yassineImage from "@/assets/yassine.png";
 import yunusImage from "@/assets/yunus.jpg";
 
 import { BLOG_API_BASE_URL as API_BASE_URL } from "@/lib/blogApi";
+import { isCaseStudyPost } from "@/lib/work";
 
 const authorImages: Record<string, string> = {
   "Hakim Cisse": hakimImage,
@@ -62,13 +63,13 @@ export const BlogPreview = () => {
   const { data, isLoading } = useQuery({
     queryKey: ["blogs-preview"],
     queryFn: async () => {
-      const response = await fetch(`${API_BASE_URL}?limit=3&offset=0`);
+      const response = await fetch(`${API_BASE_URL}?limit=6&offset=0`);
       if (!response.ok) throw new Error("Failed to fetch blog posts");
       return response.json() as Promise<BlogListResponse>;
     },
   });
 
-  const posts = data?.posts || [];
+  const posts = (data?.posts || []).filter((post) => !isCaseStudyPost(post.id)).slice(0, 3);
 
   if (!isLoading && posts.length === 0) return null;
 

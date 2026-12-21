@@ -1,4 +1,21 @@
 {
+  "redirects": [
+    {
+      "source": "/blog/saving-120k-and-55-hours-a-week-how-apt-locator-automated-the-future-of-apartment-finding",
+      "destination": "/case-studies/apt-locator",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rebuilding-the-engine-how-empower-estates-network-scaled-their-wholesaling-operations",
+      "destination": "/case-studies/empower-estates-network",
+      "permanent": true
+    },
+    {
+      "source": "/blog/we-gave-a-car-rental-company-in-niger-an-intelligence-layer-heres-what-happened",
+      "destination": "/case-studies/elite-auto-plus",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/sitemap.xml",
