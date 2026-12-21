@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 
-const CATEGORIES = [
+export const CATEGORIES = [
   { key: "strategy", items: ["audit", "roadmap", "governance", "leadership"], href: "/services/ai-transformation" },
   { key: "automation", items: ["frontdesk", "workflows", "documents", "clientcomms"], href: "/services/ai-agents" },
   { key: "systems", items: ["crm", "integration", "reporting", "data"], href: "/services/ai-agents" },
@@ -39,7 +39,8 @@ export const ServiceCatalog = () => {
             {CATEGORIES.map((cat, i) => (
               <article
                 key={cat.key}
-                className="border-b border-r border-foreground/15 p-7 sm:p-9 flex flex-col bg-card/20"
+                id={`svc-${cat.key}`}
+                className="scroll-mt-24 border-b border-r border-foreground/15 p-7 sm:p-9 flex flex-col bg-card/20"
                 style={staggerStyle(i, gridVisible, { distance: 16 })}
               >
                 <span className="text-mono text-primary text-xs mb-5">{String(i + 1).padStart(2, "0")}</span>

@@ -6,7 +6,8 @@
     "caseStudies": "Études de cas",
     "blog": "Blog",
     "contact": "Contact",
-    "bookIntro": "Appel stratégique gratuit"
+    "bookIntro": "Appel stratégique gratuit",
+    "work": "Réalisations"
   },
   "common": {
     "getInTouch": "Nous contacter",
@@ -1112,6 +1113,54 @@
             "desc": "Accès, guides et formation remis, pour que rien ne dépende de nous."
           }
         }
+      }
+    },
+    "allServices": "Tous les services"
+  },
+  "work": {
+    "titleA": "Réalisations choisies.",
+    "titleB": "De vrais systèmes, en production.",
+    "pageTitle": "Nos réalisations",
+    "intro": "Des produits, automatisations et intégrations construits pour nos clients, qui tournent aujourd'hui dans leurs entreprises.",
+    "seoTitle": "Nos réalisations : ARVYX et études de cas clients",
+    "seoDesc": "ARVYX, la plateforme d'analyse immobilière construite pour Empower Estates Network, et des études de cas en automatisation, intégration CRM et opérations.",
+    "visit": "Voir arvyx.ai",
+    "seeAll": "Toutes nos réalisations",
+    "readCase": "Lire l'étude de cas",
+    "casesTitle": "Études de cas clients",
+    "arvyx": {
+      "kicker": "Développement produit / Empower Estates Network",
+      "tagline": "Une plateforme d'analyse immobilière pour investisseurs : une adresse en entrée, toute l'opération en sortie.",
+      "body": "Nous avons conçu et construit la plateforme ARVYX pour Empower Estates Network. L'investisseur saisit une adresse et obtient le propriétaire, une valeur défendable et son offre maximale sur un seul écran, puis suit l'opération jusqu'à la vente.",
+      "b1": "Rapports immobiliers à partir des registres publics, bien en vente ou non",
+      "b2": "Une valeur après travaux fondée sur des ventes comparables ajustées, avec une fourchette, un score de confiance et une carte",
+      "b3": "Calculateurs pour la revente, la rénovation et le BRRRR",
+      "b4": "Un suivi des opérations, une place de marché hors marché et une extension Chrome",
+      "alt": {
+        "report": "Un rapport ARVYX : propriétaire, caractéristiques du bien et valeur après travaux avec son niveau de confiance",
+        "arv": "La valeur après travaux ajustée, sa fourchette, les comparables sur une carte et leur détail",
+        "calc": "Le calculateur de revente : offre maximale au vendeur et prix pour l'acheteur",
+        "tracker": "Le tableau de suivi des opérations, de l'offre à la vente",
+        "market": "La place de marché des biens hors marché, avec filtres",
+        "reports": "Tous les rapports lancés, avec l'étape de chaque opération",
+        "extension": "L'extension Chrome : estimation et offre maximale sur n'importe quelle annonce"
+      }
+    },
+    "cases": {
+      "apt": {
+        "name": "APT Locator",
+        "result": "120 000 $ économisés et plus de 55 heures récupérées par semaine",
+        "desc": "Automatisation de la recherche manuelle derrière la mise en relation, pour l'une des plus grandes sociétés de recherche d'appartements aux États-Unis."
+      },
+      "een": {
+        "name": "Empower Estates Network",
+        "result": "Fini les appels en double aux vendeurs",
+        "desc": "Des automatisations sur mesure dans leur CRM immobilier pour fiabiliser la prospection des vendeurs et accélérer celle des acheteurs."
+      },
+      "elite": {
+        "name": "Elite Auto Plus",
+        "result": "Visibilité en temps réel sur la flotte",
+        "desc": "Une couche opérationnelle pour une société de location de voitures en forte croissance au Niger : état de la flotte et relances de paiement au même endroit."
       }
     }
   }

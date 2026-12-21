@@ -6,7 +6,8 @@
     "caseStudies": "Case Studies",
     "blog": "Blog",
     "contact": "Contact",
-    "bookIntro": "Free Strategy Call"
+    "bookIntro": "Free Strategy Call",
+    "work": "Work"
   },
   "common": {
     "getInTouch": "Get in touch",
@@ -1112,6 +1113,54 @@
             "desc": "Logins, guides and training handed over, so nothing depends on us."
           }
         }
+      }
+    },
+    "allServices": "All services"
+  },
+  "work": {
+    "titleA": "Selected work.",
+    "titleB": "Real systems, in production.",
+    "pageTitle": "Our work",
+    "intro": "Products, automations and integrations we have built for clients, running in their businesses today.",
+    "seoTitle": "Our Work: ARVYX and Client Case Studies",
+    "seoDesc": "ARVYX, the property analysis platform we built for Empower Estates Network, plus client case studies in automation, CRM integration and operations.",
+    "visit": "Visit arvyx.ai",
+    "seeAll": "See all work",
+    "readCase": "Read the case study",
+    "casesTitle": "Client case studies",
+    "arvyx": {
+      "kicker": "Product build / Empower Estates Network",
+      "tagline": "A property analysis platform for real estate investors: one address in, the whole deal out.",
+      "body": "We designed and built the ARVYX platform for Empower Estates Network. Investors enter an address and get the owner, a value they can defend and their maximum offer on one screen, then manage the deal through to sale.",
+      "b1": "Property reports from public records, listed or not",
+      "b2": "An after-repair value built from adjusted comparable sales, with a range, a confidence score and a map",
+      "b3": "Wholesale, flip and BRRRR deal calculators",
+      "b4": "A deal tracker, an off-market marketplace and a Chrome extension",
+      "alt": {
+        "report": "An ARVYX property report: owner, property facts and the after-repair value with its confidence",
+        "arv": "Adjusted after-repair value with its range, the comps on a map and the comp breakdown",
+        "calc": "The wholesale calculator: max offer to the seller and price to the buyer",
+        "tracker": "The deal tracker board, from offer to sold",
+        "market": "The marketplace of off-market deals, with filters",
+        "reports": "Every report run, with its deal stage",
+        "extension": "The Chrome extension: a value estimate and max offer on any listing"
+      }
+    },
+    "cases": {
+      "apt": {
+        "name": "APT Locator",
+        "result": "$120K saved and 55+ hours a week reclaimed",
+        "desc": "Automated the manual research behind apartment matching for one of the largest apartment locating companies in the U.S."
+      },
+      "een": {
+        "name": "Empower Estates Network",
+        "result": "No more duplicate seller calls",
+        "desc": "Custom automation inside their real estate CRM to clean up seller outreach and speed up buyer outreach."
+      },
+      "elite": {
+        "name": "Elite Auto Plus",
+        "result": "Real-time fleet visibility",
+        "desc": "An operations layer for a fast-growing car rental company in Niger: fleet status and payment follow-ups in one place."
       }
     }
   }

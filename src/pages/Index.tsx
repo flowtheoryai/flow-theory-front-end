@@ -4,6 +4,7 @@ import { SlipsThrough } from "@/components/SlipsThrough";
 import { LeadTestBanner } from "@/components/LeadTestBanner";
 import { Process } from "@/components/Process";
 import { ServiceCatalog } from "@/components/ServiceCatalog";
+import { SelectedWork } from "@/components/SelectedWork";
 import { Stratum } from "@/components/Stratum";
 import { Founders } from "@/components/Founders";
 import { Testimonials } from "@/components/Testimonials";
@@ -25,6 +26,7 @@ const Index = () => (
     <Hero />
     <About />
     <ServiceCatalog />
+    <SelectedWork />
     <SlipsThrough />
     <LeadTestBanner />
     <Process />

@@ -14,6 +14,7 @@ import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
 import LeadTestPage from "./pages/LeadTestPage";
 import IndustryPage from "./pages/IndustryPage";
+import WorkPage from "./pages/WorkPage";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import NotFound from "./pages/NotFound";
@@ -41,6 +42,7 @@ const App = () => (
               <Route path="/services/ai-transformation" element={<AITransformationPage />} />
               <Route path="/services/ai-engineering" element={<AIEngineeringPage />} />
               <Route path="/services/ai-agents" element={<AIAgentsPage />} />
+              <Route path="/work" element={<WorkPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/free-test" element={<LeadTestPage />} />

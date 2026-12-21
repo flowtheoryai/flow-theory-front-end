@@ -7,6 +7,7 @@ import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import logoSrc from "@/assets/flow-theory-logo.png";
 import { STRATEGY_CALL_URL } from "@/lib/links";
+import { CATEGORIES } from "./ServiceCatalog";
 
 interface HeaderProps {
   onContactClick: () => void;
@@ -25,12 +26,9 @@ export const Header = ({ onContactClick }: HeaderProps) => {
       label: t("nav.services"),
       href: "/services",
       isRoute: true,
-      children: [
-        { label: t("svc.hub.cards.transformation.label"), href: "/services/ai-transformation" },
-        { label: t("svc.hub.cards.engineering.label"), href: "/services/ai-engineering" },
-        { label: t("svc.hub.cards.agents.label"), href: "/services/ai-agents" },
-      ],
+      mega: true,
     },
+    { label: t("nav.work"), href: "/work", isRoute: true },
     { label: t("nav.about"), href: "/about", isRoute: true },
     { label: t("nav.blog"), href: "/blog", isRoute: true },
     { label: t("nav.contact"), href: "/contact", isRoute: true },
@@ -84,7 +82,7 @@ export const Header = ({ onContactClick }: HeaderProps) => {
 
             <nav className="hidden md:flex items-center gap-8">
               {navLinks.map((link) => (
-                <div key={link.href} className="relative group py-2">
+                <div key={link.href} className="relative group py-5">
                   <button
                     onClick={() => handleNavClick(link)}
                     className={`text-mono transition-colors story-link ${
@@ -93,20 +91,44 @@ export const Header = ({ onContactClick }: HeaderProps) => {
                   >
                     {link.label}
                   </button>
-                  {link.children && (
-                    <div className="absolute left-0 top-full pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                      <div className="min-w-[240px] border border-border/40 bg-background/95 backdrop-blur-xl">
-                        {link.children.map((child) => (
-                          <button
-                            key={child.href}
-                            onClick={() => { navigate(child.href); setIsOpen(false); }}
-                            className={`block w-full text-left px-5 py-3 text-mono text-xs transition-colors hover:bg-primary/[0.06] ${
-                              location.pathname === child.href ? "text-primary" : "text-foreground/70 hover:text-foreground"
-                            }`}
-                          >
-                            {child.label}
-                          </button>
-                        ))}
+                  {"mega" in link && link.mega && (
+                    <div className="fixed left-0 right-0 top-14 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                      <div className="border-y border-foreground/15 bg-background backdrop-blur-xl shadow-[0_30px_60px_-30px_rgba(0,0,0,0.35)]">
+                        <div className="container mx-auto px-6 md:px-20 lg:px-28 max-w-[1600px] py-8">
+                          <div className="grid grid-cols-3 gap-x-10 gap-y-8">
+                            {CATEGORIES.map((cat) => (
+                              <div key={cat.key}>
+                                <button
+                                  onClick={() => navigate(cat.href ?? `/services#svc-${cat.key}`)}
+                                  className="text-left font-medium text-sm text-foreground hover:text-primary transition-colors"
+                                >
+                                  {t(`catalog.cats.${cat.key}.title`)}
+                                </button>
+                                <p className="text-xs text-muted-foreground mt-1 mb-3">{t(`catalog.cats.${cat.key}.desc`)}</p>
+                                <ul className="space-y-1.5">
+                                  {cat.items.map((item) => (
+                                    <li key={item}>
+                                      <button
+                                        onClick={() => navigate(`/services#svc-${cat.key}`)}
+                                        className="text-left text-sm text-foreground/65 hover:text-primary transition-colors"
+                                      >
+                                        {t(`catalog.cats.${cat.key}.items.${item}.name`)}
+                                      </button>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </div>
+                            ))}
+                          </div>
+                          <div className="mt-8 pt-5 border-t border-foreground/10 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm">
+                            <span className="text-mono text-xs text-muted-foreground">{t("footer.industries")}</span>
+                            <button onClick={() => navigate("/real-estate")} className="text-foreground/70 hover:text-primary">{t("industryPage.realEstate.crumb")}</button>
+                            <button onClick={() => navigate("/law-firms")} className="text-foreground/70 hover:text-primary">{t("industryPage.law.crumb")}</button>
+                            <button onClick={() => navigate("/services")} className="ml-auto text-mono text-xs text-primary inline-flex items-center gap-2">
+                              {t("catalog.allServices")} <ArrowRight className="w-3 h-3" />
+                            </button>
+                          </div>
+                        </div>
                       </div>
                     </div>
                   )}
@@ -159,15 +181,21 @@ export const Header = ({ onContactClick }: HeaderProps) => {
                 >
                   {link.label}
                 </button>
-                {link.children?.map((child) => (
-                  <button
-                    key={child.href}
-                    onClick={() => { navigate(child.href); setIsOpen(false); }}
-                    className="pl-8 pr-4 py-2 text-xs text-mono text-muted-foreground/80 hover:text-foreground transition-colors text-left"
-                  >
-                    {child.label}
-                  </button>
-                ))}
+                {"mega" in link && link.mega && (
+                  <>
+                    {CATEGORIES.map((cat) => (
+                      <button
+                        key={cat.key}
+                        onClick={() => { navigate(`/services#svc-${cat.key}`); setIsOpen(false); }}
+                        className="pl-8 pr-4 py-2 text-xs text-mono text-muted-foreground/80 hover:text-foreground transition-colors text-left"
+                      >
+                        {t(`catalog.cats.${cat.key}.title`)}
+                      </button>
+                    ))}
+                    <button onClick={() => { navigate("/real-estate"); setIsOpen(false); }} className="pl-8 pr-4 py-2 text-xs text-mono text-muted-foreground/80 hover:text-foreground text-left">{t("industryPage.realEstate.crumb")}</button>
+                    <button onClick={() => { navigate("/law-firms"); setIsOpen(false); }} className="pl-8 pr-4 py-2 text-xs text-mono text-muted-foreground/80 hover:text-foreground text-left">{t("industryPage.law.crumb")}</button>
+                  </>
+                )}
               </div>
             ))}
             <a
