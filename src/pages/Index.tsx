@@ -3,7 +3,7 @@ import { About } from "@/components/About";
 import { SlipsThrough } from "@/components/SlipsThrough";
 import { LeadTestBanner } from "@/components/LeadTestBanner";
 import { Process } from "@/components/Process";
-import { Services } from "@/components/Services";
+import { ServiceCatalog } from "@/components/ServiceCatalog";
 import { Stratum } from "@/components/Stratum";
 import { Founders } from "@/components/Founders";
 import { Testimonials } from "@/components/Testimonials";
@@ -16,20 +16,20 @@ import { SiteLayout } from "@/components/SiteLayout";
 const Index = () => (
   <SiteLayout>
     <SEO
-      title="No Lead, Request or File Slips Through"
-      description="Flow Theory AI sets up the background systems that answer new inquiries in minutes, chase what's missing and keep clients updated, using the tools you already have. Book a free 30 minute Strategy Call."
+      title="AI and Automation Consultancy"
+      description="Flow Theory AI is an AI and automation consultancy: strategy, workflow automation, CRM and system integration, Managed AI and custom software, built in your own accounts. Book a free 30 minute Strategy Call."
       canonicalUrl="https://www.flowtheoryai.com/"
     />
     <OrganizationSchema />
     <WebsiteSchema />
     <Hero />
     <About />
+    <ServiceCatalog />
     <SlipsThrough />
     <LeadTestBanner />
     <Process />
     <Testimonials />
     <Founders />
-    <Services />
     <Stratum />
     <FAQ />
     <BlogPreview />

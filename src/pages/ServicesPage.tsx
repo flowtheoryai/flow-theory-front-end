@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { SiteLayout } from "@/components/SiteLayout";
 import { SEO } from "@/components/SEO";
-import { Services } from "@/components/Services";
+import { ServiceCatalog } from "@/components/ServiceCatalog";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 
 const tracks = [
@@ -87,7 +87,7 @@ const ServicesPage = () => {
         </div>
       </section>
 
-      <Services />
+      <ServiceCatalog />
     </SiteLayout>
   );
 };

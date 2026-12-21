@@ -18,14 +18,14 @@
     "bookStrategyCall": "Réserver un appel stratégique gratuit"
   },
   "hero": {
-    "featured": "Appel stratégique gratuit de 30 minutes avec un fondateur",
-    "title1": "Aucun prospect, demande ni dossier",
-    "title2": "ne passe entre les mailles.",
-    "sideNote": "Nous mettons en place les systèmes qui répondent aux nouvelles demandes en quelques minutes, relancent ce qui manque et tiennent vos clients informés, avec les outils que vous utilisez déjà.",
-    "tagline": "Dans vos propres comptes. Prix fixe. Maintenu après le lancement.",
+    "featured": "Strategy Call gratuit de 30 minutes avec un fondateur",
+    "title1": "L'équipe IA et opérations",
+    "title2": "de votre entreprise.",
+    "sideNote": "Nous trouvons où votre entreprise perd du temps et de l'argent, construisons les systèmes qui règlent le problème, et les faisons tourner dans les outils que vous utilisez déjà. Automatisation, meilleurs systèmes ou IA : ce qui règle vraiment le problème.",
+    "tagline": "Stratégie, systèmes et logiciels, réunis dans une seule équipe.",
     "cta": "Réserver un appel stratégique gratuit",
-    "explore": "Pour les grandes équipes →",
-    "footerLeft": "Capter / Relancer / Informer",
+    "explore": "Voir tous les services →",
+    "footerLeft": "Stratégie / Automatisation / Systèmes / Logiciels / Support",
     "scroll": "Défiler ↓",
     "panel": {
       "status": "Statut : En service",
@@ -502,7 +502,7 @@
     "toastErrorDesc": "Échec de l'envoi. Veuillez réessayer."
   },
   "footer": {
-    "tagline": "Des systèmes qui garantissent qu'aucun prospect, demande ni dossier ne se perd. Dans vos comptes, maintenus après le lancement.",
+    "tagline": "Un cabinet de conseil en IA et automatisation. Nous trouvons ce qui ralentit votre entreprise, construisons la solution dans vos propres comptes, et la maintenons.",
     "navigate": "Naviguer",
     "connect": "Nous suivre",
     "copyright": "© 2026 Flow Theory AI",
@@ -725,7 +725,7 @@
   },
   "ctaBanner": {
     "eyebrow": "/ Prochaine étape",
-    "titleA": "Trouvez ce qui se perd.",
+    "titleA": "Sachez quoi régler en premier.",
     "titleB": "En 30 minutes.",
     "lead": "Un appel gratuit avec l'un de nos fondateurs. Vous repartez avec un court résumé écrit de ce que nous avons trouvé et de ce que nous corrigerions en premier, que vous travailliez avec nous ou non.",
     "meshLabel": "Topologie / Équipe fondatrice",
@@ -733,12 +733,12 @@
   },
   "slips": {
     "eyebrow": "Là où ça coince",
-    "titleA": "Ce qui passe entre les mailles",
-    "titleB": "dans votre entreprise.",
-    "intro": "Des secteurs différents, un même problème : quelque chose arrive, et personne ne s'en occupe à temps. Voici où nous le trouvons le plus souvent.",
-    "slipsLabel": "Ce qui se perd",
+    "titleA": "Là où les entreprises",
+    "titleB": "perdent du temps et du chiffre d'affaires.",
+    "intro": "Des secteurs différents, le même schéma : le travail arrive, et personne ne s'en occupe à temps. Voici les problèmes que nous réglons le plus souvent.",
+    "slipsLabel": "Le problème",
     "fixLabel": "Ce que nous mettons en place",
-    "closing": "Votre secteur n'est pas listé ? Si des demandes arrivent et doivent être suivies, nous pouvons sans doute vous aider.",
+    "closing": "Votre secteur n'est pas listé ? Si du travail arrive et doit être suivi, nous pouvons vous aider.",
     "items": {
       "realEstate": {
         "title": "Immobilier",
@@ -908,7 +908,7 @@
       "title": "Des contacts qui refroidissent. Des anciens clients qui partent ailleurs.",
       "lead1": "La plupart des acheteurs et vendeurs choisissent l'agent qui répond en premier, et la plupart des anciens clients n'ont plus jamais de nouvelles de leur agent après la vente. Dans les deux cas, c'est un client que vous aviez déjà payé pour obtenir.",
       "lead2": "Nous mettons en place le suivi qui tourne en arrière-plan, dans le CRM et le téléphone que vous utilisez déjà, pour que vos agents se consacrent aux clients qui sont prêts.",
-      "gridTitle": "Là où l'immobilier perd des affaires.",
+      "gridTitle": "Là où les équipes immobilières perdent des affaires.",
       "items": {
         "speed": {
           "title": "Des nouveaux contacts qui attendent",
@@ -939,7 +939,7 @@
       "title": "Des demandes qui attendent. Des clients qui appellent pour avoir des nouvelles.",
       "lead1": "Les personnes qui cherchent un avocat contactent souvent plusieurs cabinets et choisissent le premier qui répond. Une fois clientes, leur plainte la plus fréquente est de ne pas savoir où en est leur dossier.",
       "lead2": "Nous mettons en place l'accueil et le suivi des clients qui tournent en arrière-plan, reliés aux outils de votre cabinet, pour que votre équipe se consacre au travail juridique.",
-      "gridTitle": "Là où les cabinets perdent des affaires.",
+      "gridTitle": "Là où les cabinets d'avocats perdent des affaires.",
       "items": {
         "intake": {
           "title": "Les demandes hors horaires",
@@ -960,6 +960,157 @@
           "title": "Les consultations manquées",
           "problem": "Des consultations réservées qui n'ont jamais lieu, et des créneaux vides qui auraient pu servir à quelqu'un d'autre.",
           "fix": "Des rappels avant chaque consultation, avec un moyen simple de confirmer ou de décaler."
+        }
+      }
+    }
+  },
+  "catalog": {
+    "titleA": "Des services en stratégie,",
+    "titleB": "systèmes et logiciels.",
+    "intro": "D'un projet au périmètre fixe à un partenariat continu. Chaque mission est menée par un fondateur, construite dans vos propres comptes, et maintenue après le lancement.",
+    "learnMore": "En savoir plus",
+    "modelsTitle": "Nos formats d'accompagnement",
+    "models": {
+      "project": {
+        "name": "Projet au périmètre fixe",
+        "desc": "Une réalisation définie, à prix fixe convenu par écrit, livrée dans vos comptes et remise avec une formation."
+      },
+      "audit": {
+        "name": "Transformation guidée par l'audit",
+        "desc": "Pour les équipes plus grandes : d'abord un Audit IA, puis les solutions livrées par ordre d'impact, chacune conçue avec ceux qui l'utiliseront."
+      },
+      "partnership": {
+        "name": "Partenariat continu",
+        "desc": "Un forfait mensuel qui maintient tout ce que nous avons construit et ajoute la prochaine amélioration, avec des revues régulières."
+      }
+    },
+    "cats": {
+      "strategy": {
+        "title": "Stratégie et conseil",
+        "desc": "Savoir où investir avant de construire.",
+        "items": {
+          "audit": {
+            "name": "Audit IA",
+            "desc": "Des entretiens séparés avec la direction et les équipes, un coût pour chaque problème, et un plan de solutions classé."
+          },
+          "roadmap": {
+            "name": "Feuille de route et modélisation du ROI",
+            "desc": "Les solutions qui valent l'investissement, dans l'ordre, chacune avec un retour attendu et un responsable."
+          },
+          "governance": {
+            "name": "Gouvernance et politique IA",
+            "desc": "Des règles d'usage, des garde-fous sur les données et des processus de revue que votre équipe et votre informatique peuvent soutenir."
+          },
+          "leadership": {
+            "name": "Pilotage IA continu",
+            "desc": "Un partenaire permanent qui identifie, priorise et livre la prochaine amélioration chaque mois."
+          }
+        }
+      },
+      "automation": {
+        "title": "Automatisation et opérations",
+        "desc": "Retirer le travail répétitif à votre équipe.",
+        "items": {
+          "frontdesk": {
+            "name": "Réponse aux contacts et accueil",
+            "desc": "Demandes traitées en quelques minutes, SMS après les appels manqués, rendez-vous pris et rappelés."
+          },
+          "workflows": {
+            "name": "Automatisation des processus",
+            "desc": "Accueil, validations, transmissions et relances qui tournent seuls, avec une personne là où le jugement compte."
+          },
+          "documents": {
+            "name": "Collecte de documents",
+            "desc": "Des listes de pièces et des rappels qui relancent les clients jusqu'à ce que chaque dossier soit complet."
+          },
+          "clientcomms": {
+            "name": "Communication client",
+            "desc": "Des points d'avancement envoyés à chaque étape, pour que les clients n'aient plus à appeler."
+          }
+        }
+      },
+      "systems": {
+        "title": "Systèmes et données",
+        "desc": "Faire travailler vos outils ensemble, et fiabiliser vos chiffres.",
+        "items": {
+          "crm": {
+            "name": "Configuration et optimisation du CRM",
+            "desc": "Pipelines, champs et automatisations configurés selon la façon dont votre équipe vend et sert ses clients."
+          },
+          "integration": {
+            "name": "Intégration de systèmes",
+            "desc": "CRM, comptabilité, e-mail et outils de gestion reliés, pour ne saisir chaque donnée qu'une fois."
+          },
+          "reporting": {
+            "name": "Rapports et tableaux de bord",
+            "desc": "Une vue dirigeant des chiffres qui comptent, mise à jour automatiquement."
+          },
+          "data": {
+            "name": "Ingénierie des données",
+            "desc": "Des flux qui collectent, nettoient et stockent vos données de façon fiable à mesure que vous grandissez."
+          }
+        }
+      },
+      "ai": {
+        "title": "Adoption de l'IA",
+        "desc": "Mettre l'IA au service de toute votre équipe, en sécurité.",
+        "items": {
+          "managed": {
+            "name": "IA gérée pour les équipes",
+            "desc": "Claude ou ChatGPT installé dans votre propre espace, relié à vos documents, avec garde-fous et suivi d'utilisation."
+          },
+          "assistants": {
+            "name": "Assistants IA sur mesure",
+            "desc": "Des assistants qui répondent à partir de vos propres informations et passent la main à une personne en cas de doute."
+          },
+          "askdata": {
+            "name": "Interroger vos données",
+            "desc": "Des questions en langage simple, avec des réponses tirées de vos systèmes en direct et la source affichée."
+          },
+          "training": {
+            "name": "Formation et adoption",
+            "desc": "Formation par métier et guides écrits, pour que les nouveaux outils soient vraiment utilisés."
+          }
+        }
+      },
+      "software": {
+        "title": "Développement logiciel et produit",
+        "desc": "Construire ce qui ne s'achète pas.",
+        "items": {
+          "custom": {
+            "name": "Logiciel sur mesure",
+            "desc": "Outils internes et plateformes construits autour de vos processus. Le code vous appartient."
+          },
+          "features": {
+            "name": "Fonctionnalités IA",
+            "desc": "De nouvelles capacités ajoutées à votre produit existant, sans reconstruire ce qui marche."
+          },
+          "saas": {
+            "name": "Développement de produits SaaS",
+            "desc": "De la première version au lancement : conçu, construit et livré avec vous."
+          },
+          "modernization": {
+            "name": "Modernisation et migration",
+            "desc": "Des systèmes anciens migrés vers des technologies actuelles pendant que l'activité continue."
+          }
+        }
+      },
+      "support": {
+        "title": "Support et amélioration continue",
+        "desc": "Que tout continue de fonctionner, et de s'améliorer.",
+        "items": {
+          "maintenance": {
+            "name": "Maintenance",
+            "desc": "Surveillance, corrections quand un de vos outils change, et support avec un délai de réponse défini."
+          },
+          "improvement": {
+            "name": "Amélioration continue",
+            "desc": "Tout ce qu'inclut la Maintenance, plus une nouvelle amélioration chaque mois et une revue trimestrielle des opportunités."
+          },
+          "handover": {
+            "name": "Remise et documentation",
+            "desc": "Accès, guides et formation remis, pour que rien ne dépende de nous."
+          }
         }
       }
     }

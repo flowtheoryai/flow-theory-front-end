@@ -31,7 +31,7 @@ export const OrganizationSchema = () => {
     name: SITE_NAME,
     url: SITE_URL,
     logo: LOGO_URL,
-    description: "Flow Theory AI sets up the systems that make sure no lead, request or file slips through, for small and mid-sized businesses, and runs AI audits and implementation for larger companies.",
+    description: "Flow Theory AI is an AI and automation consultancy offering strategy and AI audits, workflow automation, CRM and system integration, Managed AI, custom software and ongoing support.",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "sales",

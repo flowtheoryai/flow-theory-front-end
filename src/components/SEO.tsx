@@ -19,7 +19,7 @@ interface SEOProps {
 }
 
 const SITE_NAME = "Flow Theory AI";
-const DEFAULT_TITLE = "Flow Theory AI | Built to Make AI Your Operating Advantage";
+const DEFAULT_TITLE = "Flow Theory AI | AI and Automation Consultancy";
 const DEFAULT_DESCRIPTION = "We help ambitious companies figure out where AI creates real leverage, then build and embed the systems that make it operational. Strategy, engineering, and adoption, end to end."
 const DEFAULT_OG_IMAGE = "https://www.flowtheoryai.com/og-image.jpg";
 const SITE_URL = "https://www.flowtheoryai.com";

@@ -19,13 +19,13 @@
   },
   "hero": {
     "featured": "Free 30 minute Strategy Call with a founder",
-    "title1": "No lead, request or file",
-    "title2": "slips through.",
-    "sideNote": "We set up the background systems that answer new inquiries in minutes, chase what's missing, and keep clients updated, using the tools you already have.",
-    "tagline": "Built in your own accounts. Fixed price. Kept working after launch.",
+    "title1": "Your company's",
+    "title2": "AI and operations team.",
+    "sideNote": "We find where your business loses time and money, build the systems that fix it, and keep them running inside the tools you already use. Automation, better systems or AI: whichever actually solves the problem.",
+    "tagline": "Strategy, systems and software, delivered as one team.",
     "cta": "Book a free Strategy Call",
-    "explore": "For larger teams →",
-    "footerLeft": "Capture / Follow up / Keep clients updated",
+    "explore": "View all services →",
+    "footerLeft": "Strategy / Automation / Systems / Software / Support",
     "scroll": "Scroll ↓",
     "panel": {
       "status": "Status: Operating",
@@ -502,7 +502,7 @@
     "toastErrorDesc": "Failed to send message. Please try again."
   },
   "footer": {
-    "tagline": "Systems that make sure no lead, request or file slips through. Built in your accounts, kept working after launch.",
+    "tagline": "An AI and automation consultancy. We find what is slowing your business down, build the fix in your own accounts, and keep it working.",
     "navigate": "Navigate",
     "connect": "Connect",
     "copyright": "© 2026 Flow Theory AI",
@@ -725,7 +725,7 @@
   },
   "ctaBanner": {
     "eyebrow": "/ Next step",
-    "titleA": "Find what's slipping through.",
+    "titleA": "Find out what to fix first.",
     "titleB": "In 30 minutes.",
     "lead": "A free call with one of our founders. You'll leave with a short written summary of what we found and what we'd fix first, whether or not you work with us.",
     "meshLabel": "Topology / Founding team",
@@ -733,12 +733,12 @@
   },
   "slips": {
     "eyebrow": "Where it slips through",
-    "titleA": "What slips through",
-    "titleB": "in your business.",
-    "intro": "Different industries, same problem: something comes in, and nobody gets to it in time. Here's where we usually find it.",
-    "slipsLabel": "What slips through",
+    "titleA": "Where businesses",
+    "titleB": "lose time and revenue.",
+    "intro": "Different industries, the same pattern: work comes in, and nobody gets to it in time. These are the problems we fix most often.",
+    "slipsLabel": "The problem",
     "fixLabel": "What we set up",
-    "closing": "Don't see your industry? If work comes in and has to be followed up, we can probably help.",
+    "closing": "Don't see your industry? If work comes in and has to be followed up, we can help.",
     "items": {
       "realEstate": {
         "title": "Real estate",
@@ -908,7 +908,7 @@
       "title": "Leads that go cold. Past clients who move on.",
       "lead1": "Most buyers and sellers go with the agent who answers first, and most past clients never hear from their agent again after closing. Both are business you already paid to win.",
       "lead2": "We set up the follow-up that runs in the background, inside the CRM and phone you already use, so your agents spend their time on the clients who are ready.",
-      "gridTitle": "Where real estate business slips through.",
+      "gridTitle": "Where real estate teams lose business.",
       "items": {
         "speed": {
           "title": "New leads waiting for a reply",
@@ -939,7 +939,7 @@
       "title": "Inquiries that wait. Clients who call for updates.",
       "lead1": "People who need a lawyer often contact several firms and hire the first one that responds. Once they hire you, the most common complaint is not knowing what is happening with their case.",
       "lead2": "We set up intake and client updates that run in the background, connected to the tools your firm already uses, so your staff spend their time on legal work.",
-      "gridTitle": "Where law firm business slips through.",
+      "gridTitle": "Where law firms lose business.",
       "items": {
         "intake": {
           "title": "After-hours inquiries",
@@ -960,6 +960,157 @@
           "title": "Consult no-shows",
           "problem": "Booked consultations that never happen, and empty slots that could have gone to someone else.",
           "fix": "Reminders before each consult, with a one-tap way to confirm or reschedule."
+        }
+      }
+    }
+  },
+  "catalog": {
+    "titleA": "Services across strategy,",
+    "titleB": "systems and software.",
+    "intro": "From a single fixed-scope build to an ongoing partnership. Every engagement is led by a founder, built in your own accounts, and kept working after launch.",
+    "learnMore": "Learn more",
+    "modelsTitle": "Ways to work with us",
+    "models": {
+      "project": {
+        "name": "Fixed-scope project",
+        "desc": "One defined build at a fixed price agreed in writing, delivered in your accounts and handed over with training."
+      },
+      "audit": {
+        "name": "Audit-led transformation",
+        "desc": "For larger teams: an AI Audit first, then the fixes delivered in order of impact, each designed with the people who will use it."
+      },
+      "partnership": {
+        "name": "Ongoing partnership",
+        "desc": "A monthly plan that keeps everything we built working and adds the next improvement, with regular reviews."
+      }
+    },
+    "cats": {
+      "strategy": {
+        "title": "Strategy & Advisory",
+        "desc": "Know where to invest before anything is built.",
+        "items": {
+          "audit": {
+            "name": "AI Audit",
+            "desc": "Separate interviews with leadership and staff, a cost on each problem, and a ranked plan of fixes."
+          },
+          "roadmap": {
+            "name": "Roadmap & ROI modeling",
+            "desc": "The fixes worth funding, in order, each with an expected return and an owner."
+          },
+          "governance": {
+            "name": "AI governance & policy",
+            "desc": "Usage rules, data guardrails and review processes your team and IT can stand behind."
+          },
+          "leadership": {
+            "name": "Ongoing AI leadership",
+            "desc": "A standing partner who finds, prioritizes and delivers the next improvement every month."
+          }
+        }
+      },
+      "automation": {
+        "title": "Automation & Operations",
+        "desc": "Take repetitive work off your team.",
+        "items": {
+          "frontdesk": {
+            "name": "Lead response & front desk",
+            "desc": "Inquiries answered in minutes, missed calls texted back, appointments booked and reminded."
+          },
+          "workflows": {
+            "name": "Workflow automation",
+            "desc": "Intake, approvals, handoffs and follow-ups that run on their own, with people where judgment matters."
+          },
+          "documents": {
+            "name": "Document & intake collection",
+            "desc": "Checklists and reminders that follow up with clients until every file is complete."
+          },
+          "clientcomms": {
+            "name": "Client communication",
+            "desc": "Status updates sent at each step, so clients stop calling to ask."
+          }
+        }
+      },
+      "systems": {
+        "title": "Systems & Data",
+        "desc": "Make your tools work together, and your numbers reliable.",
+        "items": {
+          "crm": {
+            "name": "CRM setup & optimization",
+            "desc": "Pipelines, fields and automations configured around how your team sells and serves."
+          },
+          "integration": {
+            "name": "System integration",
+            "desc": "CRM, accounting, email and operations tools connected, so data is entered once."
+          },
+          "reporting": {
+            "name": "Reporting & dashboards",
+            "desc": "An owner's view of the numbers that matter, updated automatically."
+          },
+          "data": {
+            "name": "Data engineering",
+            "desc": "Pipelines that collect, clean and store your data reliably as you grow."
+          }
+        }
+      },
+      "ai": {
+        "title": "AI Enablement",
+        "desc": "Put AI to work across your team, safely.",
+        "items": {
+          "managed": {
+            "name": "Managed AI for teams",
+            "desc": "Claude or ChatGPT set up in your own workspace, connected to your documents, with guardrails and usage logs."
+          },
+          "assistants": {
+            "name": "Custom AI assistants",
+            "desc": "Assistants that answer from your own information and hand off to a person when they are unsure."
+          },
+          "askdata": {
+            "name": "Ask-your-data tools",
+            "desc": "Plain-English questions answered from your live systems, with the source shown."
+          },
+          "training": {
+            "name": "Training & adoption",
+            "desc": "Role-based training and written guides, so new tools actually get used."
+          }
+        }
+      },
+      "software": {
+        "title": "Software & Product Development",
+        "desc": "Build what you can't buy.",
+        "items": {
+          "custom": {
+            "name": "Custom software",
+            "desc": "Internal tools and platforms built around your process. You own the code."
+          },
+          "features": {
+            "name": "AI product features",
+            "desc": "New capabilities added to your existing product without rebuilding what works."
+          },
+          "saas": {
+            "name": "SaaS product development",
+            "desc": "From first version to launch: designed, built and shipped with you."
+          },
+          "modernization": {
+            "name": "Modernization & migration",
+            "desc": "Older systems moved onto current technology while the business keeps running."
+          }
+        }
+      },
+      "support": {
+        "title": "Support & Continuous Improvement",
+        "desc": "Keep everything working, and keep it improving.",
+        "items": {
+          "maintenance": {
+            "name": "Maintenance",
+            "desc": "Monitoring, fixes when one of your tools changes, and support with a defined response time."
+          },
+          "improvement": {
+            "name": "Continuous Improvement",
+            "desc": "Everything in Maintenance, plus a new improvement every month and a quarterly opportunity review."
+          },
+          "handover": {
+            "name": "Handover & documentation",
+            "desc": "Logins, guides and training handed over, so nothing depends on us."
+          }
         }
       }
     }
