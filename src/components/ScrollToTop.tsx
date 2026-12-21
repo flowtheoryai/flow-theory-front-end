@@ -1,8 +1,9 @@
 import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { Location, useLocation } from "react-router-dom";
 
-const ScrollToTop = () => {
-  const { pathname, hash } = useLocation();
+const ScrollToTop = ({ location }: { location?: Location }) => {
+  const current = useLocation();
+  const { pathname, hash } = location ?? current;
 
   useEffect(() => {
     const scrollToTarget = () => {

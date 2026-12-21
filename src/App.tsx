@@ -17,6 +17,7 @@ import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./components/ScrollToTop";
+import PageTransition from "./components/PageTransition";
 
 const queryClient = new QueryClient();
 
@@ -28,9 +29,12 @@ const App = () => (
           <Toaster />
           <Sonner />
           <BrowserRouter>
-            <ScrollToTop />
 
-            <Routes>
+            <PageTransition>
+              {(location) => (
+            <>
+            <ScrollToTop location={location} />
+            <Routes location={location}>
               <Route path="/" element={<Index />} />
               <Route path="/services" element={<ServicesPage />} />
               <Route path="/services/ai-transformation" element={<AITransformationPage />} />
@@ -43,6 +47,9 @@ const App = () => (
               <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
+            </>
+              )}
+            </PageTransition>
           </BrowserRouter>
         </TooltipProvider>
       </ThemeProvider>

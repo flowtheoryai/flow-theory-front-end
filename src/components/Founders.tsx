@@ -1,13 +1,16 @@
 import photoHakim from "@/assets/hakim.png";
 import photoYassine from "@/assets/yassine.jpg";
 import photoYunus from "@/assets/yunus.jpg";
+import meshHakim from "@/assets/mesh-hakim.png";
+import meshYassine from "@/assets/mesh-yassine.png";
+import meshYunus from "@/assets/mesh-yunus.png";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { useTranslation } from "react-i18next";
 
 const founders = [
-  { key: "hakim", name: "Hakim Cisse", photo: photoHakim, id: "MSH_01" },
-  { key: "yassine", name: "Yassine Issoufou", photo: photoYassine, id: "MSH_02" },
-  { key: "yunus", name: "Yunus Kounkourou", photo: photoYunus, id: "MSH_03" },
+  { key: "hakim", name: "Hakim Cisse", photo: photoHakim, mesh: meshHakim, id: "MSH_01" },
+  { key: "yassine", name: "Yassine Issoufou", photo: photoYassine, mesh: meshYassine, id: "MSH_02" },
+  { key: "yunus", name: "Yunus Kounkourou", photo: photoYunus, mesh: meshYunus, id: "MSH_03" },
 ] as const;
 
 const FounderRow = ({
@@ -51,8 +54,18 @@ const FounderRow = ({
           <img
             src={founder.photo}
             alt={`${founder.name}`}
-            className="absolute inset-0 w-full h-full object-cover"
+            className="absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ease-out opacity-100 group-hover:opacity-0"
           />
+
+          <img
+            src={founder.mesh}
+            alt={`${founder.name}, 3D wireframe mesh portrait`}
+            className="absolute inset-0 w-full h-full object-contain opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out"
+          />
+
+          <span className="absolute -bottom-6 left-0 text-mono text-muted-foreground">
+            {founder.id} / TOPOLOGY
+          </span>
         </div>
       </div>
 
