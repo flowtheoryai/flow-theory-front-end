@@ -19,8 +19,8 @@ const AIAgentsPage = () => {
   return (
     <SiteLayout>
       <SEO
-        title="CRM Integration & AI Agents"
-        description="We connect your CRM and workspace tools to your stack and deploy autonomous AI agents that update records, draft status updates, and move work forward inside the tools your team already uses."
+        title="CRM Setup, Workflow Automation and Managed AI"
+        description="Work stuck waiting on people copying, chasing and updating? We set up your CRM, connect your tools and automate the repeat steps, with a person in the loop when a decision is needed."
         canonicalUrl="https://www.flowtheoryai.com/services/ai-agents"
       />
 

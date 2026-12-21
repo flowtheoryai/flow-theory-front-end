@@ -19,8 +19,8 @@ const AIEngineeringPage = () => {
   return (
     <SiteLayout>
       <SEO
-        title="AI Engineering Services"
-        description="We build production-grade AI products, integrations, data pipelines, and custom SaaS you fully own."
+        title="Custom Software and AI Development"
+        description="When the software you need doesn't exist, we build it: products, AI features, integrations and data pipelines you fully own."
         canonicalUrl="https://www.flowtheoryai.com/services/ai-engineering"
       />
 

@@ -123,11 +123,11 @@
     }
   },
   "aiProduct": {
-    "eyebrow": "AI Product & Feature Development",
-    "titleA": "From zero, or",
-    "titleB": "adding AI to what you have.",
-    "intro": "Whether you're starting from a blank page or making an existing product smarter, we build it. Early-stage startups validating their first AI product, growing companies adding AI features, and established businesses launching standalone AI products. No idea is too early, no scope is too large.",
-    "intro2": "One accountable partner across the entire journey: concept, feasibility, design, development, testing, and launch. No stitching together agencies, freelancers, and internal teams.",
+    "eyebrow": "Product and feature development",
+    "titleA": "Have a product idea,",
+    "titleB": "or a product that has fallen behind?",
+    "intro": "Most product ideas stall because there's no team to build them, and most existing products fall behind because adding new features means risking what already works. We build new products from a blank page, and add features, including AI ones, to products you already run.",
+    "intro2": "One accountable team from idea to launch: scoping, design, development, testing and release. No juggling agencies, freelancers and internal teams.",
     "stages": {
       "concept": {
         "title": "Concept & Strategy",
@@ -135,7 +135,7 @@
       },
       "design": {
         "title": "Design & Development",
-        "description": "We build it. Full AI products, standalone features, integrations, interfaces, and infrastructure, handled by a team that specializes in AI, not a generalist agency learning on your budget."
+        "description": "We build it: full products, standalone features, integrations, interfaces and infrastructure, by a team that has built these before, not an agency learning on your budget."
       },
       "integration": {
         "title": "AI Feature Integration",
@@ -545,167 +545,167 @@
       "explore": "Explore"
     },
     "transformation": {
-      "eyebrow": "Service 01 / Transformation",
-      "title": "AI Transformation",
-      "lead1": "Intelligence is getting cheap. What stays expensive is knowing where to point it inside your business.",
-      "lead2": "We sit inside your operation, decide what AI should actually touch, and run the change across your product, your processes, and your people.",
+      "eyebrow": "Service 01 / Find the leaks",
+      "title": "Find where time and money leak",
+      "lead1": "Most owners can feel the business losing hours and leads. Few can say exactly where, or what it costs.",
+      "lead2": "We find it, put a number on it, and fix it in order of impact: across your processes, your software and your people.",
       "strategy": {
-        "label": "Phase 01 / Strategy",
-        "title": "Strategy",
-        "p1": "No half-year discovery. No deck nobody reopens.",
-        "p2": "Short exploratory milestones that surface the use cases worth funding, put a number on the return, and lay out the order we build them in.",
-        "p3": "You leave with a ranked roadmap and the technical case behind each bet. Run the next phase with your team, or have us stay and build it."
+        "label": "Step 01 / Diagnose",
+        "title": "Diagnose",
+        "p1": "No months of discovery. No slide deck nobody opens again.",
+        "p2": "We interview leadership and staff separately, trace how work actually moves, and put a cost on each delay, handoff and manual step.",
+        "p3": "You leave with a ranked list of fixes and the case behind each one. Build them with your own team, or have us build them."
       },
       "execution": {
-        "label": "Phase 02 / Execution",
-        "title": "Execution",
+        "label": "Step 02 / Fix",
+        "title": "Fix",
         "pillars": {
           "product": {
             "index": "01",
-            "name": "Product Transformation",
-            "tagline": "Ship marvelous software, fast.",
-            "body": "Small senior-led builds with AI in the loop, which means real production software lands in weeks at a fraction of what a traditional build costs you."
+            "name": "Software that doesn't exist yet",
+            "tagline": "Build what the market doesn't sell.",
+            "body": "When no tool fits how you work, a small senior team builds it, and you own the code."
           },
           "process": {
             "index": "02",
-            "name": "Process Transformation",
+            "name": "Work done by hand",
             "tagline": "Find the leaks. Close them.",
-            "body": "We trace how work actually moves, put a cost on every handoff and delay, and automate the parts nobody should be doing by hand. The savings are measured, not promised."
+            "body": "We automate the follow-ups, copying and chasing nobody should be doing by hand, and measure the time saved against numbers taken before we started."
           },
           "people": {
             "index": "03",
-            "name": "People Transformation",
+            "name": "Tools nobody uses",
             "tagline": "Adoption is the deliverable.",
-            "body": "Software nobody uses is worse than no software. We train your team on their own workflows until AI is the default way they work, not a tool they were handed."
+            "body": "Software nobody uses is worse than none. We design with the people who do the work and train them on their own workflows until the new way is the normal way."
           }
         },
-        "linkA": "Only need the build side?",
-        "linkB": "See AI Engineering.",
+        "linkA": "Only need something built?",
+        "linkB": "See custom software.",
         "linkC": ""
       },
       "why": {
         "label": "Why bring us in",
-        "title": "Going AI-native is hard, and putting it off is expensive.",
-        "p1": "Nobody internally owns it, so it stalls at pilot stage.",
-        "p2": "We bring the subject-matter expertise and delivery track record most internal teams haven't built yet.",
-        "p3": "People resist what they were not brought into, and adoption quietly dies.",
-        "p4": "Most firms sell you a strategy and disappear before anything ships."
+        "title": "Why these projects usually stall.",
+        "p1": "Nobody inside owns it, so it never gets past a trial.",
+        "p2": "Your team is busy running the business, not designing new systems.",
+        "p3": "People resist what they weren't asked about, and the new tool quietly dies.",
+        "p4": "Most firms sell a strategy and leave before anything is built."
       },
       "capabilities": {
         "label": "What we do",
-        "title": "We act as your Chief AI Officer.",
+        "title": "Your outside AI lead, from diagnosis to results.",
         "items": {
           "audit": {
             "title": "AI Audit",
-            "desc": "We map how work actually moves, where time and money leak, and which of it AI can realistically take on."
+            "desc": "Where time and money leak, what each problem costs, and which of it can realistically be fixed."
           },
           "roadmap": {
-            "title": "Roadmap",
-            "desc": "A sequenced plan of the bets worth funding, each with an expected return, an owner, and a build order."
+            "title": "Ranked plan",
+            "desc": "The fixes worth paying for, each with an expected return, an owner and an order to build them in."
           },
           "codesign": {
             "title": "Co-Design Sessions",
-            "desc": "Working sessions with the people who do the job, so the solution is shaped with them instead of dropped on them."
+            "desc": "Working sessions with the people who do the job, so each fix is shaped with them instead of dropped on them."
           },
           "build": {
             "title": "Build",
-            "desc": "We build and deploy the systems, either ourselves or alongside your team, until they run in production."
+            "desc": "We build and launch each fix, ourselves or alongside your team, inside the tools you already use."
           },
           "train": {
-            "title": "Educate & Train",
-            "desc": "Hands-on training on your own workflows so AI becomes the default way your team works."
+            "title": "Training",
+            "desc": "Hands-on training by role, on your own workflows, so your team actually uses what we build."
           },
           "governance": {
-            "title": "Governance",
-            "desc": "Guardrails, ownership, and review cadence so what we launch stays safe, measured, and improving."
+            "title": "AI policy and guardrails",
+            "desc": "Clear rules, owners and reviews, so what we launch stays safe, measured and improving."
           }
         }
       }
     },
     "engineering": {
-      "eyebrow": "Service 02 / Engineering",
-      "title": "AI Engineering",
-      "lead1": "A plan you cannot ship is just an opinion. This is where things get built.",
-      "lead2": "Products, features, integrations, pipelines, and full platforms, designed and deployed by us, owned outright by you.",
+      "eyebrow": "Service 02 / Build",
+      "title": "When the software you need doesn't exist",
+      "lead1": "Off-the-shelf tools force you to work their way. Spreadsheets hold the gaps together until they break.",
+      "lead2": "We design and build the products, features, integrations and data pipelines you need. You own all of it.",
       "capabilities": {
-        "label": "Capabilities",
-        "title": "What we build.",
+        "label": "Problems we solve",
+        "title": "What we build, and why.",
         "items": {
           "products": {
-            "title": "AI Products",
-            "desc": "New products taken from a rough idea to something live, with the model layer designed in from the first sketch."
+            "title": "A product idea with no team to build it",
+            "desc": "We take it from a rough idea to something live, with the AI parts designed in from the start."
           },
           "features": {
-            "title": "AI Features",
-            "desc": "Intelligence dropped into the software you already run, without tearing up what works underneath."
+            "title": "Software that can't do what customers now expect",
+            "desc": "We add new features, including AI ones, to the software you already run, without rebuilding what works."
           },
           "integrations": {
-            "title": "Integrations",
-            "desc": "CRM, ERP, and comms wired into one shared context layer, so every system reads from the same truth."
+            "title": "Systems that don't talk to each other",
+            "desc": "We connect your CRM, ERP and messaging so every system works from the same information."
           },
           "saas": {
-            "title": "Custom SaaS",
-            "desc": "Platforms built around your market, your margins, and how you plan to grow. The code is yours."
+            "title": "Tools that don't fit your business",
+            "desc": "Custom platforms built around your market and how you plan to grow. The code is yours."
           },
           "refactors": {
-            "title": "Code Refactors & Migration",
-            "desc": "Old codebases untangled and moved onto current stacks while the roadmap keeps moving."
+            "title": "Old code nobody wants to touch",
+            "desc": "We untangle it and move it onto current technology while your roadmap keeps moving."
           },
           "data": {
-            "title": "Data Engineering",
-            "desc": "Pipelines you can trust: ingestion, transformation, and storage that hold up when the volume grows."
+            "title": "Numbers nobody trusts",
+            "desc": "Data pipelines that collect, clean and store your data reliably as volume grows."
           },
           "nl2sql": {
-            "title": "Natural Language to SQL",
-            "desc": "Ask your database a question in plain English and get an answer you can act on, no analyst queue."
+            "title": "Waiting on someone to pull a report",
+            "desc": "Ask your database a question in plain English and get an answer you can act on."
           },
           "andmore": {
-            "title": "And more",
-            "desc": "If it runs on data, software, or intelligence, we can architect it. Tell us what you are up against."
+            "title": "Something else",
+            "desc": "If it runs on data or software, we can probably build it. Tell us what you're up against."
           }
         }
       }
     },
     "agents": {
-      "eyebrow": "Service 03 / Agents",
-      "title": "CRM Integration & AI Agents",
-      "lead1": "Most teams live inside CRMs and project tools, but the real work happens across Slack, email, spreadsheets, and other systems. We build agents that bridge that gap.",
-      "lead2": "From workspace architecture to autonomous task agents, we make your CRM the command center for AI-driven operations, without forcing your team to learn another tool.",
+      "eyebrow": "Service 03 / Unstick the work",
+      "title": "Work stuck between people and tools",
+      "lead1": "Your team lives in a CRM or project tool, but the work is spread across email, texts, spreadsheets and other systems. Someone has to move it all by hand.",
+      "lead2": "We set up your CRM and workspace properly, connect your tools, and automate the repeat steps, so work moves on its own and a person steps in only when a decision is needed.",
       "capabilities": {
-        "label": "Capabilities",
-        "title": "Operate inside the tools your team already uses.",
+        "label": "Problems we solve",
+        "title": "Fixed inside the tools your team already uses.",
         "items": {
           "clickup": {
-            "title": "CRM & Workspace Architecture",
-            "desc": "Spaces, lists, statuses, and automations designed around how your team actually works, whether in ClickUp, a CRM, or both."
+            "title": "A CRM nobody keeps up to date",
+            "desc": "Pipelines, fields, statuses and automations set up around how your team actually works, in your CRM, your project tool or both."
           },
           "agents": {
-            "title": "Autonomous Task Agents",
-            "desc": "AI agents that create, assign, update, and close tasks based on real activity in your other tools."
+            "title": "Tasks created and closed by hand",
+            "desc": "Tasks are created, assigned, updated and closed automatically based on what happens in your other tools."
           },
           "workflows": {
-            "title": "Workflow Automation",
-            "desc": "Handoffs, approvals, and recurring processes running inside your workspace tools with the right human checks."
+            "title": "Handoffs that get dropped",
+            "desc": "Approvals, handoffs and recurring processes run on their own, with a person checking where it matters."
           },
           "integrations": {
-            "title": "Cross-Tool Orchestration",
-            "desc": "Connect your workspace and CRM to email, Slack, databases, and custom systems so context stays in one place."
+            "title": "Context scattered across tools",
+            "desc": "Your CRM connected to email, messaging and your other systems, so everything about a client is in one place."
           },
           "reports": {
-            "title": "Status Intelligence",
-            "desc": "Automated status updates, risk flags, and summaries written from live project data."
+            "title": "Chasing people for status updates",
+            "desc": "Status updates, risk flags and summaries written automatically from live project data."
           },
           "governance": {
-            "title": "Guardrails & Handoffs",
-            "desc": "Confidence thresholds, audit trails, and clear human escalation so agents never overstep."
+            "title": "Worry about automation going wrong",
+            "desc": "Clear limits, a record of every action, and a hand-off to a person whenever the system isn't sure."
           },
           "data": {
-            "title": "Live Data Access",
-            "desc": "Agents read from connected systems and update your workspace or CRM without manual exports or stale spreadsheets."
+            "title": "Exports and stale spreadsheets",
+            "desc": "Your systems update each other directly, with no manual exports in between."
           },
           "andmore": {
-            "title": "Custom Agent Behavior",
-            "desc": "Specialized agents tuned to your SOPs, approval chains, and operating rhythm."
+            "title": "Your team uses AI with no rules",
+            "desc": "Managed AI: Claude or ChatGPT set up for your whole team, connected to your documents, with guardrails, usage logs and training."
           }
         }
       }

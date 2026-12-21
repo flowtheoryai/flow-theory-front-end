@@ -123,11 +123,11 @@
     }
   },
   "aiProduct": {
-    "eyebrow": "Développement de produits et fonctionnalités IA",
-    "titleA": "Partir de zéro, ou",
-    "titleB": "ajouter de l'IA à l'existant.",
-    "intro": "Que vous partiez d'une page blanche ou que vous rendiez un produit existant plus intelligent, nous le construisons. Startups en phase de validation, entreprises en croissance ajoutant des fonctionnalités IA, ou sociétés établies lançant des produits IA autonomes : aucune idée n'est trop précoce, aucune envergure n'est trop grande.",
-    "intro2": "Un seul partenaire responsable sur tout le parcours : concept, faisabilité, design, développement, tests et lancement. Fini l'assemblage entre agences, freelances et équipes internes.",
+    "eyebrow": "Développement de produits et de fonctionnalités",
+    "titleA": "Une idée de produit,",
+    "titleB": "ou un produit qui a pris du retard ?",
+    "intro": "La plupart des idées de produit s'arrêtent faute d'équipe pour les réaliser, et la plupart des produits existants prennent du retard parce qu'ajouter des fonctionnalités risque de casser ce qui marche. Nous construisons de nouveaux produits à partir de zéro, et ajoutons des fonctionnalités, y compris de l'IA, aux produits que vous avez déjà.",
+    "intro2": "Une seule équipe responsable de l'idée au lancement : cadrage, conception, développement, tests et mise en ligne. Fini de jongler entre agences, freelances et équipes internes.",
     "stages": {
       "concept": {
         "title": "Concept & Stratégie",
@@ -135,7 +135,7 @@
       },
       "design": {
         "title": "Design & Développement",
-        "description": "Nous construisons. Produits IA complets, fonctionnalités autonomes, intégrations, interfaces et infrastructure, pris en charge par une équipe spécialisée en IA, pas par une agence généraliste qui apprend à vos frais."
+        "description": "Nous le construisons : produits complets, fonctionnalités, intégrations, interfaces et infrastructure, par une équipe qui l'a déjà fait, pas une agence qui apprend sur votre budget."
       },
       "integration": {
         "title": "Intégration de fonctionnalités IA",
@@ -545,167 +545,167 @@
       "explore": "Explorer"
     },
     "transformation": {
-      "eyebrow": "Service 01 / Transformation",
-      "title": "Transformation IA",
-      "lead1": "L'intelligence devient bon marche. Ce qui reste cher, c'est de savoir ou la diriger dans votre entreprise.",
-      "lead2": "Nous nous installons dans vos operations, decidons ce que l'IA doit reellement toucher, et pilotons le changement sur votre produit, vos processus et vos equipes.",
+      "eyebrow": "Service 01 / Trouver les fuites",
+      "title": "Trouver où partent le temps et l'argent",
+      "lead1": "La plupart des dirigeants sentent que leur entreprise perd des heures et des clients. Peu savent dire exactement où, ni combien cela coûte.",
+      "lead2": "Nous le trouvons, nous le chiffrons, et nous le réglons par ordre d'impact : dans vos processus, vos logiciels et vos équipes.",
       "strategy": {
-        "label": "Phase 01 / Strategie",
-        "title": "Strategie",
-        "p1": "Pas de six mois de decouverte. Pas de deck que personne ne rouvre.",
-        "p2": "Des jalons exploratoires courts qui font ressortir les cas d'usage qui meritent d'etre finances, chiffrent le retour et fixent l'ordre de construction.",
-        "p3": "Vous repartez avec un rapport d'adoption en langage clair et une annexe technique. Executez-le vous-meme, ou confiez-le nous."
+        "label": "Étape 01 / Diagnostic",
+        "title": "Diagnostic",
+        "p1": "Pas des mois d'exploration. Pas de présentation que personne ne rouvre.",
+        "p2": "Nous interrogeons la direction et les équipes séparément, nous suivons le vrai parcours du travail, et nous chiffrons chaque retard, transmission et tâche manuelle.",
+        "p3": "Vous repartez avec une liste de solutions classée et les arguments derrière chacune. Réalisez-les avec votre équipe, ou confiez-les-nous."
       },
       "execution": {
-        "label": "Phase 02 / Execution",
-        "title": "Execution",
+        "label": "Étape 02 / Correction",
+        "title": "Correction",
         "pillars": {
           "product": {
             "index": "01",
-            "name": "Transformation Produit",
-            "tagline": "Livrez un logiciel remarquable, vite.",
-            "body": "Des equipes reduites et seniors, avec l'IA dans la boucle : du vrai logiciel en production en quelques semaines, pour une fraction du cout d'un build traditionnel."
+            "name": "Le logiciel qui n'existe pas encore",
+            "tagline": "Construire ce que le marché ne vend pas.",
+            "body": "Quand aucun outil ne correspond à votre façon de travailler, une petite équipe expérimentée le construit, et le code vous appartient."
           },
           "process": {
             "index": "02",
-            "name": "Transformation des Processus",
-            "tagline": "Trouver les fuites. Les colmater.",
-            "body": "Nous suivons le travail reel, chiffrons chaque transfert et chaque attente, puis automatisons ce que personne ne devrait faire a la main. Les gains sont mesures, pas promis."
+            "name": "Le travail fait à la main",
+            "tagline": "Trouver les fuites. Les fermer.",
+            "body": "Nous automatisons les relances, les copier-coller et les suivis que personne ne devrait faire à la main, et nous mesurons le temps gagné par rapport à des chiffres relevés avant de commencer."
           },
           "people": {
             "index": "03",
-            "name": "Transformation Humaine",
+            "name": "Les outils que personne n'utilise",
             "tagline": "L'adoption est le livrable.",
-            "body": "Un logiciel que personne n'utilise est pire que pas de logiciel. Nous formons vos equipes sur leurs propres flux jusqu'a ce que l'IA devienne leur reflexe."
+            "body": "Un logiciel que personne n'utilise est pire que rien. Nous concevons avec ceux qui font le travail et les formons sur leurs propres processus jusqu'à ce que la nouvelle méthode devienne la norme."
           }
         },
-        "linkA": "Vous ne cherchez que la partie build ?",
-        "linkB": "Voir Ingenierie IA.",
+        "linkA": "Besoin seulement d'une réalisation ?",
+        "linkB": "Voir le logiciel sur mesure.",
         "linkC": ""
       },
       "why": {
-        "label": "Pourquoi nous",
-        "title": "Devenir AI-native est difficile, et repousser coute cher.",
-        "p1": "Personne en interne n'en est proprietaire, alors tout cale au stade du pilote.",
-        "p2": "Nous apportons l'expertise metier et l'experience de livraison que la plupart des equipes internes n'ont pas encore construites.",
-        "p3": "Les gens rejettent ce qu'on ne leur a pas explique, et l'adoption s'eteint.",
-        "p4": "La plupart des cabinets vendent une strategie et disparaissent avant la livraison."
+        "label": "Pourquoi faire appel à nous",
+        "title": "Pourquoi ces projets s'enlisent souvent.",
+        "p1": "Personne en interne n'en est responsable, donc rien ne dépasse le stade de l'essai.",
+        "p2": "Votre équipe fait tourner l'entreprise, elle n'a pas le temps de concevoir de nouveaux systèmes.",
+        "p3": "Les gens résistent à ce sur quoi on ne les a pas consultés, et le nouvel outil meurt en silence.",
+        "p4": "La plupart des cabinets vendent une stratégie et partent avant que quoi que ce soit soit construit."
       },
       "capabilities": {
         "label": "Ce que nous faisons",
-        "title": "Nous agissons comme votre Chief AI Officer.",
+        "title": "Votre responsable IA externe, du diagnostic aux résultats.",
         "items": {
           "audit": {
             "title": "Audit IA",
-            "desc": "Nous cartographions le flux réel du travail, les pertes de temps et d'argent, et ce que l'IA peut réellement prendre en charge."
+            "desc": "Où partent le temps et l'argent, ce que coûte chaque problème, et ce qui peut réellement être réglé."
           },
           "roadmap": {
-            "title": "Feuille de route",
-            "desc": "Un plan séquencé des initiatives à financer, chacune avec un retour attendu, un responsable et un ordre de construction."
+            "title": "Plan classé",
+            "desc": "Les solutions qui valent l'investissement, chacune avec un retour attendu, un responsable et un ordre de réalisation."
           },
           "codesign": {
             "title": "Sessions de co-conception",
-            "desc": "Des sessions de travail avec les personnes sur le terrain, pour concevoir avec elles plutôt que leur imposer un outil."
+            "desc": "Des séances de travail avec ceux qui font le métier, pour que chaque solution soit construite avec eux et non imposée."
           },
           "build": {
-            "title": "Construction",
-            "desc": "Nous construisons et déployons les systèmes, seuls ou avec vos équipes, jusqu'à leur mise en production."
+            "title": "Réalisation",
+            "desc": "Nous construisons et lançons chaque solution, seuls ou avec votre équipe, dans les outils que vous utilisez déjà."
           },
           "train": {
             "title": "Formation",
-            "desc": "Une formation pratique sur vos propres flux de travail pour que l'IA devienne le réflexe de vos équipes."
+            "desc": "Une formation pratique par métier, sur vos propres processus, pour que votre équipe utilise vraiment ce que nous construisons."
           },
           "governance": {
-            "title": "Gouvernance",
-            "desc": "Garde-fous, responsabilités et revues régulières pour que ce qui est lancé reste sûr, mesuré et en amélioration."
+            "title": "Politique IA et garde-fous",
+            "desc": "Des règles, des responsables et des revues clairs, pour que ce que nous lançons reste sûr, mesuré et en amélioration."
           }
         }
       }
     },
     "engineering": {
-      "eyebrow": "Service 02 / Ingenierie",
-      "title": "Ingenierie IA",
-      "lead1": "Un plan qu'on ne peut pas livrer n'est qu'une opinion. Ici, on construit.",
-      "lead2": "Produits, fonctionnalites, integrations, pipelines et plateformes completes, concus et deployes par nous, possedes entierement par vous.",
+      "eyebrow": "Service 02 / Réalisation",
+      "title": "Quand le logiciel dont vous avez besoin n'existe pas",
+      "lead1": "Les outils standards vous imposent leur façon de travailler. Les tableurs comblent les manques jusqu'au jour où ils lâchent.",
+      "lead2": "Nous concevons et construisons les produits, fonctionnalités, intégrations et flux de données dont vous avez besoin. Tout vous appartient.",
       "capabilities": {
-        "label": "Capacites",
-        "title": "Ce que nous construisons.",
+        "label": "Les problèmes que nous réglons",
+        "title": "Ce que nous construisons, et pourquoi.",
         "items": {
           "products": {
-            "title": "Produits IA",
-            "desc": "Des produits menes d'une idee brute a la mise en ligne, avec la couche modele pensee des le premier croquis."
+            "title": "Une idée de produit sans équipe pour la réaliser",
+            "desc": "Nous la menons de l'idée brute à un produit en ligne, avec les parties IA prévues dès le départ."
           },
           "features": {
-            "title": "Fonctionnalites IA",
-            "desc": "De l'intelligence ajoutee au logiciel que vous utilisez deja, sans casser ce qui fonctionne dessous."
+            "title": "Un logiciel qui ne répond plus aux attentes des clients",
+            "desc": "Nous ajoutons de nouvelles fonctionnalités, y compris de l'IA, au logiciel que vous utilisez déjà, sans reconstruire ce qui marche."
           },
           "integrations": {
-            "title": "Integrations",
-            "desc": "CRM, ERP et outils de communication relies a une meme couche de contexte, pour une seule verite partagee."
+            "title": "Des systèmes qui ne communiquent pas",
+            "desc": "Nous relions votre CRM, votre ERP et votre messagerie pour que chaque système travaille avec les mêmes informations."
           },
           "saas": {
-            "title": "SaaS Sur Mesure",
-            "desc": "Des plateformes pensees pour votre marche, vos marges et votre croissance. Le code vous appartient."
+            "title": "Des outils qui ne collent pas à votre activité",
+            "desc": "Des plateformes sur mesure, pensées pour votre marché et votre croissance. Le code vous appartient."
           },
           "refactors": {
-            "title": "Refonte & Migration de Code",
-            "desc": "Des bases de code anciennes demelees et migrees vers des stacks actuelles sans arreter la roadmap."
+            "title": "Un vieux code que personne ne veut toucher",
+            "desc": "Nous le démêlons et le migrons vers des technologies actuelles pendant que votre feuille de route continue d'avancer."
           },
           "data": {
-            "title": "Data Engineering",
-            "desc": "Des pipelines fiables : ingestion, transformation et stockage qui tiennent quand le volume augmente."
+            "title": "Des chiffres auxquels personne ne se fie",
+            "desc": "Des flux de données qui collectent, nettoient et stockent vos données de façon fiable, même quand le volume augmente."
           },
           "nl2sql": {
-            "title": "Langage Naturel vers SQL",
-            "desc": "Posez une question a votre base en francais courant et obtenez une reponse exploitable, sans file d'attente analyste."
+            "title": "Attendre qu'on vous sorte un rapport",
+            "desc": "Posez une question à votre base de données en langage simple et obtenez une réponse exploitable."
           },
           "andmore": {
-            "title": "Et plus encore",
-            "desc": "Si ca tourne sur de la donnee, du logiciel ou de l'intelligence, nous savons l'architecturer. Dites-nous votre probleme."
+            "title": "Autre chose",
+            "desc": "Si cela repose sur des données ou du logiciel, nous pouvons probablement le construire. Dites-nous ce qui vous bloque."
           }
         }
       }
     },
     "agents": {
-      "eyebrow": "Service 03 / Agents",
-      "title": "Intégration CRM & Agents IA",
-      "lead1": "La plupart des équipes vivent dans des CRMs et outils de projet, mais le vrai travail se passe sur Slack, dans les e-mails, les tableurs et d'autres systèmes. Nous construisons des agents qui comblent ce fossé.",
-      "lead2": "De l'architecture de l'espace aux agents de tâches autonomes, nous faisons de votre CRM le centre de commande des opérations pilotées par l'IA, sans forcer votre équipe à apprendre un nouvel outil.",
+      "eyebrow": "Service 03 / Débloquer le travail",
+      "title": "Le travail bloqué entre les personnes et les outils",
+      "lead1": "Votre équipe vit dans un CRM ou un outil de gestion de projet, mais le travail est éparpillé entre e-mails, SMS, tableurs et autres systèmes. Quelqu'un doit tout déplacer à la main.",
+      "lead2": "Nous configurons correctement votre CRM et votre espace de travail, relions vos outils et automatisons les tâches répétitives, pour que le travail avance seul et qu'une personne n'intervienne que lorsqu'une décision est nécessaire.",
       "capabilities": {
-        "label": "Capacités",
-        "title": "Opérez dans les outils que votre équipe utilise déjà.",
+        "label": "Les problèmes que nous réglons",
+        "title": "Réglés dans les outils que votre équipe utilise déjà.",
         "items": {
           "clickup": {
-            "title": "Architecture CRM & Espace de travail",
-            "desc": "Espaces, listes, statuts et automatisations conçus autour de la façon dont votre équipe travaille réellement, que ce soit dans ClickUp, un CRM, ou les deux."
+            "title": "Un CRM que personne ne tient à jour",
+            "desc": "Pipelines, champs, statuts et automatisations configurés selon la vraie façon de travailler de votre équipe, dans votre CRM, votre outil de projet ou les deux."
           },
           "agents": {
-            "title": "Agents de tâches autonomes",
-            "desc": "Des agents IA qui créent, assignent, mettent à jour et cloturent des tâches à partir de l'activité réelle dans vos autres outils."
+            "title": "Des tâches créées et clôturées à la main",
+            "desc": "Les tâches sont créées, attribuées, mises à jour et clôturées automatiquement selon ce qui se passe dans vos autres outils."
           },
           "workflows": {
-            "title": "Automatisation des workflows",
-            "desc": "Passations, approbations et processus récurrents qui tournent dans vos outils d'espace de travail avec les bons contrôles humains."
+            "title": "Des transmissions qui se perdent",
+            "desc": "Validations, transmissions et processus récurrents tournent seuls, avec une vérification humaine là où c'est important."
           },
           "integrations": {
-            "title": "Orchestration multi-outils",
-            "desc": "Connectez votre espace de travail et votre CRM à l'e-mail, Slack, aux bases de données et aux systèmes personnalisés pour garder le contexte au même endroit."
+            "title": "Des informations dispersées entre les outils",
+            "desc": "Votre CRM relié à vos e-mails, votre messagerie et vos autres systèmes, pour que tout ce qui concerne un client soit au même endroit."
           },
           "reports": {
-            "title": "Intelligence de statut",
-            "desc": "Comptes-rendus d'état, signaux de risque et résumés générés automatiquement à partir des données de projet en direct."
+            "title": "Relancer tout le monde pour avoir un point",
+            "desc": "Points d'avancement, alertes et résumés rédigés automatiquement à partir des données de projet en direct."
           },
           "governance": {
-            "title": "Garde-fous et passations",
-            "desc": "Seuils de confiance, pistes d'audit et remontées humaines claires pour que les agents ne dépassent jamais leur mandat."
+            "title": "La crainte qu'une automatisation dérape",
+            "desc": "Des limites claires, une trace de chaque action, et un passage de relais à une personne dès que le système a un doute."
           },
           "data": {
-            "title": "Accès aux données en direct",
-            "desc": "Les agents lisent dans les systèmes connectés et mettent à jour votre espace de travail ou votre CRM sans exports manuels ni tableurs obsolètes."
+            "title": "Exports et tableurs périmés",
+            "desc": "Vos systèmes se mettent à jour directement entre eux, sans export manuel."
           },
           "andmore": {
-            "title": "Comportements d'agent sur mesure",
-            "desc": "Des agents spécialisés calibrés sur vos procédures, vos chaînes d'approbation et votre rythme opérationnel."
+            "title": "Votre équipe utilise l'IA sans règles",
+            "desc": "IA gérée : Claude ou ChatGPT installé pour toute votre équipe, relié à vos documents, avec garde-fous, suivi d'utilisation et formation."
           }
         }
       }

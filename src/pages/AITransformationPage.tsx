@@ -36,8 +36,8 @@ const AITransformationPage = () => {
   return (
     <SiteLayout>
       <SEO
-        title="AI Transformation Services"
-        description="Strategy, process, and people transformation. Flow Theory AI architects your AI roadmap, quantifies ROI, and executes it end to end."
+        title="AI Audit: Find Where Time and Money Leak"
+        description="We find where your business loses time, leads and money, put a cost on each problem, and fix it in order of impact."
         canonicalUrl="https://www.flowtheoryai.com/services/ai-transformation"
       />
 
