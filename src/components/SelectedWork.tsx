@@ -27,11 +27,6 @@ export const ArvyxFeature = ({ full = false }: { full?: boolean }) => {
           <a href={ARVYX_URL} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2 text-mono text-xs text-primary">
             {t("work.visit")} <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
-          {!full && (
-            <Link to="/work" className="group inline-flex items-center gap-2 text-mono text-xs text-primary">
-              {t("work.seeAll")} <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
-            </Link>
-          )}
         </div>
       </div>
       <div className="lg:col-span-7 space-y-3" style={staggerStyle(1, isVisible, { distance: 30 })}>
