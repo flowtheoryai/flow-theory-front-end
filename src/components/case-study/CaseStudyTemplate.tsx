@@ -108,6 +108,8 @@ export interface CaseStudyData {
   solutionsTitle: string;
   solutionsIntro: string;
   solutions: CaseSolution[];
+  /* Optional extra section after the solutions, such as product screenshots. */
+  showcase?: ReactNode;
   resultsTitle: string;
   resultsIntro: string;
   results: { big: string; d: string }[];
@@ -263,6 +265,8 @@ export const CaseStudyTemplate = ({ data }: { data: CaseStudyData }) => {
           </div>
         </div>
       </section>
+
+      {data.showcase}
 
       {/* Results */}
       <section className="py-20 sm:py-28 relative section-6 overflow-hidden">

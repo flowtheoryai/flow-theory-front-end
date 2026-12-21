@@ -10,7 +10,7 @@ import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 const studies = [
   { to: "/case-studies/elite-auto-plus", name: "Elite Auto Plus", sector: "Car rental, Niger", logo: eliteAutoLogo, logoClass: "rounded-full bg-white p-1", result: "+23% fleet utilization in 90 days", desc: "Four AI agents watching the fleet, revenue, payments and daily operations." },
   { to: "/case-studies/apt-locator", name: "APT Locator", sector: "Apartment locating, United States", logo: aptLocatorLogo, logoClass: "", result: "Up to $120K a year and ~55 hours a week saved", desc: "Automated lead qualification, apartment matching and invoicing." },
-  { to: "/case-studies/empower-estates-network", name: "Empower Estates Network", sector: "Real estate wholesaling", logo: eenLogo, logoClass: "rounded-sm", result: "Near-zero duplicate calls, 3 to 5x faster outreach", desc: "Custom systems around the CRM for deduplication, buyer matching and hot lead alerts." },
+  { to: "/case-studies/empower-estates-network", name: "Empower Estates Network", sector: "Real estate wholesaling", logo: eenLogo, logoClass: "rounded-sm", result: "ARVYX, plus a CRM that prices every deal on its own", desc: "A property analysis platform we built, connected to GoHighLevel, with automated buyer matching, deduplication and lead alerts." },
 ];
 
 const CaseStudiesIndex = () => {

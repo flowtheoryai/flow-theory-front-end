@@ -29,6 +29,7 @@ export const Header = ({ onContactClick }: HeaderProps) => {
       mega: true,
     },
     { label: t("nav.about"), href: "/about", isRoute: true },
+    { label: t("nav.caseStudies"), href: "/case-studies", isRoute: true },
     { label: t("nav.blog"), href: "/blog", isRoute: true },
     { label: t("nav.contact"), href: "/contact", isRoute: true },
   ];
