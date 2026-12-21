@@ -26,6 +26,23 @@ const CornerTicks = () => (
   </>
 );
 
+/* MiClub's own logo (from its CRM record); the white "Club" lettering follows the theme's text colour. */
+const MiClubLogo = ({ className }: { className?: string }) => (
+  <svg viewBox="0 0 233.4 187.5" className={className} role="img" aria-label="MiClub">
+    <path fill="#519BD4" d="M34.7,186.4h-9.6v-18.6c0-7.4-1.4-12-6.8-12c-4.8,0-8.2,3.9-8.2,11.8v18.8H0.5v-38.3h9.6v4.4 c3.2-3.5,7.4-5.4,12-5.4s8.8,2.2,11.2,6.9c3.5-4.5,7.1-6.9,12.9-6.9c4.3,0,8.1,1.7,10.2,4.5c2.5,3.2,2.8,7.4,2.8,12.4v22.5h-9.6 v-21.2c0-6.3-2.2-9.4-6.6-9.4c-4.8,0-8.3,3.8-8.3,11.6L34.7,186.4L34.7,186.4z" />
+    <path fill="#519BD4" d="M78.4,138.6c0,3.4-2.7,6.1-6.1,6.1s-6.1-3.1-6.1-6.6c0-3.3,2.8-5.9,6.1-5.9S78.4,135.2,78.4,138.6z M67.5,148.1h9.6v38.3h-9.6V148.1z" />
+    <path fill="currentColor" d="M122.9,179.4c-4.1,5.3-9.9,8-17.4,8c-13.1,0-21.5-8.9-21.5-20.1s8.9-20.3,21.7-20.3c7.5,0,13.9,3.1,17.7,8.7 l-8,4.4c-2.7-2.9-5.4-4.3-9.6-4.3c-7.4,0-12.1,5-12.1,11.6s4.6,11.1,11.6,11.1c4.3,0,7.7-1.4,10-4.4L122.9,179.4L122.9,179.4z" />
+    <path fill="currentColor" d="M131.1,133.3h9.6v53.1h-9.6V133.3z" />
+    <path fill="currentColor" d="M149.6,148.1h9.6v20c0,6.9,2.2,10.5,7.2,10.5s7.2-3.5,7.2-10v-20.4h9.6v17.7c0,7.1-0.4,12.3-4.5,16.8 c-3,3.4-7,4.8-12.4,4.8c-9.2,0-14.9-4.7-16.5-13.6c-0.5-3.1-0.4-4.9-0.4-8.1L149.6,148.1L149.6,148.1z" />
+    <path fill="currentColor" d="M202.5,186.4h-9.6v-53.1h9.6v19c3.5-3.5,7.4-5.2,12.1-5.2c9.9,0,18.1,8.2,18.1,20.2s-8.6,20.1-18.3,20.1 c-4.8,0-8.4-1.7-11.8-5.1V186.4z M202.1,167.2c0,6.9,4.6,11.5,10.5,11.5s10.4-4.8,10.4-11.4s-4-11.3-10.4-11.3 S202.1,160.4,202.1,167.2L202.1,167.2z" />
+    <rect x="62.3" y="2.2" width="50.4" height="50.4" fill="none" stroke="#519BD4" strokeWidth={4.5} />
+    <rect x="122.3" y="2.2" width="50.4" height="50.4" fill="#519BD4" stroke="#519BD4" strokeWidth={4.5} />
+    <rect x="62.3" y="62.3" width="50.4" height="50.4" fill="none" stroke="#519BD4" strokeWidth={4.5} />
+    <rect x="2.2" y="62.3" width="50.4" height="50.4" fill="none" stroke="#519BD4" strokeWidth={4.5} />
+    <rect x="180.8" y="62.3" width="50.4" height="50.4" fill="none" stroke="#519BD4" strokeWidth={4.5} />
+  </svg>
+);
+
 const usd = (n: number) => "$" + n.toLocaleString("en-US");
 
 /* Counts up from zero the first time it scrolls into view. */
@@ -280,6 +297,11 @@ const MiClubCaseStudyPage = () => {
         <div ref={heroRef} className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
             <div className="lg:col-span-6" style={staggerStyle(0, heroVisible)}>
+              <div className="flex items-center gap-5 mb-10">
+                <MiClubLogo className="h-16 sm:h-20 w-auto text-foreground" />
+                <span className="h-12 w-px bg-border" />
+                <span className="text-mono text-muted-foreground">Case study</span>
+              </div>
               <h1 className="text-hero-fit font-serif">
                 MiClub found an estimated <span className="text-gradient whitespace-nowrap pr-[0.12em]">$395,600</span> a year in upside
               </h1>
