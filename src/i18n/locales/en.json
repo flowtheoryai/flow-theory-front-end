@@ -365,9 +365,9 @@
   },
   "testimonials": {
     "eyebrow": "Client Testimonial",
-    "titleA": "Founders",
-    "titleB": "talk back.",
-    "intro": "Real results from real businesses. See how Flow Theory AI transformed operations for our partners.",
+    "titleA": "Hear it from",
+    "titleB": "a client.",
+    "intro": "A real estate network on what changed after we set up their CRM and the work around it.",
     "quote": "Flow Theory AI did a great job helping us integrate our CRM and improve our overall business efficiency. We would definitely recommend them to other tech-oriented businesses.",
     "quoteAuthor": "Empower Estates Network"
   },
@@ -798,11 +798,11 @@
     "items": {
       "hire": {
         "q": "Why not just hire someone?",
-        "a": "An extra admin costs a salary, training and management, and still goes home at 5pm. What we set up runs nights and weekends and frees the people you already have for the work that needs a person. Often it means a hire isn't needed yet."
+        "a": "One hire brings one skill set, and someone who knows both your operations and AI is hard to find and expensive to keep. With us you get a small AI team instead: someone who finds where time and money are lost, someone who builds the fix, and someone who keeps it running and improving, usually for less than one salary. What we build also works nights and weekends, so the people you already have can focus on the work that needs a person."
       },
       "freelancer": {
         "q": "Why not a freelancer?",
-        "a": "You can. The usual problem is that the work lives in the freelancer's own accounts, isn't documented, and stops being looked after when they move on. We build in your accounts, hand over the logins and a written guide, and stay on to keep it working."
+        "a": "A freelancer builds what you ask for. We start one step earlier and stay on after. Before anything is built, we find what is actually costing you time and money, which is not always what you would think to ask for. Then we design the fix with the people who will use it, build it in your own accounts, train your team, measure what changed, and keep it working as your tools change. You get the outcome, not just the build."
       },
       "own": {
         "q": "Do I own what you build?",

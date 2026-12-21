@@ -365,9 +365,9 @@
   },
   "testimonials": {
     "eyebrow": "Témoignage client",
-    "titleA": "Les fondateurs",
-    "titleB": "prennent la parole.",
-    "intro": "De vrais résultats venant de vraies entreprises. Découvrez comment Flow Theory AI a transformé les opérations de nos partenaires.",
+    "titleA": "La parole",
+    "titleB": "à un client.",
+    "intro": "Un réseau immobilier raconte ce qui a changé après la mise en place de son CRM et du travail qui l'entoure.",
     "quote": "Flow Theory AI a fait un excellent travail pour nous aider à intégrer notre CRM et améliorer l'efficacité globale de notre activité. Nous les recommandons sans hésiter à d'autres entreprises orientées tech.",
     "quoteAuthor": "Empower Estates Network"
   },
@@ -797,12 +797,12 @@
     "titleB": "claires.",
     "items": {
       "hire": {
-        "q": "Pourquoi ne pas simplement embaucher ?",
-        "a": "Un assistant de plus coûte un salaire, de la formation et de l'encadrement, et part à 17 h. Ce que nous mettons en place fonctionne le soir et le week-end, et libère vos équipes pour le travail qui demande une personne. Souvent, l'embauche peut attendre."
+        "q": "Pourquoi ne pas simplement embaucher quelqu'un ?",
+        "a": "Une embauche apporte une seule compétence, et une personne qui maîtrise à la fois vos opérations et l'IA est difficile à trouver et coûteuse à garder. Avec nous, vous avez plutôt une petite équipe IA : quelqu'un qui trouve où se perdent le temps et l'argent, quelqu'un qui construit la solution, et quelqu'un qui la fait tourner et l'améliore, généralement pour moins qu'un salaire. Ce que nous construisons fonctionne aussi la nuit et le week-end, pour que vos équipes se concentrent sur le travail qui demande une personne."
       },
       "freelancer": {
         "q": "Pourquoi pas un freelance ?",
-        "a": "C'est possible. Le problème habituel : le travail est dans les comptes du freelance, n'est pas documenté et n'est plus suivi quand il passe à autre chose. Nous construisons dans vos comptes, remettons les accès et un guide écrit, et restons pour le maintenir."
+        "a": "Un freelance construit ce que vous lui demandez. Nous commençons une étape plus tôt et restons après. Avant de construire quoi que ce soit, nous trouvons ce qui vous coûte réellement du temps et de l'argent, ce qui n'est pas toujours ce que vous auriez pensé demander. Ensuite, nous concevons la solution avec ceux qui l'utiliseront, la construisons dans vos propres comptes, formons votre équipe, mesurons ce qui a changé, et la maintenons quand vos outils évoluent. Vous obtenez un résultat, pas seulement une réalisation."
       },
       "own": {
         "q": "Ce que vous construisez m'appartient-il ?",
