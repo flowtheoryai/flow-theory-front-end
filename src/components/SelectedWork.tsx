@@ -1,10 +1,61 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useScrollReveal, staggerStyle } from "@/hooks/useScrollReveal";
 import { ARVYX_SHOTS, ARVYX_URL, CASE_STUDIES } from "@/lib/work";
 
-export const ArvyxFeature = ({ full = false }: { full?: boolean }) => {
+const SLIDES = ["report", "arv", "calc", "tracker", "market", "reports", "extension"] as const;
+
+const ArvyxCarousel = () => {
+  const { t } = useTranslation();
+  const [i, setI] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const n = SLIDES.length;
+  useEffect(() => {
+    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const id = window.setInterval(() => setI((v) => (v + 1) % n), 4500);
+    return () => window.clearInterval(id);
+  }, [paused, n]);
+  const go = (d: number) => setI((v) => (v + d + n) % n);
+  return (
+    <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+      <div className="relative aspect-[16/10] overflow-hidden border border-foreground/15 bg-[#0b0d10] shadow-[0_30px_60px_-30px_rgba(0,0,0,0.5)]">
+        {SLIDES.map((s, k) => (
+          <img
+            key={s}
+            src={ARVYX_SHOTS[s]}
+            alt={t(`work.arvyx.alt.${s}`)}
+            loading={k === 0 ? "eager" : "lazy"}
+            aria-hidden={k !== i}
+            className={`absolute inset-0 w-full h-full object-contain p-3 transition-opacity duration-700 ${k === i ? "opacity-100" : "opacity-0"}`}
+          />
+        ))}
+        <button onClick={() => go(-1)} aria-label="Previous screenshot" className="absolute left-3 top-1/2 -translate-y-1/2 p-2 bg-black/50 text-white hover:bg-black/70 transition-colors">
+          <ChevronLeft className="h-4 w-4" />
+        </button>
+        <button onClick={() => go(1)} aria-label="Next screenshot" className="absolute right-3 top-1/2 -translate-y-1/2 p-2 bg-black/50 text-white hover:bg-black/70 transition-colors">
+          <ChevronRight className="h-4 w-4" />
+        </button>
+      </div>
+      <div className="mt-4 flex items-start justify-between gap-6">
+        <p className="text-sm text-muted-foreground min-h-[2.5rem]" aria-live="polite">{t(`work.arvyx.alt.${SLIDES[i]}`)}</p>
+        <div className="flex gap-2 pt-1.5 shrink-0">
+          {SLIDES.map((s, k) => (
+            <button
+              key={s}
+              onClick={() => setI(k)}
+              aria-label={`Show screenshot ${k + 1}`}
+              className={`h-1.5 transition-all ${k === i ? "w-6 bg-primary" : "w-1.5 bg-foreground/25 hover:bg-foreground/50"}`}
+            />
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export const ArvyxFeature = () => {
   const { t } = useTranslation();
   const { ref, isVisible } = useScrollReveal({ threshold: 0.1 });
   const built = ["b1", "b2", "b3", "b4"];
@@ -29,13 +80,8 @@ export const ArvyxFeature = ({ full = false }: { full?: boolean }) => {
           </a>
         </div>
       </div>
-      <div className="lg:col-span-7 space-y-3" style={staggerStyle(1, isVisible, { distance: 30 })}>
-        <img src={ARVYX_SHOTS.report} alt={t("work.arvyx.alt.report")} className="w-full border border-foreground/15 shadow-[0_30px_60px_-30px_rgba(0,0,0,0.5)]" loading="lazy" />
-        <div className="grid grid-cols-3 gap-3">
-          {(["arv", "calc", "tracker"] as const).map((s) => (
-            <img key={s} src={ARVYX_SHOTS[s]} alt={t(`work.arvyx.alt.${s}`)} className="w-full aspect-[4/3] object-cover object-top border border-foreground/15" loading="lazy" />
-          ))}
-        </div>
+      <div className="lg:col-span-7" style={staggerStyle(1, isVisible, { distance: 30 })}>
+        <ArvyxCarousel />
       </div>
     </div>
   );
