@@ -39,6 +39,8 @@ export const Footer = ({ onContactClick }: FooterProps) => {
                 <Link to="/case-studies" className="text-sm text-muted-foreground hover:text-primary transition-colors">{t("nav.caseStudies")}</Link>
                 <Link to="/real-estate" className="text-sm text-muted-foreground hover:text-primary transition-colors">{t("industryPage.realEstate.crumb")}</Link>
                 <Link to="/law-firms" className="text-sm text-muted-foreground hover:text-primary transition-colors">{t("industryPage.law.crumb")}</Link>
+                <Link to="/demo" className="text-sm text-muted-foreground hover:text-primary transition-colors">{t("tryIt.demoCta")}</Link>
+                <Link to="/hours-calculator" className="text-sm text-muted-foreground hover:text-primary transition-colors">{t("tryIt.calcCta")}</Link>
                 <Link to="/blog" className="text-sm text-muted-foreground hover:text-primary transition-colors">{t("nav.blog")}</Link>
                 <Link to="/contact" className="text-sm text-muted-foreground hover:text-primary transition-colors">{t("nav.contact")}</Link>
               </nav>

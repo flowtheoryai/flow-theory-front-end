@@ -13,6 +13,8 @@ import AIAgentsPage from "./pages/AIAgentsPage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
 import LeadTestPage from "./pages/LeadTestPage";
+import DemoPage from "./pages/DemoPage";
+import HoursCalculatorPage from "./pages/HoursCalculatorPage";
 import IndustryPage from "./pages/IndustryPage";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
@@ -49,6 +51,8 @@ const App = () => (
               <Route path="/about" element={<AboutPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/free-test" element={<LeadTestPage />} />
+              <Route path="/demo" element={<DemoPage />} />
+              <Route path="/hours-calculator" element={<HoursCalculatorPage />} />
               <Route path="/real-estate" element={<IndustryPage industry="realEstate" />} />
               <Route path="/law-firms" element={<IndustryPage industry="law" />} />
               <Route path="/case-studies" element={<CaseStudiesIndex />} />

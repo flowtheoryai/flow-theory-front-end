@@ -1163,5 +1163,209 @@
         "desc": "Une couche opérationnelle pour une société de location de voitures en forte croissance au Niger : état de la flotte et relances de paiement au même endroit."
       }
     }
+  },
+  "tryIt": {
+    "demoTitle": "Regardez un système répondre à un client.",
+    "demoBody": "Écrivez une demande comme le ferait un client. Elle est lue, comparée aux disponibilités et traitée en quelques secondes.",
+    "demoCta": "Essayer la démo",
+    "calcTitle": "Combien vous coûte le travail répétitif ?",
+    "calcBody": "Réglez six curseurs. Vous obtenez les heures et les dollars par an, et par où commencer.",
+    "calcCta": "Ouvrir le calculateur"
+  },
+  "demo": {
+    "seoTitle": "Démo : un système qui répond aux demandes des clients",
+    "seoDesc": "Écrivez une demande de client : elle est lue, comparée aux disponibilités, évaluée et reçoit une réponse en quelques secondes. Sans inscription.",
+    "titleA": "Écrivez à une entreprise.",
+    "titleB": "Réponse en quelques secondes.",
+    "intro": "Mettez-vous à la place d'un client. Le système lit votre message, trouve ce qui convient, évalue l'urgence et rédige la réponse. En français, en anglais ou en arabe.",
+    "pick": "Choisissez une entreprise",
+    "write": "Votre message",
+    "placeholder": "Écrivez comme un vrai client",
+    "orTry": "Ou partez d'un exemple :",
+    "run": "Envoyer le message",
+    "running": "Lecture du message",
+    "note": "Les trois entreprises sont fictives. Votre message est lu par un modèle d'IA et n'est pas conservé : n'y mettez rien de confidentiel.",
+    "emptyTitle": "Ce que vous allez voir",
+    "emptySteps": [
+      "Ce que le système a compris de votre message",
+      "Ce qui convient parmi les disponibilités, et pourquoi",
+      "Comment la demande est évaluée et ce qui se passe ensuite",
+      "La réponse, prête à envoyer"
+    ],
+    "took": "Lu, comparé et traité en {{s}} secondes.",
+    "steps": {
+      "read": "Ce qu'il a compris",
+      "match": "Ce qui convient",
+      "qualify": "Évaluation de la demande",
+      "reply": "La réponse rédigée"
+    },
+    "notALead": "Ce message ne semble pas venir d'un client qui demande ce service. Il reste hors de la liste commerciale.",
+    "nothingRead": "Le message ne donne pas encore de détails : la réponse les demande.",
+    "noMatch": "Rien de disponible ne correspond à cette demande.",
+    "tooEarly": "Trop tôt pour le dire : il faut d'abord savoir ce que veut le client.",
+    "priceOk": "Chaque prix de la réponse a été vérifié avec le tarif de l'entreprise.",
+    "priceFixed": "Le premier brouillon citait un montant absent du tarif. Il a été remplacé par une réponse sûre.",
+    "after": "Un vrai système se connecte à votre messagerie, à votre formulaire, à votre téléphone ou à WhatsApp, utilise vos disponibilités et vos prix, et peut attendre votre accord avant tout envoi.",
+    "yes": "Oui",
+    "no": "Non",
+    "units": {
+      "month": "mois",
+      "day": "jour",
+      "visit": "visite"
+    },
+    "fields": {
+      "name": "Nom",
+      "date": "Quand",
+      "bedrooms": "Chambres",
+      "budget": "Budget",
+      "area": "Quartier",
+      "pets": "Animaux",
+      "parking": "Parking",
+      "people": "Personnes",
+      "days": "Jours",
+      "type": "Type",
+      "automatic": "Automatique",
+      "job": "Travaux",
+      "emergency": "Urgence",
+      "address": "Adresse"
+    },
+    "values": {
+      "compact": "Citadine",
+      "sedan": "Berline",
+      "suv": "SUV",
+      "van": "Minibus",
+      "plumbing": "Plomberie",
+      "hvac": "Chauffage et climatisation",
+      "electrical": "Électricité"
+    },
+    "why": {
+      "budget": "dans le budget",
+      "bedrooms": "bon nombre de chambres",
+      "area": "bon quartier",
+      "pets": "animaux acceptés",
+      "parking": "avec parking",
+      "people": "assez de places",
+      "type": "bon type",
+      "automatic": "automatique",
+      "job": "bon métier",
+      "today": "disponible aujourd'hui",
+      "slot": "prochain créneau libre"
+    },
+    "miss": {
+      "budget": "au-dessus du budget",
+      "bedrooms": "autre taille",
+      "area": "autre quartier",
+      "parking": "sans parking",
+      "type": "autre type",
+      "automatic": "manuelle"
+    },
+    "status": {
+      "hot": {
+        "label": "Prêt à réserver.",
+        "next": "Passe en tête de liste avec la réponse jointe."
+      },
+      "warm": {
+        "label": "Intéressé.",
+        "next": "Reçoit la réponse maintenant, puis une relance en cas de silence."
+      },
+      "urgent": {
+        "label": "Urgence.",
+        "next": "Un membre de l'équipe est prévenu tout de suite."
+      },
+      "needs_info": {
+        "label": "Détails manquants.",
+        "next": "La réponse demande ce qui manque."
+      },
+      "no_match": {
+        "label": "Rien ne convient pour l'instant.",
+        "next": "La réponse le dit et demande ce qui est négociable."
+      },
+      "not_a_lead": {
+        "label": "Pas un client.",
+        "next": "Classé. Personne n'y passe de temps."
+      }
+    },
+    "scenarios": {
+      "apartments": {
+        "name": "Location d'appartements",
+        "examples": [
+          "Bonjour, je m'appelle Dana. Je cherche un deux chambres à moins de 1700 $ vers Riverside à partir du 1er mars. J'ai un petit chien. Y a-t-il un parking ?",
+          "Avez-vous quelque chose de disponible ?"
+        ]
+      },
+      "cars": {
+        "name": "Location de voitures",
+        "examples": [
+          "Nous sommes 6 et il nous faut un 4x4 pour 5 jours à partir de lundi. Quel est le prix ?",
+          "Votre automatique la moins chère pour le week-end, s'il vous plaît"
+        ]
+      },
+      "homeservices": {
+        "name": "Dépannage à domicile",
+        "examples": [
+          "Mon chauffe-eau fuit partout au 12 Oak Street, envoyez quelqu'un tout de suite !",
+          "Bonjour, nous aidons les entreprises à être premières sur Google. Un audit SEO gratuit ?"
+        ]
+      }
+    },
+    "errors": {
+      "empty": "Écrivez d'abord un message, ou choisissez un exemple.",
+      "slow": "Beaucoup de messages d'un coup. Attendez une minute et réessayez.",
+      "full": "La démo a atteint sa limite du jour. Réessayez demain, ou réservez un appel et nous vous la montrerons en direct.",
+      "failed": "La démo n'a pas répondu. Réessayez dans un instant."
+    }
+  },
+  "calc": {
+    "seoTitle": "Calculateur : le coût du travail répétitif",
+    "seoDesc": "Six curseurs montrent combien d'heures et de dollars par an votre équipe consacre au travail répétitif, et par où commencer. Sans e-mail.",
+    "titleA": "Où votre équipe",
+    "titleB": "perd-elle des heures ?",
+    "intro": "Indiquez le temps que prend chaque type de travail répétitif. Vous verrez son coût annuel et par où commencer. Aucun e-mail demandé.",
+    "question": "Heures par semaine, pour toute l'équipe",
+    "questionHelp": "Une estimation suffit. Laissez à zéro ce qui ne vous concerne pas.",
+    "hoursValue": "{{n}} h",
+    "tasks": {
+      "followUp": {
+        "name": "Répondre aux prospects et les relancer",
+        "help": "Premières réponses, rappels, relance de ceux qui ne répondent plus",
+        "fix": "Un système peut répondre aux nouvelles demandes en quelques secondes, poser les questions manquantes et relancer jusqu'à un oui ou un non."
+      },
+      "dataEntry": {
+        "name": "Recopier des informations d'un outil à l'autre",
+        "help": "Mises à jour du CRM, tableurs, formulaires et e-mails ressaisis",
+        "fix": "Reliez les outils une fois : une fiche saisie à un endroit apparaît partout, sans doublon."
+      },
+      "scheduling": {
+        "name": "Fixer et déplacer des rendez-vous",
+        "help": "Trouver un créneau, confirmer, rappeler, déplacer",
+        "fix": "Laissez les clients réserver eux-mêmes les créneaux libres, avec rappels et changements automatiques."
+      },
+      "documents": {
+        "name": "Préparer des documents",
+        "help": "Devis, propositions, contrats, rapports pour les clients",
+        "fix": "Générez le premier brouillon à partir de vos données : l'équipe n'a plus qu'à relire et envoyer."
+      },
+      "invoicing": {
+        "name": "Facturer et relancer les paiements",
+        "help": "Créer, envoyer, vérifier ce qui est payé, relancer",
+        "fix": "Créez et envoyez les factures dès que le travail est fini, et relancez les retards à dates fixes."
+      },
+      "reporting": {
+        "name": "Rassembler les chiffres",
+        "help": "Rapports hebdomadaires, points d'avancement, « où en est-on ? »",
+        "fix": "Faites collecter les chiffres dans vos outils et recevez-les chaque matin."
+      }
+    },
+    "rate": "Coût d'une heure, salaire et charges",
+    "share": "Part qu'un système pourrait reprendre",
+    "shareHelp": "C'est votre hypothèse, pas une promesse. Nous partons de la moitié, car une partie de ce travail demande toujours une personne.",
+    "empty": "Déplacez un curseur pour voir le total.",
+    "costLabel": "Le travail répétitif vous coûte, par an",
+    "costDetail": "{{week}} heures par semaine, {{year}} heures par an",
+    "back": "Si un système en reprenait {{share}} %, votre équipe récupérerait {{hours}} heures par semaine, soit {{cost}} par an.",
+    "startWith": "Commencez par : {{task}}",
+    "bookNote": "Votre résultat est ajouté aux notes de la réservation, où vous pouvez le modifier ou l'effacer. Nous ne recevons rien tant que vous n'avez pas réservé.",
+    "method": "Calcul : heures par semaine × {{weeks}} semaines travaillées × coût horaire. Le coût de construction d'un système n'est pas compris.",
+    "summary": "Calculateur d'heures : {{hours}} heures par semaine de travail répétitif, environ {{cost}} par an. Principal poste : {{task}}."
   }
 }

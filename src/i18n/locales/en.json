@@ -1163,5 +1163,209 @@
         "desc": "An operations layer for a fast-growing car rental company in Niger: fleet status and payment follow-ups in one place."
       }
     }
+  },
+  "tryIt": {
+    "demoTitle": "Watch a system answer a customer.",
+    "demoBody": "Write an inquiry the way your customers do. See it read, matched and answered in seconds.",
+    "demoCta": "Try the live demo",
+    "calcTitle": "What does repeated work cost you?",
+    "calcBody": "Move six sliders. Get the hours and dollars a year, and which one to fix first.",
+    "calcCta": "Open the calculator"
+  },
+  "demo": {
+    "seoTitle": "Live Demo: A System That Answers Customer Inquiries",
+    "seoDesc": "Write a customer inquiry and watch it get read, matched to what is available, qualified and answered in seconds. No sign-up.",
+    "titleA": "Write to a business.",
+    "titleB": "Get an answer in seconds.",
+    "intro": "Pretend to be a customer. The system reads your message, finds what fits, decides how urgent you are and drafts the reply. English, French or Arabic.",
+    "pick": "Choose a business",
+    "write": "Your message",
+    "placeholder": "Write like a real customer would",
+    "orTry": "Or start from one of these:",
+    "run": "Send the message",
+    "running": "Reading your message",
+    "note": "The three businesses are made up. Your message is sent to an AI model to be read and is not saved, so leave out private details.",
+    "emptyTitle": "What you will see",
+    "emptySteps": [
+      "What the system understood from your message",
+      "What the business has that fits, and why",
+      "How the lead is rated and what happens next",
+      "The reply, ready to send"
+    ],
+    "took": "Read, matched and answered in {{s}} seconds.",
+    "steps": {
+      "read": "What it understood",
+      "match": "What fits",
+      "qualify": "How the lead is rated",
+      "reply": "The reply it drafted"
+    },
+    "notALead": "This doesn't look like a customer asking for this service, so it stays out of the sales list.",
+    "nothingRead": "The message gives no details yet, so the reply asks for them.",
+    "noMatch": "Nothing available fits this request.",
+    "tooEarly": "Too early to say. It needs to know what the customer wants first.",
+    "priceOk": "Every price in the reply was checked against the business's price list.",
+    "priceFixed": "The first draft mentioned an amount that isn't on the price list, so it was replaced with a safe one.",
+    "after": "A real one connects to your inbox, website form, phone or WhatsApp, uses your own availability and prices, and can wait for your approval before anything is sent.",
+    "yes": "Yes",
+    "no": "No",
+    "units": {
+      "month": "month",
+      "day": "day",
+      "visit": "visit"
+    },
+    "fields": {
+      "name": "Name",
+      "date": "When",
+      "bedrooms": "Bedrooms",
+      "budget": "Budget",
+      "area": "Area",
+      "pets": "Pets",
+      "parking": "Parking",
+      "people": "People",
+      "days": "Days",
+      "type": "Type",
+      "automatic": "Automatic",
+      "job": "Job",
+      "emergency": "Emergency",
+      "address": "Address"
+    },
+    "values": {
+      "compact": "Compact",
+      "sedan": "Sedan",
+      "suv": "SUV",
+      "van": "Van",
+      "plumbing": "Plumbing",
+      "hvac": "Heating and cooling",
+      "electrical": "Electrical"
+    },
+    "why": {
+      "budget": "within budget",
+      "bedrooms": "right number of bedrooms",
+      "area": "right area",
+      "pets": "pets allowed",
+      "parking": "has parking",
+      "people": "enough seats",
+      "type": "right type",
+      "automatic": "automatic",
+      "job": "right trade",
+      "today": "available today",
+      "slot": "next free slot"
+    },
+    "miss": {
+      "budget": "over budget",
+      "bedrooms": "different size",
+      "area": "different area",
+      "parking": "no parking",
+      "type": "different type",
+      "automatic": "manual"
+    },
+    "status": {
+      "hot": {
+        "label": "Ready to book.",
+        "next": "Goes to the top of the list with the reply attached."
+      },
+      "warm": {
+        "label": "Interested.",
+        "next": "Gets the reply now and a follow-up if they go quiet."
+      },
+      "urgent": {
+        "label": "Emergency.",
+        "next": "Someone on the team is alerted straight away."
+      },
+      "needs_info": {
+        "label": "Needs more details.",
+        "next": "The reply asks for what is missing."
+      },
+      "no_match": {
+        "label": "Nothing fits yet.",
+        "next": "The reply says so and asks what is flexible."
+      },
+      "not_a_lead": {
+        "label": "Not a customer.",
+        "next": "Filed away. Nobody spends time on it."
+      }
+    },
+    "scenarios": {
+      "apartments": {
+        "name": "Apartment rentals",
+        "examples": [
+          "Hi, I'm Dana. I need a 2 bedroom under $1,700 near Riverside from March 1. I have a small dog. Is there parking?",
+          "Do you have anything available?"
+        ]
+      },
+      "cars": {
+        "name": "Car rental",
+        "examples": [
+          "We are 6 people and need a 4x4 for 5 days starting Monday. How much would it be?",
+          "Cheapest automatic you have for the weekend please"
+        ]
+      },
+      "homeservices": {
+        "name": "Home services",
+        "examples": [
+          "Water is pouring out of my water heater at 12 Oak Street, please send someone now!",
+          "Hello, we help businesses rank first on Google. Want a free SEO audit?"
+        ]
+      }
+    },
+    "errors": {
+      "empty": "Write a message first, or pick one of the examples.",
+      "slow": "That was a lot of messages at once. Wait a minute and try again.",
+      "full": "The demo has reached its limit for today. Try again tomorrow, or book a call and we'll show you live.",
+      "failed": "The demo didn't answer. Try again in a moment."
+    }
+  },
+  "calc": {
+    "seoTitle": "Calculator: What Repeated Work Costs Your Business",
+    "seoDesc": "Six sliders show how many hours and dollars a year your team spends on repeated work, and which part to fix first. No email needed.",
+    "titleA": "Where is your team",
+    "titleB": "losing hours?",
+    "intro": "Set how long each kind of repeated work takes. You'll see what it costs a year and where to start. No email needed.",
+    "question": "Hours a week, for the whole team",
+    "questionHelp": "Rough guesses are fine. Leave at zero what doesn't apply.",
+    "hoursValue": "{{n}} h",
+    "tasks": {
+      "followUp": {
+        "name": "Answering and following up with leads",
+        "help": "First replies, reminders, chasing people who went quiet",
+        "fix": "A system can answer new inquiries in seconds, ask the missing questions and follow up until there is a yes or a no."
+      },
+      "dataEntry": {
+        "name": "Copying information between tools",
+        "help": "CRM updates, spreadsheets, retyping forms and emails",
+        "fix": "Connect the tools once, so a record typed in one place appears everywhere, without duplicates."
+      },
+      "scheduling": {
+        "name": "Scheduling and rescheduling",
+        "help": "Finding times, confirming, reminding, moving appointments",
+        "fix": "Let customers book open slots themselves, with reminders and changes handled automatically."
+      },
+      "documents": {
+        "name": "Preparing documents",
+        "help": "Quotes, proposals, contracts, reports for clients",
+        "fix": "Generate the first draft from the data you already have, so your team only reviews and sends."
+      },
+      "invoicing": {
+        "name": "Invoices and chasing payments",
+        "help": "Creating, sending, checking what is paid, reminding",
+        "fix": "Create and send invoices when the work is done, and remind late payers on a fixed schedule."
+      },
+      "reporting": {
+        "name": "Pulling numbers together",
+        "help": "Weekly reports, status updates, answering 'where are we on this?'",
+        "fix": "Have the numbers collected from your tools and sent to you every morning."
+      }
+    },
+    "rate": "Cost of one hour, wages and overhead",
+    "share": "Share a system could take over",
+    "shareHelp": "This is your assumption, not a promise. We start at half because some of this work always needs a person.",
+    "empty": "Move a slider to see what it adds up to.",
+    "costLabel": "Repeated work costs you, each year",
+    "costDetail": "{{week}} hours a week, {{year}} hours a year",
+    "back": "If a system took over {{share}}% of it, your team would get back {{hours}} hours a week, worth {{cost}} a year.",
+    "startWith": "Start with: {{task}}",
+    "bookNote": "Your result is added to the booking notes, where you can edit or delete it. We don't receive anything until you book.",
+    "method": "How it's worked out: hours a week × {{weeks}} working weeks × cost per hour. It doesn't include the cost of building a system.",
+    "summary": "From the hours calculator: {{hours}} hours a week of repeated work, about {{cost}} a year. Biggest: {{task}}."
   }
 }
