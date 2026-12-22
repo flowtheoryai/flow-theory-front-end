@@ -23,7 +23,7 @@ export const FAQ = () => {
             <Accordion type="single" collapsible className="border-t border-foreground/15">
               {keys.map((k) => (
                 <AccordionItem key={k} value={k} className="border-b border-foreground/15">
-                  <AccordionTrigger className="text-left font-display text-lg sm:text-xl tracking-tight hover:no-underline py-6">
+                  <AccordionTrigger className="text-start font-display text-lg sm:text-xl tracking-tight hover:no-underline py-6">
                     {t(`faq.items.${k}.q`)}
                   </AccordionTrigger>
                   <AccordionContent className="text-muted-foreground text-base leading-relaxed pb-6">

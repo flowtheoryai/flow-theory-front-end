@@ -4,10 +4,45 @@ import { useTranslation } from "react-i18next";
 import { SiteLayout } from "@/components/SiteLayout";
 import { SEO } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
+import { Slider } from "@/components/ui/slider";
+import { SmoothNumber } from "@/components/SmoothNumber";
 import { STRATEGY_CALL_URL } from "@/lib/links";
 import { TASKS, Task, WORK_WEEKS, calcHours } from "@/lib/hoursCalc";
 
 const RATES = { min: 10, max: 150 };
+
+interface SliderRowProps {
+  id: string;
+  label: string;
+  help?: string;
+  value: number;
+  min?: number;
+  max: number;
+  step?: number;
+  dir: "ltr" | "rtl";
+  show: (v: number) => string;
+  onChange: (v: number) => void;
+}
+
+const SliderRow = ({ id, label, help, value, min = 0, max, step = 1, dir, show, onChange }: SliderRowProps) => (
+  <div className="py-5 border-t border-foreground/10">
+    <div className="flex items-baseline justify-between gap-4">
+      <span id={`${id}-label`} className="font-medium">{label}</span>
+      <span dir="auto" aria-hidden="true" className="tabular-nums whitespace-nowrap">{show(value)}</span>
+    </div>
+    {help && <p id={`${id}-help`} className="text-sm text-muted-foreground mt-1">{help}</p>}
+    <Slider
+      className="mt-2"
+      value={[value]}
+      min={min}
+      max={max}
+      step={step}
+      dir={dir}
+      onValueChange={([v]) => onChange(v)}
+      thumbProps={{ id, "aria-labelledby": `${id}-label`, "aria-describedby": help ? `${id}-help` : undefined, "aria-valuetext": show(value) }}
+    />
+  </div>
+);
 
 const HoursCalculatorPage = () => {
   const { t, i18n } = useTranslation();
@@ -22,7 +57,6 @@ const HoursCalculatorPage = () => {
     ? t("calc.summary", { hours: n(r.week), cost: money(r.yearCost), task: t(`calc.tasks.${r.top}.name`) })
     : "";
   const bookUrl = summary ? `${STRATEGY_CALL_URL}?notes=${encodeURIComponent(summary)}` : STRATEGY_CALL_URL;
-  const range = "w-full h-6 cursor-pointer accent-[hsl(var(--primary))]";
 
   return (
     <SiteLayout hideCTA>
@@ -41,41 +75,20 @@ const HoursCalculatorPage = () => {
               <p className="text-muted-foreground mt-2">{t("calc.questionHelp")}</p>
               <div className="mt-6">
                 {TASKS.map((k) => (
-                  <div key={k} className="py-5 border-t border-foreground/10">
-                    <div className="flex items-baseline justify-between gap-4">
-                      <label htmlFor={`calc-${k}`} className="font-medium">{t(`calc.tasks.${k}.name`)}</label>
-                      <output htmlFor={`calc-${k}`} className="tabular-nums whitespace-nowrap">{t("calc.hoursValue", { n: hours[k] })}</output>
-                    </div>
-                    <p id={`calc-${k}-help`} className="text-sm text-muted-foreground mt-1 mb-2">{t(`calc.tasks.${k}.help`)}</p>
-                    <input
-                      id={`calc-${k}`}
-                      type="range"
-                      min={0}
-                      max={60}
-                      step={1}
-                      value={hours[k]}
-                      aria-describedby={`calc-${k}-help`}
-                      aria-valuetext={t("calc.hoursValue", { n: hours[k] })}
-                      onChange={(e) => setHours((h) => ({ ...h, [k]: Number(e.target.value) }))}
-                      className={range}
-                    />
-                  </div>
+                  <SliderRow
+                    key={k}
+                    id={`calc-${k}`}
+                    label={t(`calc.tasks.${k}.name`)}
+                    help={t(`calc.tasks.${k}.help`)}
+                    value={hours[k]}
+                    max={60}
+                    dir={i18n.dir()}
+                    show={(v) => t("calc.hoursValue", { n: v })}
+                    onChange={(v) => setHours((h) => ({ ...h, [k]: v }))}
+                  />
                 ))}
-                <div className="py-5 border-t border-foreground/25">
-                  <div className="flex items-baseline justify-between gap-4 mb-2">
-                    <label htmlFor="calc-rate" className="font-medium">{t("calc.rate")}</label>
-                    <output htmlFor="calc-rate" dir="ltr" className="tabular-nums">{money(rate)}</output>
-                  </div>
-                  <input id="calc-rate" type="range" min={RATES.min} max={RATES.max} step={5} value={rate} aria-valuetext={money(rate)} onChange={(e) => setRate(Number(e.target.value))} className={range} />
-                </div>
-                <div className="py-5 border-t border-foreground/10">
-                  <div className="flex items-baseline justify-between gap-4">
-                    <label htmlFor="calc-share" className="font-medium">{t("calc.share")}</label>
-                    <output htmlFor="calc-share" dir="ltr" className="tabular-nums">{share}%</output>
-                  </div>
-                  <p id="calc-share-help" className="text-sm text-muted-foreground mt-1 mb-2">{t("calc.shareHelp")}</p>
-                  <input id="calc-share" type="range" min={10} max={90} step={5} value={share} aria-valuetext={`${share}%`} aria-describedby="calc-share-help" onChange={(e) => setShare(Number(e.target.value))} className={range} />
-                </div>
+                <SliderRow id="calc-rate" label={t("calc.rate")} value={rate} min={RATES.min} max={RATES.max} step={5} dir={i18n.dir()} show={money} onChange={setRate} />
+                <SliderRow id="calc-share" label={t("calc.share")} help={t("calc.shareHelp")} value={share} min={10} max={90} step={5} dir={i18n.dir()} show={(v) => `${v}%`} onChange={setShare} />
               </div>
             </div>
 
@@ -84,9 +97,9 @@ const HoursCalculatorPage = () => {
                 {!r.top ? (
                   <p className="text-lg text-foreground/75">{t("calc.empty")}</p>
                 ) : (
-                  <>
+                  <div className="animate-in fade-in-0 duration-300">
                     <p className="text-muted-foreground">{t("calc.costLabel")}</p>
-                    <p dir="ltr" className="font-serif text-5xl md:text-6xl mt-2 tabular-nums rtl:text-right">{money(r.yearCost)}</p>
+                    <p dir="ltr" className="font-serif text-5xl md:text-6xl mt-2 tabular-nums rtl:text-right"><SmoothNumber value={r.yearCost} format={money} /></p>
                     <p className="text-muted-foreground mt-3">{t("calc.costDetail", { week: n(r.week), year: n(r.yearHours) })}</p>
                     <div className="border-t border-foreground/15 mt-7 pt-7">
                       <p>{t("calc.back", { share, hours: n(r.backWeek), cost: money(r.backCost) })}</p>
@@ -101,7 +114,7 @@ const HoursCalculatorPage = () => {
                       </a>
                     </Button>
                     <p className="text-sm text-muted-foreground mt-4">{t("calc.bookNote")}</p>
-                  </>
+                  </div>
                 )}
               </div>
               <p className="text-sm text-muted-foreground mt-5">{t("calc.method", { weeks: WORK_WEEKS })}</p>

@@ -4,17 +4,18 @@ import { useTranslation } from "react-i18next";
 import { SiteLayout } from "@/components/SiteLayout";
 import { SEO } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { LEAD_TEST_API, STRATEGY_CALL_URL } from "@/lib/links";
 
 const INDUSTRIES = ["realEstate", "homeServices", "law", "propertyMgmt", "insurance", "accounting", "agencies", "other"] as const;
 
 const LeadTestPage = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [form, setForm] = useState({ name: "", email: "", company: "", website: "", industry: "", fax: "" });
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
 
-  const set = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
+  const set = (e: React.ChangeEvent<HTMLInputElement>) =>
     setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
 
   const submit = async (e: React.FormEvent) => {
@@ -107,12 +108,16 @@ const LeadTestPage = () => {
                     </div>
                     <div className="md:col-span-2">
                       <label htmlFor="lt-industry" className="text-mono text-foreground/50 block">{t("leadTest.labels.industry")}</label>
-                      <select id="lt-industry" name="industry" value={form.industry} onChange={set} className={`${input} appearance-none`}>
-                        <option value="">{t("leadTest.choose")}</option>
-                        {INDUSTRIES.map((k) => (
-                          <option key={k} value={k}>{t(`leadTest.industries.${k}`)}</option>
-                        ))}
-                      </select>
+                      <Select dir={i18n.dir()} value={form.industry} onValueChange={(industry) => setForm((f) => ({ ...f, industry }))}>
+                        <SelectTrigger id="lt-industry" className={`${input} h-auto data-[placeholder]:text-foreground/30 focus-visible:ring-0`}>
+                          <SelectValue placeholder={t("leadTest.choose")} />
+                        </SelectTrigger>
+                        <SelectContent>
+                          {INDUSTRIES.map((k) => (
+                            <SelectItem key={k} value={k}>{t(`leadTest.industries.${k}`)}</SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
                     </div>
                     {/* Honeypot, hidden from people */}
                     <input name="fax" value={form.fax} onChange={set} tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />

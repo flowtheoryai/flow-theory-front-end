@@ -505,3 +505,22 @@
 @media (prefers-reduced-motion: reduce) {
   .ft-transition { display: none; }
 }
+
+/* Slider: Radix sets the thumb and fill position inline, one step at a time. Gliding there removes the notched feel. */
+.ft-slider > span[style],
+.ft-slider > span > span[style] {
+  transition: left 0.18s cubic-bezier(0.22, 1, 0.36, 1), right 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Opening a dropdown hides the scrollbar, which made the fixed header jump sideways. Scrolling is still blocked by the menu itself. */
+html body[data-scroll-locked] {
+  overflow: visible !important;
+  margin-right: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ft-slider > span[style],
+  .ft-slider > span > span[style] {
+    transition: none;
+  }
+}
