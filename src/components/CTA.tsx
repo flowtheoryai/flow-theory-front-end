@@ -26,7 +26,7 @@ type ContactFormData = z.infer<typeof contactSchema>;
 export const CTA = () => {
   const { ref, isVisible } = useScrollReveal();
   const { toast } = useToast();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState<ContactFormData>({
     firstName: "",
@@ -155,10 +155,11 @@ export const CTA = () => {
               </div>
 
               <div className="md:col-span-1 mt-8">
-                <label className="text-mono text-foreground/50 block">
+                <label htmlFor="reason" className="text-mono text-foreground/50 block">
                   {t("cta.labels.reason")}
                 </label>
                 <Select
+                  dir={i18n.dir()}
                   value={formData.reason}
                   onValueChange={(value) => {
                     setFormData((prev) => ({ ...prev, reason: value as ContactFormData["reason"] }));
@@ -168,16 +169,16 @@ export const CTA = () => {
                   }}
                 >
                   <SelectTrigger
-                    className={`w-full bg-transparent border-0 border-b border-foreground/20 rounded-none px-0 py-4 h-auto text-lg md:text-xl text-foreground focus:ring-0 focus:ring-offset-0 focus:border-primary transition-colors ${!formData.reason ? "text-foreground/30" : ""} ${errors.reason ? "border-destructive" : ""}`}
+                    id="reason"
+                    className={`w-full bg-transparent border-0 border-b border-foreground/20 rounded-none px-0 py-4 h-auto text-lg md:text-xl text-foreground data-[placeholder]:text-foreground/30 focus-visible:ring-0 ${errors.reason ? "border-destructive" : ""}`}
                   >
                     <SelectValue placeholder={t("cta.placeholders.reason")} />
                   </SelectTrigger>
-                  <SelectContent className="bg-background border border-foreground/20 rounded-none">
+                  <SelectContent>
                     {REASON_KEYS.map((key) => (
                       <SelectItem
                         key={key}
                         value={key}
-                        className="text-lg text-foreground focus:bg-accent focus:text-accent-foreground cursor-pointer"
                       >
                         {t(`cta.reasons.${key}`)}
                       </SelectItem>

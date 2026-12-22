@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Menu, X, Sun, Moon } from "lucide-react";
 import { useState, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
+import { AnimatePresence, motion } from "framer-motion";
 import { useTheme } from "./ThemeProvider";
 import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -92,7 +93,7 @@ export const Header = ({ onContactClick }: HeaderProps) => {
                     {link.label}
                   </button>
                   {"mega" in link && link.mega && (
-                    <div className="fixed left-0 right-0 top-14 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                    <div className="fixed left-0 right-0 top-14 pt-2 opacity-0 invisible -translate-y-1.5 transition-[opacity,transform,visibility] duration-200 ease-out group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:delay-75 group-has-[:focus-visible]:opacity-100 group-has-[:focus-visible]:visible group-has-[:focus-visible]:translate-y-0">
                       <div className="border-y border-foreground/15 bg-background backdrop-blur-xl shadow-[0_30px_60px_-30px_rgba(0,0,0,0.35)]">
                         <div className="container mx-auto px-6 md:px-20 lg:px-28 max-w-[1600px] py-8">
                           <div className="grid grid-cols-3 gap-x-10 gap-y-8">
@@ -162,6 +163,7 @@ export const Header = ({ onContactClick }: HeaderProps) => {
                 onClick={() => setIsOpen(!isOpen)}
                 className="md:hidden p-2 text-foreground"
                 aria-label="Toggle menu"
+                aria-expanded={isOpen}
               >
                 {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
@@ -170,9 +172,16 @@ export const Header = ({ onContactClick }: HeaderProps) => {
         </div>
       </div>
 
+      <AnimatePresence initial={false}>
       {isOpen && (
-        <div className="md:hidden bg-background/95 backdrop-blur-xl border-b border-border/30">
-          <nav className="container mx-auto px-4 py-4 flex flex-col gap-1">
+        <motion.div
+          initial={{ height: 0, opacity: 0 }}
+          animate={{ height: "auto", opacity: 1 }}
+          exit={{ height: 0, opacity: 0 }}
+          transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
+          className="md:hidden overflow-hidden bg-background/95 backdrop-blur-xl border-b border-border/30"
+        >
+          <nav className="container mx-auto px-4 py-4 flex flex-col gap-1 max-h-[calc(100dvh-4rem)] overflow-y-auto">
             {navLinks.map((link) => (
               <div key={link.href} className="flex flex-col">
                 <button
@@ -207,8 +216,9 @@ export const Header = ({ onContactClick }: HeaderProps) => {
               {t("nav.bookIntro")}
             </a>
           </nav>
-        </div>
+        </motion.div>
       )}
+      </AnimatePresence>
     </header>
   );
 };
