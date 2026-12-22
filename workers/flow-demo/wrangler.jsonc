@@ -1,0 +1,9 @@
+{
+  "name": "flow-demo",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "ai": { "binding": "AI" },
+  "d1_databases": [{ "binding": "DB", "database_name": "flow-demo", "database_id": "f81d4de8-ff44-4151-a1d0-7960e092a6be" }],
+  "ratelimits": [{ "name": "PER_VISITOR", "namespace_id": "4101", "simple": { "limit": 6, "period": 60 } }],
+  "observability": { "enabled": false }
+}
