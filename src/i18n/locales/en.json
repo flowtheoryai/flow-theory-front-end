@@ -18,6 +18,15 @@
     "home": "Home",
     "bookStrategyCall": "Book a free Strategy Call"
   },
+  "stratumVideo": {
+    "titleA": "One system,",
+    "titleB": "working across your tools.",
+    "body": "This is Stratum, the system we build around your company. It connects the tools you already use, takes on the hard requests, and keeps working overnight.",
+    "cta": "Watch, 45 seconds",
+    "play": "Play the 45-second Stratum video",
+    "alt": "Animated video showing Stratum connecting a company's tools, preparing a report, and running automations overnight",
+    "note": "The companies and figures in the video are invented."
+  },
   "hero": {
     "featured": "Free 30 minute Strategy Call with a founder",
     "title1": "Your company's",

@@ -18,6 +18,15 @@
     "home": "Accueil",
     "bookStrategyCall": "Réserver un appel stratégique gratuit"
   },
+  "stratumVideo": {
+    "titleA": "Un seul système,",
+    "titleB": "relié à tous vos outils.",
+    "body": "Voici Stratum, le système que nous construisons autour de votre entreprise. Il relie les outils que vous utilisez déjà, prend en charge les demandes difficiles et continue de travailler la nuit.",
+    "cta": "Regarder, 45 secondes",
+    "play": "Lire la vidéo Stratum de 45 secondes",
+    "alt": "Vidéo animée : Stratum relie les outils d'une entreprise, prépare un rapport et fait tourner des automatisations la nuit",
+    "note": "Vidéo en anglais. Les entreprises et les chiffres sont fictifs."
+  },
   "hero": {
     "featured": "Strategy Call gratuit de 30 minutes avec un fondateur",
     "title1": "L'équipe IA et opérations",
