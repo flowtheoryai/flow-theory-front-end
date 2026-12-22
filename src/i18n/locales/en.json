@@ -1202,6 +1202,7 @@
     "notALead": "This doesn't look like a customer asking for this service, so it stays out of the sales list.",
     "nothingRead": "The message gives no details yet, so the reply asks for them.",
     "noMatch": "Nothing available fits this request.",
+    "tooEarly": "Too early to say. It needs to know what the customer wants first.",
     "priceOk": "Every price in the reply was checked against the business's price list.",
     "priceFixed": "The first draft mentioned an amount that isn't on the price list, so it was replaced with a safe one.",
     "after": "A real one connects to your inbox, website form, phone or WhatsApp, uses your own availability and prices, and can wait for your approval before anything is sent.",

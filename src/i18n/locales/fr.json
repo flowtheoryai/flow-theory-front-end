@@ -1202,6 +1202,7 @@
     "notALead": "Ce message ne semble pas venir d'un client qui demande ce service. Il reste hors de la liste commerciale.",
     "nothingRead": "Le message ne donne pas encore de détails : la réponse les demande.",
     "noMatch": "Rien de disponible ne correspond à cette demande.",
+    "tooEarly": "Trop tôt pour le dire : il faut d'abord savoir ce que veut le client.",
     "priceOk": "Chaque prix de la réponse a été vérifié avec le tarif de l'entreprise.",
     "priceFixed": "Le premier brouillon citait un montant absent du tarif. Il a été remplacé par une réponse sûre.",
     "after": "Un vrai système se connecte à votre messagerie, à votre formulaire, à votre téléphone ou à WhatsApp, utilise vos disponibilités et vos prix, et peut attendre votre accord avant tout envoi.",

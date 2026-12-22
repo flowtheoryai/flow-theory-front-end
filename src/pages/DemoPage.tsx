@@ -216,7 +216,7 @@ const DemoPage = () => {
                               ))}
                             </ul>
                           ) : (
-                            <p className="text-foreground/75">{t("demo.noMatch")}</p>
+                            <p className="text-foreground/75">{t(result.lead.status === "needs_info" ? "demo.tooEarly" : "demo.noMatch")}</p>
                           )}
                         </Step>
                       )}

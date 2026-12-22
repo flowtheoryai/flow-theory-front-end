@@ -35,7 +35,8 @@ export function pricesOk(reply, allowed) {
 }
 
 // used when the model's wording fails the price check
-export function fallback(lang, business, options) {
+export function fallback(lang, business, options, vague) {
+  if (vague) return { en: "Thanks for your message, we would be glad to help. What are you looking for, for when, and what is your budget?", fr: "Merci pour votre message, nous vous aiderons avec plaisir. Que cherchez-vous, pour quand, et avec quel budget ?", ar: "شكرًا لرسالتكم، يسعدنا مساعدتكم. ما الذي تبحثون عنه، ومتى، وما ميزانيتكم؟" }[lang] + "\n" + business;
   const list = options.map((x) => x.name + " ($" + x.price + ")").join(", ");
   if (lang === "fr") return "Merci pour votre message. " + (list ? "Voici ce qui correspond le mieux : " + list + "." : "Rien ne correspond exactement pour le moment.") + " Quelle date vous conviendrait ?\n" + business;
   if (lang === "ar") return "شكرًا لرسالتكم. " + (list ? "هذا أنسب ما لدينا: " + list + "." : "لا يوجد لدينا ما يطابق طلبكم تمامًا الآن.") + " ما التاريخ المناسب لكم؟\n" + business;
@@ -82,9 +83,11 @@ export default {
       let reply = "", checked = true;
       const lang = LANGS[raw.language] ? raw.language : page;
       if (isInquiry) {
+        const vague = !options.length && lead.status === "needs_info";
         const total = (x) => (need.days ? x.price * need.days : null);
         const facts = options.map((x) => `- ${x.name}: $${x.price} per ${x.unit}` + (total(x) ? `, $${total(x)} for ${need.days} days` : "") + (x.miss.length ? ` (does not meet: ${x.miss.join(", ")}; say so plainly)` : "")).join("\n");
-        const say = (await ask(env,
+        // nothing asked for yet: a fixed reply, because a model tends to claim that nothing is available
+        const say = vague ? fallback(lang, sc.business, options, true) : (await ask(env,
           `You write replies for ${sc.business}, which ${sc.does}. Write in ${LANGS[lang]}. 2 to 4 short, warm, plain sentences, no headings, no lists, no emojis, no placeholders. ` +
           `Mention only the options below, with their exact prices. Do not invent anything else: no phone numbers, links, discounts, features or promises that it is booked. ` +
           (lead.missing.length ? `Ask for: ${lead.missing.join(", ")}. ` : `Offer to reserve it if they confirm. `) +
